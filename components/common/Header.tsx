@@ -7,8 +7,9 @@ import type { SearchItem } from '@/lib/search';
 
 const links = [
   { href: '/', label: 'Home', match: (p: string) => p === '/' },
-  { href: '/tools', label: 'Tools', match: (p: string) => p.startsWith('/tools') },
-  { href: '/blog', label: 'Blog', match: (p: string) => p.startsWith('/blog') },
+  { href: '/tools', label: 'Generators', match: (p: string) => p.startsWith('/tools') },
+  { href: '/blog', label: 'Guides', match: (p: string) => p.startsWith('/blog') },
+  { href: '/about', label: 'About', match: (p: string) => p === '/about' },
 ];
 
 export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
@@ -32,8 +33,8 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
             </Link>
           ))}
           <HeaderSearch index={searchIndex} />
-          <Link className="btn btn-accent btn-sm nav-cta" href="/tools">
-            Open a tool <span className="arr">→</span>
+          <Link className="btn btn-accent btn-sm nav-cta" href="/tools/decision-maker">
+            Can&apos;t decide? <span className="arr">→</span>
           </Link>
         </div>
       </div>

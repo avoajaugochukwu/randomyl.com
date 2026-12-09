@@ -7,10 +7,23 @@ import ToolSearch from '@/components/tools/ToolSearch';
 import { PostRow } from '@/components/PostRow';
 import { getAllPosts } from '@/lib/posts';
 import { buildSearchIndex } from '@/lib/search';
+import { tools } from '@/app/config/tools';
+import QuickRoll from '@/components/home/QuickRoll';
+
+const QUICK_TILES = [
+  { href: '/tools/truth-or-dare-generator', name: 'Truth or dare', out: 'Dare: speak in rhymes for one round' },
+  { href: '/tools/would-you-rather-generator', name: 'Would you rather', out: 'Fly, or turn invisible?' },
+  { href: '/tools/random-team-generator', name: 'Team generator', out: 'Team 2: Ana, Bo, Cy, Dee' },
+  { href: '/tools/random-letter-generator', name: 'Letter picker', out: 'S · M · Q' },
+  { href: '/words-that-start-with', name: 'Word lists', out: '5 letters, starts with Z' },
+  { href: '/tools/random-phone-number-generator', name: 'Fake phone numbers', out: '+1 (212) 555-0147' },
+];
+
+const liveCount = tools.filter((t) => !t.comingSoon).length;
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Randomyl - Generate Random Data Instantly',
-  description: 'Generate random data in seconds. Perfect for businesses, freelancers, and professionals looking to streamline their data generation process.',
+  title: 'Randomyl: Free Random Generators for Games, Class and Tests',
+  description: 'Free random generators for game night, class and testing. Pick a letter, split teams, draw a dare or make a fake phone number. No sign-up.',
   path: '/',
   absoluteTitle: true,
 });
@@ -26,43 +39,38 @@ export default function Home() {
       <header className="hero-a">
         <div className="wrap">
           <div className="eyebrow">
-            <span className="dot">●</span> RANDOM DATA &nbsp;·&nbsp; ON DEMAND
-            &nbsp;·&nbsp; NO SIGN-UP
+            <span className="dot">●</span> {liveCount} FREE GENERATORS &nbsp;·&nbsp; NO
+            SIGN-UP &nbsp;·&nbsp; WORKS ON YOUR PHONE
           </div>
           <div className="hero-grid">
             <h1 className="display">
-              Generate
+              Randomyl <span className="accentword"><em>picks,</em></span>
               <br />
-              random
-              <br />
-              <span className="accentword">
-                <em>anything</em>
-              </span>
-              ,<br />
-              instantly.
+              so you don&apos;t have to.
             </h1>
             <div className="hero-aside">
               <p className="lede">
-                Stop wasting time fabricating test data, word lists, or
-                placeholder content by hand. Randomyl spins up exactly what you
-                need in seconds, so you can focus on what you actually do best.
+                Randomyl is {liveCount} free random generators for the small calls.
+                Teams for gym class. A letter for Scattergories. A dare for the
+                brave one. A fake phone number for the QA ticket. Press the
+                button, get on with your day.
               </p>
-              <div className="hero-cta">
-                <Link className="btn btn-accent" href="/tools">
-                  Browse the tools <span className="arr">→</span>
-                </Link>
-                <Link className="btn btn-ghost" href="/blog">
-                  Read the blog
-                </Link>
-              </div>
+              <QuickRoll />
             </div>
           </div>
-          <div className="entropy">
-            7F2A · noun · +1&nbsp;(415)&nbsp;555·0118 · <b>lighthouse</b> ·
-            psalm&nbsp;117:2 · {'{ id: 9X4 }'} · clarity · #E3·QR ·{' '}
-            <b>velocity</b> · 0xB1 · meadow · +44&nbsp;7700&nbsp;900 · whisper ·
-            A9·F0 · <b>kernel</b> · revival · 3.1415 · tangent · {'{…}'} ·
-            horizon · 88·2Z
+          <nav className="quick-tiles" aria-label="Popular generators">
+            {QUICK_TILES.map((t) => (
+              <Link key={t.href} className="qt" href={t.href}>
+                <span className="qt-out">{t.out}</span>
+                <span className="qt-name">{t.name}</span>
+              </Link>
+            ))}
+          </nav>
+          <div className="entropy" aria-hidden="true">
+            Q · team&nbsp;3 · +1&nbsp;(212)&nbsp;555·0147 · <b>lighthouse</b> ·
+            Chile · truth:&nbsp;worst&nbsp;haircut? · #C9321A · <b>yes</b> ·
+            7 · meadow · would&nbsp;you&nbsp;rather&nbsp;fly? · 🦊 · <b>kernel</b> ·
+            words&nbsp;with&nbsp;Z · 42 · Oslo · dare:&nbsp;sing&nbsp;it · horizon
           </div>
         </div>
       </header>
@@ -76,11 +84,10 @@ export default function Home() {
       <section className="strip">
         <div className="wrap">
           <h3>
-            More generators are{' '}
-            <span className="accentword">shipping</span> every month.
+            Game night in <span className="accentword">ten minutes</span>?
           </h3>
-          <Link className="btn btn-accent" href="/blog">
-            Get notified <span className="arr">→</span>
+          <Link className="btn btn-accent" href="/tools/truth-or-dare-generator">
+            Start with truth or dare <span className="arr">→</span>
           </Link>
         </div>
       </section>
@@ -89,9 +96,9 @@ export default function Home() {
       <section className="posts-a">
         <div className="wrap">
           <div className="section-head">
-            <h2 className="h2">Latest from the blog</h2>
+            <h2 className="h2">Guides and lists</h2>
             <Link className="link-arrow" href="/blog">
-              View all posts →
+              All guides →
             </Link>
           </div>
           {posts.length > 0 ? (

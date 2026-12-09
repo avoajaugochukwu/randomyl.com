@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 const footerLinks = {
   tools: [
-    { href: '/tools', label: 'View all tools' },
+    { href: '/tools', label: 'All generators' },
     ...tools
       .filter((tool: Tool) => !tool.comingSoon)
       .map((tool) => ({
@@ -12,7 +12,7 @@ const footerLinks = {
       })),
   ],
   company: [
-    { href: '/blog', label: 'Blog' },
+    { href: '/blog', label: 'Guides' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
   ],
@@ -32,13 +32,13 @@ export function Footer() {
           <div className="foot-brand">
             <div className="nm">Randomyl</div>
             <p>
-              Your go-to platform for generating random data of any type, fast,
-              free, and no account required.
+              Free random generators for game nights, classrooms, word games
+              and test data. No accounts, nothing to install.
             </p>
           </div>
 
           <div className="foot-col">
-            <h4>Tools</h4>
+            <h4>Generators</h4>
             <ul>
               {footerLinks.tools.map((link) => (
                 <li key={link.href + link.label}>
@@ -49,7 +49,7 @@ export function Footer() {
           </div>
 
           <div className="foot-col">
-            <h4>Company</h4>
+            <h4>Randomyl</h4>
             <ul>
               {footerLinks.company.map((link) => (
                 <li key={link.href}>
@@ -76,7 +76,7 @@ export function Footer() {
             © {currentYear} RANDOMYL <span className="accent-dot">●</span> ALL
             RIGHTS RESERVED
           </span>
-          <span>BUILT FOR BUSINESSES, FREELANCERS &amp; PROFESSIONALS</span>
+          <span>BUILT FOR GAME NIGHTS, CLASSROOMS &amp; QA</span>
           <span>
             A{' '}
             <a href="https://bottta.com/" target="_blank" rel="noopener">
