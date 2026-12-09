@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const U = L.toUpperCase();
   return pageMetadata({
     title: `Words That End In ${U}: ${words.length} Common Words`,
-    description: `A handy list of ${words.length} common English words that end in the letter ${U}, grouped by length (3–8+ letters). Great for word games, Wordle, Scrabble, and rhymes.`,
+    description: `${words.length} common words that end in ${U}, like ${words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 3).join(', ')}. Grouped by length from 3 to 8+ letters for Wordle, Scrabble and rhymes.`,
     path: `/words-that-end-in/${L}`,
   });
 }

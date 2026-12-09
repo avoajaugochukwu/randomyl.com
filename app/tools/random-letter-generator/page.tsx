@@ -9,8 +9,8 @@ import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Random Letter Generator',
-  description: 'Free random letter generator. Pick random letters A–Z: uppercase or lowercase, vowels or consonants, one or many at a time. Instant, no sign-up.',
+  title: 'Random Letter Generator: A to Z Letter Picker',
+  description: 'Pick a random letter from A to Z, or a whole set. Choose vowels or consonants, upper or lower case, no repeats. Free alphabet picker for word games.',
   path: '/tools/random-letter-generator',
 });
 

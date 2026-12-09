@@ -76,5 +76,10 @@ export const phoneFaqs: FAQItemType[] = [
     id: 14,
     question: "Does this tool support VoIP, landline, or mobile numbers?",
     answer: "Yes, our generator can create random phone numbers that resemble mobile, landline, or VoIP formats based on country-specific rules."
-  }
-]; 
+  },
+  {
+    id: 15,
+    question: "Which fake US phone numbers are safe to use?",
+    answer: "In the US and Canada, numbers from 555-0100 to 555-0199 are set aside for fictional use, so (212) 555-0123 will never ring a real person. They are the safest choice for screenshots, demos and sample data. Other random numbers can match real lines, so never call or text them."
+  },
+];

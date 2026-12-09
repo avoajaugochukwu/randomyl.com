@@ -102,6 +102,10 @@ A well-formatted number ensures people can easily contact you without confusion.
 
 ---
 
+**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
+
+**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [is it legal?](/blog/is-it-legal-to-use-a-random-phone-number-generator)
+
 ### Conclusion: Now You Know the Secret Behind Phone Numbers!
 
 Phone numbers may seem like a random set of digits, but they follow a structured and logical format that helps billions of people stay connected every day. From country codes to area codes and special numbers, understanding these basics can help you dial correctly, avoid confusion, and even save money.

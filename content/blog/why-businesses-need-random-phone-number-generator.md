@@ -94,3 +94,7 @@ Whether you’re **protecting privacy, improving security, streamlining customer
 
 So, is your business making the most of this technology? If not, now’s the perfect time to explore how a random phone number generator can work for you.
 
+**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
+
+**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [phone number formats](/blog/understanding-phone-number-formats)
+

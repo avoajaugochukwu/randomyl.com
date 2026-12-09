@@ -95,6 +95,10 @@ Popular tools for generating random phone numbers include:
 - PrepostSEO Phone Number Generator
 ---
 
+**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
+
+**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [phone number formats](/blog/understanding-phone-number-formats) · [is it legal?](/blog/is-it-legal-to-use-a-random-phone-number-generator)
+
 ### Conclusion
 
 A random phone number generator is a handy tool that creates realistic-looking phone numbers for various uses, from software testing to privacy protection. While these numbers look real, they are typically unassigned and cannot be used for actual phone calls or verification.

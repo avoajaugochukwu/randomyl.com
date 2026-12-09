@@ -105,6 +105,10 @@ By combining these tools, you can significantly reduce your exposure to data bre
 
 ---
 
+**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
+
+**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [phone number formats](/blog/understanding-phone-number-formats)
+
 ### Conclusion: Take Control of Your Privacy Today
 
 In a world where personal information is constantly at risk, taking small steps to protect your identity can make a big difference. Using a random phone number generator is a simple but effective way to keep your phone number out of the wrong hands.

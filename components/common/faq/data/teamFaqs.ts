@@ -36,4 +36,14 @@ export const teamFaqs: FAQItemType[] = [
     question: "Is the team generator free to use?",
     answer: "Yes, it's completely free with no sign-up, no limits, and no ads getting in the way. It's great for class breakouts, sports practice, game nights, and party activities whenever you need fair, random teams."
   },
+  {
+    id: 8,
+    question: "Can I use it as a team randomizer or team picker?",
+    answer: "Yes. Paste the names, pick the number of teams, and press Generate. It shuffles everyone and deals them out one by one, like dealing cards, so team sizes never differ by more than one person. Teachers use it for class groups, coaches for scrimmages, and hosts for quiz night."
+  },
+  {
+    id: 9,
+    question: "How do I make random groups of 2, 3 or 4?",
+    answer: "Divide your head count by the group size you want and enter that as the number of teams. For 24 students in pairs, choose 12 teams. For groups of 4, choose 6. If the numbers don't divide evenly, a few groups get one extra person."
+  },
 ];

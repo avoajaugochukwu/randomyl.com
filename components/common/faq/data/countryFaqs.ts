@@ -47,4 +47,9 @@ export const countryFaqs: FAQItemType[] = [
     answer:
       'Completely free, with no sign-up, no limits, and no ads on the tool itself. Everything runs client-side in your browser, so you can generate as many random countries as you like.',
   },
+  {
+    id: 8,
+    question: "Does it include territories like Greenland or Puerto Rico?",
+    answer: "No. The list covers about 100 well-known sovereign countries across six regions. Territories and dependencies are left out, so every result is a country with its own capital."
+  },
 ];

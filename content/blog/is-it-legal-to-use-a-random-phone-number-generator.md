@@ -96,6 +96,10 @@ If you’re just testing an app, you’re probably fine. But if you’re trying 
 
 ---
 
+**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
+
+**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [phone number formats](/blog/understanding-phone-number-formats)
+
 ### Conclusion: Think Before You Generate!
 
 Random phone number generators can be useful tools, but they come with risks. While using them for testing, research, or fiction is generally fine, using them to deceive, spam, or impersonate someone is not just unethical—it’s illegal in many cases.

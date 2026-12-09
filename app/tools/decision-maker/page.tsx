@@ -9,8 +9,8 @@ import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Decision Maker',
-  description: 'Free decision maker. Type your options and let it pick one at random, or use the quick yes-or-no mode. Fast, fair, and unbiased.',
+  title: 'Decision Maker: Easy Random Choice Picker',
+  description: 'Can\'t choose? Type your options and the decision maker picks one at random, or ask a yes-or-no question. Free online choice maker, no sign-up.',
   path: '/tools/decision-maker',
 });
 

@@ -9,8 +9,8 @@ import { buildSearchIndex } from '@/lib/search';
 const liveCount = tools.filter((t) => !t.comingSoon).length;
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Random Generator Tools',
-  description: 'Explore our collection of random generators. Generate phone numbers, nouns, text, and more with our AI-powered tools.',
+  title: `Free Online Random Generators (${liveCount} Tools)`,
+  description: `All ${liveCount} free random generators in one place: letters, numbers, teams, countries, questions, truth or dare and fake phone numbers. No sign-up.`,
   path: '/tools',
 });
 

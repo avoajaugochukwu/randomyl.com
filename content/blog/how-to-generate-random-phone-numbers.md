@@ -4,7 +4,7 @@ slug: "how-to-generate-random-phone-numbers"
 excerpt: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate realistic phone numbers for any country using online tools, code, and apps."
 metaDescription: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate realistic phone numbers for any country using online tools, code, and apps."
 date: "2025-02-23T06:23:00.000Z"
-lastModified: "2025-05-03T22:23:00.000Z"
+lastModified: "2026-12-09T00:00:00.000Z"
 author: "Ugo Charles"
 tags: ["generating"]
 featuredImage: "/blog/how-to-generate-random-phone-numbers.webp"
@@ -42,6 +42,19 @@ Each country has a specific format for phone numbers, usually defined by an inte
 
 To generate a realistic random number, you need to ensure it follows the correct format for the country you’re targeting.
 
+#### Phone number formats by country
+
+| Country | Code | Digits after the code | Example format | Notes |
+|---|---|---|---|---|
+| United States, Canada | +1 | 10 | (212) 555-0147 | 555-0100 to 555-0199 are reserved for fiction |
+| Mexico | +52 | 10 | 55 1234 5678 | All numbers moved to 10 digits in 2019 |
+| Guatemala | +502 | 8 | 5123 4567 | No area codes |
+| United Kingdom | +44 | 10 | 07700 900123 | 07700 900000 to 900999 are set aside for TV and film |
+| Germany | +49 | 10 to 11 | 0151 23456789 | Mobiles start with 015, 016 or 017 |
+| India | +91 | 10 | 98765 43210 | Mobiles start with 6, 7, 8 or 9 |
+
+**Need one for a US state?** Use one of the state's area codes. For Colorado that is 303, 720 or 983 around Denver, 719 in the south and 970 in the north and west. Then add a 555-01XX ending so the number can't belong to anyone.
+
 ---
 
 ### **Methods for Generating Random Phone Numbers**
@@ -52,6 +65,7 @@ There are a few ways to generate a random phone number, depending on your needs.
 
 Several free tools on the internet allow you to generate random phone numbers instantly. These tools typically let you select a country and will generate a number that matches the format. Some popular options include:
 
+- **[Randomyl's random phone number generator](/tools/random-phone-number-generator)** – Describe what you need ("10 UK mobile numbers" or "Colorado numbers") and it builds them in the right format.
 - **FakeNumber.org** – Generates realistic-looking numbers for multiple countries.
 - **RandomPhoneNumber.com** – Creates phone numbers for various regions.
 - **GeneratePlus.com** – Offers a wide range of fake data, including phone numbers.
@@ -108,6 +122,8 @@ While generating random phone numbers can be useful, it’s important to be awar
 - **Be aware of number validation checks** – Some websites use verification methods that check if a number is real. Random numbers won’t work in such cases.
 - **Respect terms of service** – Some platforms explicitly prohibit using fake numbers. Always check their policies before proceeding.
 ---
+
+**Related guides:** [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [phone number formats](/blog/understanding-phone-number-formats) · [is it legal?](/blog/is-it-legal-to-use-a-random-phone-number-generator)
 
 ### **Final Thoughts: Use Random Phone Numbers Wisely**
 

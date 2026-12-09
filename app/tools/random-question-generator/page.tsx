@@ -8,8 +8,8 @@ import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Random Question Generator',
-  description: 'Free random question generator. Get conversation starters, ice-breakers, and deep questions for groups, classrooms, dates, and games.',
+  title: 'Random Question Generator for Groups and Games',
+  description: 'Get random questions to ask: icebreakers, deep questions, funny questions and conversation starters. Free question generator for class, dates and parties.',
   path: '/tools/random-question-generator',
 });
 

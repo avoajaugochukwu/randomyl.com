@@ -9,8 +9,8 @@ import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Random Team Generator',
-  description: 'Free random team generator. Paste a list of names and split them into fair, random teams or groups. Perfect for class, sports, and game night.',
+  title: 'Random Team Generator: Split Names into Teams',
+  description: 'Paste a list of names and split them into fair random teams or groups in one click. Team sizes stay even. Free team picker for class, sports and game night.',
   path: '/tools/random-team-generator',
 });
 

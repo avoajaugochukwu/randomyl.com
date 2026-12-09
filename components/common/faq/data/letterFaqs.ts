@@ -42,5 +42,15 @@ export const letterFaqs: FAQItemType[] = [
     id: 7,
     question: "Is it free and private?",
     answer: "Completely free, no sign-up, and it runs entirely in your browser, your choices and results never leave your device."
-  }
+  },
+  {
+    id: 8,
+    question: "Is this a random alphabet generator or letter picker?",
+    answer: "Yes. It draws from all 26 letters of the English alphabet, so it works as a random alphabet generator, a letter picker, or a spin-the-wheel letter game without the wait. Pick one letter for Scattergories or Stop, or ten for a spelling drill."
+  },
+  {
+    id: 9,
+    question: "Which letters are hardest for word games?",
+    answer: "Q, X, Z, J and K start the fewest common English words, so they make rounds harder. If you want an easier round, switch off 'No repeats' and draw from consonants like S, C, P, B and M, which start the most words. See the word lists on our words that start with pages for help."
+  },
 ];

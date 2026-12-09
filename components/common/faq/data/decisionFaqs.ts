@@ -36,4 +36,14 @@ export const decisionFaqs: FAQItemType[] = [
     question: "Is the decision maker free to use?",
     answer: "Yes, it's completely free with no sign-up, no limits, and no ads getting in the way. It runs entirely in your browser, so you can use it as often as you want."
   },
+  {
+    id: 8,
+    question: "Is this a choice maker or an easy decision maker?",
+    answer: "Both. Type two or more choices, one per line, and it picks one at random. There is no wheel to watch spin, so you get the answer straight away. For a single question, switch to yes-or-no mode."
+  },
+  {
+    id: 9,
+    question: "Should I let a random decision maker choose for me?",
+    answer: "For small things, yes: where to eat, which movie, who goes first. It ends the back-and-forth. For big choices, use it as a gut check. If you feel let down by the answer, that tells you what you really wanted."
+  },
 ];
