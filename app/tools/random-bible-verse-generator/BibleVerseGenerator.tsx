@@ -127,7 +127,7 @@ export default function BibleVerseGenerator() {
                 <p className="text-sm font-medium">What kind of Bible verses are you looking for?</p>
                 <TooltipProvider>
                   <Tooltip>
-                    <TooltipTrigger>
+                    <TooltipTrigger aria-label="More info">
                       <HelpCircle size={16} className="cursor-help text-gray-500" />
                     </TooltipTrigger>
                     <TooltipContent className="w-60">

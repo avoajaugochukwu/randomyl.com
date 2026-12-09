@@ -89,7 +89,7 @@ export default function NounGenerator() {
           <p className="text-sm font-medium">What kind of nouns do you need?</p>
           <TooltipProvider>
             <Tooltip>
-              <TooltipTrigger>
+              <TooltipTrigger aria-label="Prompt tips">
                 <HelpCircle size={16} className="cursor-help text-gray-500" />
               </TooltipTrigger>
               <TooltipContent className="w-60">
