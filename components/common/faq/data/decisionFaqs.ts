@@ -46,4 +46,39 @@ export const decisionFaqs: FAQItemType[] = [
     question: "Should I let a random decision maker choose for me?",
     answer: "For small things, yes: where to eat, which movie, who goes first. It ends the back-and-forth. For big choices, use it as a gut check. If you feel let down by the answer, that tells you what you really wanted."
   },
+  {
+    id: 10,
+    question: "How do I pick a random choice from a list?",
+    answer: "Type your options, one per line, and press Decide. It works as a random choice generator and a random choice selector. Each option has the same chance."
+  },
+  {
+    id: 11,
+    question: "Can it pick more than one winner?",
+    answer: "Yes. Set 'How many picks?' to 2 or more. No option is picked twice in the same round. Use it to draw first, second and third place, or to pick several names for a task."
+  },
+  {
+    id: 12,
+    question: "How do I pick again without the same option coming up?",
+    answer: "Press 'Remove this and pick again'. The winner is taken off your list and a new pick is made from what is left."
+  },
+  {
+    id: 13,
+    question: "Is there an online tool that can pick a random winner?",
+    answer: "Yes, this one. Paste the names of your entrants, set the number of winners, and press Decide. It runs in your browser, so nothing is stored or sent."
+  },
+  {
+    id: 14,
+    question: "How do I make a random name picker?",
+    answer: "You do not need to build one. Paste your names into the box, one per line, and press Decide. Use the random team generator if you need to split the names into groups."
+  },
+  {
+    id: 15,
+    question: "Should I go yes or no?",
+    answer: "Tap the Yes / No / Maybe preset and press Decide, or open the yes or no generator for a plain yes or no. If the answer makes you want to flip it, go with that instead."
+  },
+  {
+    id: 16,
+    question: "Can I get a left or right answer?",
+    answer: "Yes. Tap the Left / Right preset and press Decide. The Heads / Tails preset works the same way."
+  },
 ];

@@ -1,6 +1,7 @@
 import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import DecisionMaker from './DecisionMaker';
+import DecisionGuide from './DecisionGuide';
 import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
 import ToolDescription from '../components/descriptions/Description';
@@ -38,6 +39,7 @@ export default function DecisionMakerPage() {
         <DecisionMaker />
       </section>
       <ToolVariants hubRoute="decision-maker" />
+      <DecisionGuide />
       <ToolDescription toolKey="decision" />
       <FAQList type="decision" />
       <OtherTools current="decision" />

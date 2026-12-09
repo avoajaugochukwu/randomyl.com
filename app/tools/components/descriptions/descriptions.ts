@@ -324,6 +324,9 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
     features: [
       "Enter any list of options",
       "Picks one fairly at random",
+      "Pick several winners with no repeats",
+      "Remove the winner and pick again",
+      "Presets: yes/no/maybe, left/right, heads/tails",
       "Quick yes-or-no mode",
       "Re-decide as many times as you like",
       "No bias, no overthinking",
