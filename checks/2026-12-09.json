@@ -1,0 +1,446 @@
+{
+  "domain": "randomyl.com",
+  "date": "2026-12-09",
+  "placeholder": false,
+  "baseUrl": null,
+  "results": [
+    {
+      "id": 1,
+      "label": "HTTPS apex responds 200",
+      "status": "PASS",
+      "detail": "status 200"
+    },
+    {
+      "id": "2a",
+      "label": "www host redirects to apex in one hop",
+      "status": "PASS",
+      "detail": "https://www.randomyl.com/ -> https://randomyl.com/ (308)"
+    },
+    {
+      "id": "2b",
+      "label": "http redirects to https in one hop",
+      "status": "PASS",
+      "detail": "http://randomyl.com/ -> https://randomyl.com/ (301)"
+    },
+    {
+      "id": 3,
+      "label": "robots.txt AI-bot policy + sitemap line",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": 4,
+      "label": "sitemap.xml valid + all URLs 200",
+      "status": "PASS",
+      "detail": "158 URLs"
+    },
+    {
+      "id": 5,
+      "label": "Unknown URL returns 404",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/:canonical",
+      "label": "/ canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/:title",
+      "label": "/ title length 10-65",
+      "status": "PASS",
+      "detail": "len=59"
+    },
+    {
+      "id": "6:/:desc",
+      "label": "/ meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=138"
+    },
+    {
+      "id": "6:/:lang",
+      "label": "/ <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/:ogimage",
+      "label": "/ og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/:ldparse",
+      "label": "/ JSON-LD parses",
+      "status": "PASS",
+      "detail": "1 block(s)"
+    },
+    {
+      "id": "6:/:ldtype",
+      "label": "/ has Organization + WebSite JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/:rating",
+      "label": "/ no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/blog:canonical",
+      "label": "/blog canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/blog:title",
+      "label": "/blog title length 10-65",
+      "status": "PASS",
+      "detail": "len=54"
+    },
+    {
+      "id": "6:/blog:desc",
+      "label": "/blog meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=135"
+    },
+    {
+      "id": "6:/blog:lang",
+      "label": "/blog <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/blog:ogimage",
+      "label": "/blog og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/blog:ldparse",
+      "label": "/blog JSON-LD parses",
+      "status": "PASS",
+      "detail": "1 block(s)"
+    },
+    {
+      "id": "6:/blog:ldtype",
+      "label": "/blog has BreadcrumbList JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/blog:rating",
+      "label": "/blog no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/about:canonical",
+      "label": "/about canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/about:title",
+      "label": "/about title length 10-65",
+      "status": "PASS",
+      "detail": "len=14"
+    },
+    {
+      "id": "6:/about:desc",
+      "label": "/about meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=128"
+    },
+    {
+      "id": "6:/about:lang",
+      "label": "/about <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/about:ogimage",
+      "label": "/about og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/about:ldparse",
+      "label": "/about JSON-LD parses",
+      "status": "PASS",
+      "detail": "1 block(s)"
+    },
+    {
+      "id": "6:/about:ldtype",
+      "label": "/about has BreadcrumbList JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/about:rating",
+      "label": "/about no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/contact:canonical",
+      "label": "/contact canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/contact:title",
+      "label": "/contact title length 10-65",
+      "status": "PASS",
+      "detail": "len=21"
+    },
+    {
+      "id": "6:/contact:desc",
+      "label": "/contact meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=71"
+    },
+    {
+      "id": "6:/contact:lang",
+      "label": "/contact <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/contact:ogimage",
+      "label": "/contact og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/contact:ldparse",
+      "label": "/contact JSON-LD parses",
+      "status": "PASS",
+      "detail": "1 block(s)"
+    },
+    {
+      "id": "6:/contact:ldtype",
+      "label": "/contact has BreadcrumbList JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/contact:rating",
+      "label": "/contact no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/tools:canonical",
+      "label": "/tools canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/tools:title",
+      "label": "/tools title length 10-65",
+      "status": "PASS",
+      "detail": "len=51"
+    },
+    {
+      "id": "6:/tools:desc",
+      "label": "/tools meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=140"
+    },
+    {
+      "id": "6:/tools:lang",
+      "label": "/tools <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/tools:ogimage",
+      "label": "/tools og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/tools:ldparse",
+      "label": "/tools JSON-LD parses",
+      "status": "PASS",
+      "detail": "1 block(s)"
+    },
+    {
+      "id": "6:/tools:ldtype",
+      "label": "/tools has BreadcrumbList JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/tools:rating",
+      "label": "/tools no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-start-with:canonical",
+      "label": "/words-that-start-with canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-start-with:title",
+      "label": "/words-that-start-with title length 10-65",
+      "status": "PASS",
+      "detail": "len=62"
+    },
+    {
+      "id": "6:/words-that-start-with:desc",
+      "label": "/words-that-start-with meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=149"
+    },
+    {
+      "id": "6:/words-that-start-with:lang",
+      "label": "/words-that-start-with <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/words-that-start-with:ogimage",
+      "label": "/words-that-start-with og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-start-with:ldparse",
+      "label": "/words-that-start-with JSON-LD parses",
+      "status": "PASS",
+      "detail": "2 block(s)"
+    },
+    {
+      "id": "6:/words-that-start-with:ldtype",
+      "label": "/words-that-start-with has BreadcrumbList JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-start-with:rating",
+      "label": "/words-that-start-with no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-end-in:canonical",
+      "label": "/words-that-end-in canonical is self",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-end-in:title",
+      "label": "/words-that-end-in title length 10-65",
+      "status": "PASS",
+      "detail": "len=58"
+    },
+    {
+      "id": "6:/words-that-end-in:desc",
+      "label": "/words-that-end-in meta description length 50-165",
+      "status": "PASS",
+      "detail": "len=144"
+    },
+    {
+      "id": "6:/words-that-end-in:lang",
+      "label": "/words-that-end-in <html lang> set",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "id": "6:/words-that-end-in:ogimage",
+      "label": "/words-that-end-in og:image present + 200",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-end-in:ldparse",
+      "label": "/words-that-end-in JSON-LD parses",
+      "status": "PASS",
+      "detail": "2 block(s)"
+    },
+    {
+      "id": "6:/words-that-end-in:ldtype",
+      "label": "/words-that-end-in has BreadcrumbList JSON-LD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "6:/words-that-end-in:rating",
+      "label": "/words-that-end-in no aggregateRating/review on LocalBusiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": 7,
+      "label": "Security headers present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "7b",
+      "label": "No X-Powered-By header",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/",
+      "label": "/ axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/blog",
+      "label": "/blog axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/about",
+      "label": "/about axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/contact",
+      "label": "/contact axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/tools",
+      "label": "/tools axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/words-that-start-with",
+      "label": "/words-that-start-with axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "8:/words-that-end-in",
+      "label": "/words-that-end-in axe: no serious/critical violations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": 9,
+      "label": "IndexNow key file",
+      "status": "WARN",
+      "detail": "no indexnow.key in site.json — skipped"
+    },
+    {
+      "id": 10,
+      "label": "GA tag present",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}
