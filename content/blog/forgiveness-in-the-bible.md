@@ -1,5 +1,5 @@
 ---
-title: "Forgiveness in the Bible: What It Really Means and Why It Matters"
+title: "Forgiveness in the Bible: What It Really Means"
 slug: "forgiveness-in-the-bible"
 excerpt: "Forgiveness is one of the most powerful teachings in the Bible. It sets us free, strengthens relationships, and reflects God’s love. But what does the Bible really say about forgiveness, and how can we apply it in our daily lives? Discover the importance of forgiveness, Jesus’ teachings on it, and practical steps to help you let go of resentment and find peace."
 metaDescription: "What does the Bible say about forgiveness? Learn the importance of forgiveness, Jesus' teachings, and practical ways to apply it in your life. Find freedom and peace through biblical forgiveness."
@@ -98,7 +98,4 @@ Forgiveness is one of the most powerful gifts you can give—to others and to yo
 
 If this post resonated with you, take a moment to reflect: Is there someone you need to forgive today? You don’t have to do it alone—ask God for help, and take it one step at a time.
 
-Want more insights on faith and personal growth? Subscribe to our blog and explore more uplifting content!
-
-
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).

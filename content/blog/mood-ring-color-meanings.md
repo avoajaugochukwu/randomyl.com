@@ -1,5 +1,5 @@
 ---
-title: "Mood Ring Color Meanings (Full Color Chart Explained)"
+title: "Mood Ring Color Meanings: Full Color Chart"
 slug: "mood-ring-color-meanings"
 excerpt: "A full mood ring color chart from black to violet, plus the honest science of what the colors really track: your skin temperature, not your feelings."
 metaDescription: "Mood ring color meanings explained with a full chart from black to violet, the rough temperature for each color, and how mood rings really work."

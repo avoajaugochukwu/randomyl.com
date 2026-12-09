@@ -1,5 +1,5 @@
 ---
-title: "Would You Rather Questions: 200+ Good, Funny & Hard Ones"
+title: "200+ Would You Rather Questions (Funny and Hard)"
 slug: "would-you-rather-questions"
 excerpt: "A massive, sorted bank of would you rather questions, from silly and gross to deep and impossible, ready to read aloud and spark a real debate."
 metaDescription: "200+ would you rather questions sorted into funny, hard, deep, kids, adults, food, gross and superpower lists. Pick a category and start the debate."

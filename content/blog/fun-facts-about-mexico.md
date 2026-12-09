@@ -1,5 +1,5 @@
 ---
-title: "40 Fun Facts About Mexico You Probably Didn't Know"
+title: "40 Fun Facts About Mexico You Didn't Know"
 slug: "fun-facts-about-mexico"
 excerpt: "From the world's largest pyramid to the country that gave us chocolate, here are 40 surprising, verified facts about Mexico worth sharing."
 metaDescription: "40 fun facts about Mexico: geography, food, ancient history, and record-breakers. Surprising, verified, and shareable trivia about one of the world's great nations."

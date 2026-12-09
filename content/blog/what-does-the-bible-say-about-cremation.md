@@ -12,8 +12,7 @@ featuredImage: "/blog/what-does-the-bible-say-about-cremation.webp"
 
 ![What Does the Bible Say About Cremation?](/blog/what-does-the-bible-say-about-cremation.webp)
 
-
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
 ### Is Cremation Against Christian Beliefs? Let’s Find Out.
 
@@ -75,7 +74,7 @@ If you’re trying to decide between burial and cremation, here are a few questi
 - **What would bring you peace?** At the end of the day, choosing what brings comfort and peace is what matters most.
 ---
 
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
 ### Final Thoughts
 

@@ -1,5 +1,5 @@
 ---
-title: "200+ Icebreaker Questions & Conversation Starters for Any Group"
+title: "Icebreaker Questions: 200+ Conversation Starters"
 slug: "icebreaker-questions"
 excerpt: "A huge, scenario-sorted bank of icebreaker questions, conversation starters, and questions to ask friends — sorted by where you'll actually use them."
 metaDescription: "Browse 200+ icebreaker questions and conversation starters sorted by use: work meetings, virtual calls, new groups, classrooms, deep talks, and friends."

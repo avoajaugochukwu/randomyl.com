@@ -1,5 +1,5 @@
 ---
-title: "Color Mixing Guide: What Every Color Combination Makes"
+title: "Color Mixing Guide: What Every Combination Makes"
 slug: "color-mixing-guide"
 excerpt: "Wondering what blue and yellow make, or how to mix brown? Here's a clear, complete guide to mixing colors — primaries, secondaries, tints, shades, and a full combo chart."
 metaDescription: "What does blue and yellow make? A complete color mixing guide — primary and secondary colors, how to make brown, tints and shades, plus a full combination chart."

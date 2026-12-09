@@ -1,5 +1,5 @@
 ---
-title: "Is It Legal to Use a Random Phone Number Generator?"
+title: "Is a Random Phone Number Generator Legal?"
 slug: "is-it-legal-to-use-a-random-phone-number-generator"
 excerpt: "Ever wondered if using a random phone number generator is legal? It depends! Learn when it's okay and when it could get you into trouble."
 metaDescription: "Is it legal to use a random phone number generator? Discover the legal and illegal uses, potential risks, and safe alternatives to protect your privacy."

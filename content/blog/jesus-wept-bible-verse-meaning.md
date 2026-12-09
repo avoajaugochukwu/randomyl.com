@@ -1,5 +1,5 @@
 ---
-title: "Jesus Wept: The Shortest but Deepest Verse in the Bible"
+title: "Jesus Wept: Meaning of the Shortest Bible Verse"
 slug: "jesus-wept-bible-verse-meaning"
 excerpt: "Jesus wept\" (John 11:35) is the shortest verse in the Bible, yet it holds profound meaning. This post explores why Jesus cried, what it reveals about His compassion, and how this simple verse still brings comfort and hope today."
 metaDescription: "Discover the deep meaning behind \"Jesus wept\" (John 11:35), the shortest verse in the Bible. Learn why Jesus cried, what it reveals about His love and compassion, and how it can bring comfort in times of sorrow."
@@ -82,4 +82,4 @@ If you’re going through a difficult time, take comfort in knowing that Jesus c
 
 If this post encouraged you, share it with a friend who might need some hope today. And if you want to explore more about Jesus’ love and compassion, check out our other posts on faith, hope, and God's promises!
 
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).

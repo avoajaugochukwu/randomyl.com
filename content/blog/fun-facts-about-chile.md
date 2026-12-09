@@ -1,5 +1,5 @@
 ---
-title: "35 Fun Facts About Chile, the Longest Country on Earth"
+title: "35 Fun Facts About Chile, the Longest Country"
 slug: fun-facts-about-chile
 excerpt: "From the world's driest desert to the oldest mummies ever found, Chile is a ribbon of land packed with record-breaking surprises. Here are 35 of the best."
 metaDescription: "35 verified fun facts about Chile: the Atacama Desert, the longest country shape, Easter Island moai, Nobel poets, the biggest pool, and more surprises."

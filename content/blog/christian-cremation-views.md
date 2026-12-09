@@ -1,5 +1,5 @@
 ---
-title: "We Asked 100 Christians What They Think About Cremation—Here’s What Surprised Us"
+title: "What Christians Think About Cremation"
 slug: "christian-cremation-views"
 excerpt: "What do Christians really believe about cremation? We asked 100 people and found surprising, heartfelt answers grounded in Scripture and tradition."
 metaDescription: "Is cremation okay for Christians? We asked 100 believers what they think. Explore biblical insights, common myths, and what churches really teach today."
@@ -8,8 +8,6 @@ lastModified: "2025-06-02T11:30:00.000Z"
 author: "Ugo Charles"
 tags: ["bible"]
 ---
-
-![](/blog/christian-cremation-views.webp)
 
 When faced with the decision of how to honor a loved one's remains, many Christians find themselves navigating a complex blend of tradition, Scripture, and personal conviction.
 
@@ -22,8 +20,6 @@ Whether you're making your own end-of-life plans or supporting a loved one, this
 ---
 
 ## Diverse Christian Perspectives on Cremation
-
-**Keyword: Christian views on cremation**
 
 Cremation used to be taboo in many Christian communities, especially among older generations. But times are changing.
 
@@ -45,8 +41,6 @@ Think of the Church as a large family. Not everyone agrees on everything, but ea
 ---
 
 ## What Does the Bible Say About Cremation?
-
-**Keyword: What does the Bible say about cremation**
 
 The Bible doesn’t explicitly say “yes” or “no” to cremation. Most references to burial simply reflect ancient cultural norms.
 
@@ -73,8 +67,6 @@ Picture the Bible like a compass. It gives direction, not strict step-by-step in
 ---
 
 ## Is Cremation a Sin in Christianity?
-
-**Keyword: Is cremation a sin in Christianity**
 
 This is one of the most common concerns for Christians considering cremation. The good news? Most churches don’t teach that cremation is a sin.
 
@@ -103,8 +95,6 @@ Think of it like choosing between two ways to honor someone—neither is “wron
 
 ## Cremation vs. Burial: Making the Right Choice for You
 
-**Keyword: Cremation vs burial Christian**
-
 So how do you choose? Both cremation and burial can reflect deep Christian values. It depends on your heart, your circumstances, and your beliefs.
 
 Burial symbolizes returning to the earth. Cremation often reflects simplicity and a focus on the soul.
@@ -120,8 +110,6 @@ Think of it like choosing between two meaningful traditions. Both can honor life
 ---
 
 ## Don’t Fall for These Cremation Myths
-
-**Keyword: Christian cremation beliefs**
 
 There’s a lot of misinformation out there. Here are some common myths—and the truth behind them:
 
@@ -184,7 +172,6 @@ Because honoring your life—or a loved one’s—isn’t about method. It’s a
 
 **You don’t need all the answers today. You just need the courage to ask the right questions.**
 
-
-Enjoyed this post? Check out [Burial vs. Cremation in the Bible](https://randomyl.com/blog/burial-vs-cremation-bible-guide)
+Enjoyed this post? Check out [Burial vs. Cremation in the Bible](/blog/burial-vs-cremation-bible-guide)
 
 ---

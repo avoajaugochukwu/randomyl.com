@@ -1,5 +1,5 @@
 ---
-title: "How Many Chapters Are in the Bible? A Beginner’s Guide"
+title: "How Many Chapters Are in the Bible? (1,189)"
 slug: "how-many-chapters-in-the-bible"
 excerpt: "The Bible has 1,189 chapters, divided into the Old and New Testaments. This beginner-friendly guide breaks down the structure, longest and shortest chapters, and tips for reading without feeling overwhelmed."
 metaDescription: "How many chapters are in the Bible? The Bible has 1,189 chapters across 66 books. Discover how it's structured, the longest and shortest chapters, and easy reading tips in this beginner-friendly guide."
@@ -12,9 +12,7 @@ featuredImage: "/blog/how-many-chapters-in-the-bible.webp"
 
 ![How Many Chapters Are in the Bible? A Beginner’s Guide](/blog/how-many-chapters-in-the-bible.webp)
 
-
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
-
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
 The Bible is one of the most widely read and influential books in history. Whether you’re exploring it for religious reasons, historical curiosity, or personal growth, one of the first questions you might have is: *How many chapters are in the Bible?*
 
@@ -117,11 +115,6 @@ If you read:
 
 No matter your pace, what matters most is consistency. Reading even a little each day can be life-changing.
 
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
-
-### **What’s Next?**
-
-If you found this guide helpful, consider subscribing to my blog for more easy-to-understand Bible insights. Also, feel free to share your favorite Bible chapter in the comments—I’d love to hear your thoughts!
-
-Happy reading! 📖✨
+Happy reading.

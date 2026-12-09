@@ -1,5 +1,5 @@
 ---
-title: "Women of the Bible: Stories of Strength, Courage, and Faith"
+title: "Women of the Bible: Stories of Strength and Faith"
 slug: "women-of-the-bible-stories-of-strength-courage-and-faith"
 excerpt: "The Bible is filled with stories of remarkable women who demonstrated faith, courage, and resilience. From Eve, the mother of humanity, to Mary, the mother of Jesus, these women shaped history in powerful ways. Discover their inspiring journeys and the lessons they offer for us today."
 metaDescription: "Discover the inspiring stories of women in the Bible—leaders, warriors, queens, and mothers—who displayed faith, courage, and wisdom. Learn how their legacy continues to impact us today."
@@ -73,7 +73,4 @@ Each of these women faced unique challenges, yet they all displayed faith, coura
 
 The women of the Bible were far from ordinary. They were leaders, warriors, mothers, and queens who played vital roles in shaping history. Their stories continue to inspire us today, showing that faith, courage, and resilience can lead to incredible outcomes.
 
-If you enjoyed this post and want to learn more about the inspiring figures in the Bible, subscribe to my blog for more insights and stories. Let’s continue exploring the lessons of the past and applying them to our lives today!
-
-
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).

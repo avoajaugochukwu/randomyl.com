@@ -1,5 +1,5 @@
 ---
-title: "Truth or Dare Questions: 150+ Ideas for Every Crowd"
+title: "Truth or Dare Questions: 150+ Ideas for Any Group"
 slug: "truth-or-dare-questions"
 excerpt: "A huge, sorted bank of truth or dare questions you can read straight off the screen — for friends, couples, teens, kids, parties, and over text."
 metaDescription: "150+ truth or dare questions sorted for friends, couples, teens, kids, parties, and texting. Funny, deep, and clean ideas you can use right now on game night."

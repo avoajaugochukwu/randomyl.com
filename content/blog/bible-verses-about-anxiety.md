@@ -1,5 +1,5 @@
 ---
-title: "Bible Verses About Anxiety: Finding Peace in God’s Word"
+title: "Bible Verses About Anxiety and Finding Peace"
 slug: "bible-verses-about-anxiety"
 excerpt: "Feeling overwhelmed by worry and stress? The Bible offers comforting verses to bring peace and reassurance in anxious times. Discover God’s promises and learn how to find lasting peace through faith."
 metaDescription: "Struggling with anxiety? Find comfort and strength in these powerful Bible verses. Learn how God’s Word offers peace, reassurance, and guidance during stressful times."
@@ -12,10 +12,7 @@ featuredImage: "/blog/bible-verses-about-anxiety.webp"
 
 ![Bible Verses About Anxiety: Finding Peace in God’s Word](/blog/bible-verses-about-anxiety.webp)
 
-
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
-
-
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
 Anxiety is something we all face at some point in life. Whether it's worrying about the future, stressing over finances, or feeling overwhelmed by daily responsibilities, anxiety can be exhausting. But did you know that the Bible offers comfort and guidance for those struggling with anxious thoughts?
 
@@ -95,10 +92,8 @@ Knowing these verses is just the first step. Here’s how you can put them into 
 
 Anxiety is a tough battle, but you don’t have to fight it alone. God’s Word is full of encouragement, reminding us that He is always with us. The next time you feel overwhelmed, turn to these Bible verses and lean on God’s promises.
 
-If this post helped you, consider sharing it with someone who might need encouragement today. And if you’d like more faith-based content, be sure to subscribe to our blog or check out other related posts.
-
 Remember: God’s peace is available to you, no matter what you're facing. You are never alone in your struggles.
 
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
 Feeling overwhelmed by worry and stress? The Bible offers comforting verses to bring peace and reassurance in anxious times. Discover God’s promises and learn how to find lasting peace through faith.

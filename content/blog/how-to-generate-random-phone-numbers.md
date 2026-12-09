@@ -75,7 +75,6 @@ return f"({area_code}) {number // 10000}-{number % 10000}"
 print(generate_us_number())
 ```
 
-
 This ensures the number follows a real format while remaining random.
 
 ### **3. Using Excel or Google Sheets**
@@ -85,7 +84,6 @@ If you don’t want to use code, you can generate random phone numbers in Excel 
 ```latex
 ="+1 " & RANDBETWEEN(200, 999) & "-" & RANDBETWEEN(200, 999) & "-" & RANDBETWEEN(1000, 9999)
 ```
-
 
 This will create a random U.S. phone number in the format +1 XXX-XXX-XXXX.
 
@@ -117,4 +115,3 @@ Generating random phone numbers can be incredibly useful for testing, privacy, a
 
 Just remember to use them responsibly and ethically!
 
-If you found this guide helpful, consider subscribing to my blog for more tech tips and privacy hacks. And if you have any questions, drop a comment below—I’d love to help!

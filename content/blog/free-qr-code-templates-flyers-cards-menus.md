@@ -1,5 +1,5 @@
 ---
-title: "Free QR Code Placement Templates for Flyers, Cards, and Menus"
+title: "QR Code Templates for Flyers, Cards and Menus"
 slug: "free-qr-code-templates-flyers-cards-menus"
 excerpt: "Want more people to scan your QR code? Learn how to place them the right way using free templates for flyers, menus, and business cards—no design experience needed."
 metaDescription: "Free QR code placement templates for flyers, menus & business cards. Learn where to put your QR for better scans—plus beginner tips & free downloads."
@@ -8,8 +8,6 @@ lastModified: "2025-06-06T23:52:00.000Z"
 author: "Ugo Charles"
 tags: ["qr code"]
 ---
-
-![](/blog/free-qr-code-templates-flyers-cards-menus.webp)
 
 QR codes are everywhere—on posters, menus, and business cards. But if they’re not placed correctly, they don’t work. That’s the frustrating truth. You might have a great offer, but if the QR code is too small or hidden, people won’t scan it.
 
@@ -213,7 +211,6 @@ Pick one flyer or menu you already use. Download a template. Place your code. Te
 
 Your QR code is just the start—make sure it’s *seen* and *scanned*.
 
-
-Enjoyed this post? Check out [QR Code Use Cases by Industry](https://randomyl.com/blog/qr-code-use-cases-by-industry)
+Enjoyed this post? Check out [QR Code Use Cases by Industry](/blog/qr-code-use-cases-by-industry)
 
 ---

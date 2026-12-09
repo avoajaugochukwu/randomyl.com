@@ -1,5 +1,5 @@
 ---
-title: "Understanding Phone Number Formats: How Are Phone Numbers Structured?"
+title: "Understanding Phone Number Formats and Examples"
 slug: "understanding-phone-number-formats"
 excerpt: "Ever wondered why phone numbers look the way they do? This guide breaks down phone number structures, country codes, and formatting tips to help you dial with confidence."
 metaDescription: "Learn how phone numbers are structured, why formats vary across countries, and how to dial correctly. A beginner-friendly guide to understanding phone number formats and country codes."

@@ -1,5 +1,5 @@
 ---
-title: "25 Team-Building Icebreaker Games (Quick, Fun, Easy)"
+title: "25 Team-Building Icebreaker Games (Quick and Fun)"
 slug: "team-building-icebreaker-games"
 excerpt: "A facilitator's bank of 25 ready-to-run icebreaker games, each with group size, time, materials, and clear step-by-step rules you can use today."
 metaDescription: "25 team-building icebreaker games with group size, timing, materials, and step-by-step rules. Quick, virtual, large-group, and trust-building activities."

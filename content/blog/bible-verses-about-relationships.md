@@ -1,5 +1,5 @@
 ---
-title: "Bible Verses About Relationships: What the Bible Says About Love, Friendship, and Marriage"
+title: "Bible Verses About Relationships and Marriage"
 slug: "bible-verses-about-relationships"
 excerpt: "Discover powerful Bible verses about relationships, love, friendship, and marriage. Learn how to build strong, healthy connections with biblical wisdom."
 metaDescription: "Looking for Bible verses about relationships? This guide explores Scriptures on love, marriage, friendship, and handling conflict, offering biblical wisdom for building strong connections."
@@ -12,8 +12,7 @@ featuredImage: "/blog/bible-verses-about-relationships.webp"
 
 ![Bible Verses About Relationships: What the Bible Says About Love, Friendship, and Marriage](/blog/bible-verses-about-relationships.webp)
 
-
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
 
 ### Introduction
 
@@ -71,4 +70,4 @@ If you’re struggling in a relationship or looking for wisdom, take some time t
 
 What’s your favorite Bible verse about relationships? Let me know in the comments!
 
-**Want to get some inspiring bible verses?** [**Try our random bible verse generator**](https://www.randomanything.io/tools/random-bible-verse-generator).
+Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).

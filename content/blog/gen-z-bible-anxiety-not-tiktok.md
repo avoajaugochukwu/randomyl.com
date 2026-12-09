@@ -1,5 +1,5 @@
 ---
-title: "Why Gen Z is Turning to the Bible for Anxiety—Not TikTok"
+title: "Why Gen Z Turns to the Bible for Anxiety"
 slug: "gen-z-bible-anxiety-not-tiktok"
 excerpt: "In a world of curated content and rising anxiety, Gen Z is quietly finding comfort in an unexpected place: the Bible. This post explores why scripture is becoming a mental health lifeline for the digital generation."
 metaDescription: "Optimized for search: includes “Gen Z,” “Bible,” “TikTok,” “anxiety,” and emotional triggers like “peace” and “authenticity” while staying within ~155 characters."
@@ -8,8 +8,6 @@ lastModified: "2025-05-26T07:16:00.000Z"
 author: "Ugo Charles"
 tags: ["bible"]
 ---
-
-![](/blog/gen-z-bible-anxiety-not-tiktok.webp)
 
 ## Introduction
 
@@ -22,8 +20,6 @@ If you’ve been feeling overwhelmed and wondering why your generation is drawn 
 ---
 
 ## The Digital Dilemma — Why TikTok Isn’t Curing Gen Z’s Anxiety
-
-**Keywords:** TikTok mental health impact, social media anxiety
 
 TikTok is fast, fun, and endlessly scrollable. But beneath the entertainment, it can also be exhausting—especially for young people already feeling anxious.
 
@@ -52,8 +48,6 @@ Using TikTok to relax is like drinking soda when you’re thirsty—it might fee
 
 ## Seeking Solace — Why More Gen Z Are Reaching for Scripture
 
-**Keywords:** Scripture engagement Gen Z, Bible reading habits
-
 As digital fatigue sets in, many Gen Zers are quietly turning to the Bible for peace. Not in big public declarations—but in quiet, personal moments.
 
 Apps like YouVersion are seeing a spike in usage among young adults. These moments of stillness are becoming an antidote to constant scrolling.
@@ -81,8 +75,6 @@ Reading scripture is like walking into a quiet room after being in a loud crowd 
 
 ## Faith Over Filters — Why the Bible Feels Real in a Filtered World
 
-**Keywords:** Gen Z and religion, youth faith trends
-
 Growing up with social media has taught Gen Z how to perform. But after years of filtering their lives, many want something unfiltered and raw—and the Bible offers exactly that.
 
 In scripture, they find broken people, honest stories, and messy faith. It’s not perfect. And that’s why it feels so real.
@@ -108,8 +100,6 @@ Scripture is a mirror that reflects who you really are, not just who you pretend
 ---
 
 ## A Verse a Day — How Scripture Helps with Anxiety
-
-**Keywords:** Bible verses for anxiety, calming Bible verses
 
 When anxiety hits, even simple Bible verses can bring powerful calm. Many Gen Zers use scripture like daily affirmations—something to anchor them when everything else feels shaky.
 
@@ -194,7 +184,6 @@ Because maybe what you're searching for isn’t in the next video—but in the n
 
 **Peace is possible. And you don’t have to do it alone.**
 
-
-Enjoyed this post? Check out [10 Bible Verses for Every Emotion ](https://randomyl.com/blog/bible-verses-for-every-emotion-printable-chart)
+Enjoyed this post? Check out [10 Bible Verses for Every Emotion ](/blog/bible-verses-for-every-emotion-printable-chart)
 
 ---
