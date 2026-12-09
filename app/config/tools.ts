@@ -25,7 +25,7 @@ export const tools: Tool[] = [
     icon: Phone,
     iconColor: '#2563eb',
     route: 'random-phone-number-generator',
-    description: 'Generate valid-format phone numbers for any country or region. Perfect for testing, mock data, or development needs.',
+    description: "Random Phone Number Generator for fake numbers in any country's format. Built for QA tickets and mock data, never for calling anyone.",
     comingSoon: false
   },
   {
@@ -34,7 +34,7 @@ export const tools: Tool[] = [
     icon: Type,
     iconColor: '#16a34a',
     route: 'random-noun-generator',
-    description: 'Create lists of random nouns - concrete, abstract, proper, or themed. Ideal for writing, education, and content creation.',
+    description: 'Random Noun Generator: concrete, abstract, proper or themed nouns, in lists. Handy for writing drills and word games.',
     comingSoon: false
   },
   {
@@ -43,7 +43,7 @@ export const tools: Tool[] = [
     icon: Book,
     iconColor: '#ca8a04',
     route: 'random-bible-verse-generator',
-    description: 'Generate random Bible verses with specific themes, books, or categories. Perfect for daily devotionals, study, or inspiration.',
+    description: 'Random Bible Verse Generator: pick a theme or book, get a verse. Good for a morning devotional or a study group warm-up.',
     comingSoon: false
   },
   {
@@ -52,7 +52,7 @@ export const tools: Tool[] = [
     icon: Box,
     iconColor: '#9333ea',
     route: 'random-object-generator',
-    description: 'Generate random JavaScript objects with custom properties and types. Perfect for testing APIs, mock data, and development.',
+    description: 'Random Object Generator that spits out JavaScript objects with the properties and types you pick. Mock API data without typing it by hand.',
     comingSoon: false
   },
   {
@@ -61,7 +61,7 @@ export const tools: Tool[] = [
     icon: QrCode,
     iconColor: '#f59e0b',
     route: 'random-qr-code-generator',
-    description: 'Generate random QR codes with custom content and styling',
+    description: 'Random QR Code Generator: type a link or some text, get a scannable code. Pick the content type and style, then download.',
     comingSoon: false
   },
   {
@@ -70,7 +70,7 @@ export const tools: Tool[] = [
     icon: Hash,
     iconColor: '#0891b2',
     route: 'random-number-generator',
-    description: 'Pick random numbers in any range: single or bulk, with no-repeat and sorting options. Instant and free.',
+    description: 'Random Number Generator for any range. Roll one or a hundred, skip repeats, sort the pile. Raffles and dice replacements welcome.',
     comingSoon: false
   },
   {
@@ -79,7 +79,7 @@ export const tools: Tool[] = [
     icon: WholeWord,
     iconColor: '#db2777',
     route: 'random-word-generator',
-    description: 'Generate random English words by length or starting letter. Perfect for games, brainstorming, and writing prompts.',
+    description: 'Random Word Generator: English words by length or first letter. Good for a Scattergories round or a stuck writer.',
     comingSoon: false
   },
   {
@@ -88,7 +88,7 @@ export const tools: Tool[] = [
     icon: Palette,
     iconColor: '#7c3aed',
     route: 'pictionary-word-generator',
-    description: 'Random Pictionary and charades words by difficulty, easy for kids, hard for adults. Ready for game night.',
+    description: 'Pictionary Word Generator with easy words for kids and nasty ones for adults. Works for charades too.',
     comingSoon: false
   },
   {
@@ -97,7 +97,7 @@ export const tools: Tool[] = [
     icon: SpellCheck,
     iconColor: '#ea580c',
     route: 'random-adjective-generator',
-    description: 'Generate random adjectives, verbs, nouns, and adverbs by part of speech. Great for writing and grammar practice.',
+    description: 'Random Adjective Generator, plus verbs, nouns and adverbs. Pick a part of speech and get words for grammar practice or a writing prompt.',
     comingSoon: false
   },
   {
@@ -106,7 +106,7 @@ export const tools: Tool[] = [
     icon: ALargeSmall,
     iconColor: '#0d9488',
     route: 'random-letter-generator',
-    description: 'Pick random letters A–Z, uppercase or lowercase, vowels or consonants. Instant and free for games and learning.',
+    description: 'Random Letter Generator, A to Z. Upper or lower case, vowels or consonants only. Picks the letter for Scattergories or a spelling game.',
     comingSoon: false
   },
   {
@@ -115,7 +115,7 @@ export const tools: Tool[] = [
     icon: Droplet,
     iconColor: '#e11d48',
     route: 'random-color-generator',
-    description: 'Generate random colors with hex and RGB codes and live swatches. Perfect for design, art, and inspiration.',
+    description: 'Random Color Generator with hex and RGB codes and a live swatch. For a palette that fights back or a design rut.',
     comingSoon: false
   },
   {
@@ -124,7 +124,7 @@ export const tools: Tool[] = [
     icon: PawPrint,
     iconColor: '#65a30d',
     route: 'random-animal-generator',
-    description: 'Generate random animals from around the world. Great for kids, games, writing prompts, and learning.',
+    description: 'Random Animal Generator from all over the world. A quick pick for kids, drawing games and writing prompts.',
     comingSoon: false
   },
   {
@@ -133,7 +133,7 @@ export const tools: Tool[] = [
     icon: Users,
     iconColor: '#2563eb',
     route: 'random-team-generator',
-    description: 'Paste a list of names and split them into fair, random teams or groups. Free and instant for class and sports.',
+    description: 'Random Team Generator: paste your names, set the number of teams, get a fair split. Made for classes and pickup games.',
     comingSoon: false
   },
   {
@@ -142,7 +142,7 @@ export const tools: Tool[] = [
     icon: Flag,
     iconColor: '#7c3aed',
     route: 'random-country-generator',
-    description: 'Pick random countries from around the world, with flags and capitals. Great for geography, games, and travel ideas.',
+    description: 'Random Country Generator with flags and capitals. Spins up a geography quiz or a pretend holiday.',
     comingSoon: false
   },
   {
@@ -151,7 +151,7 @@ export const tools: Tool[] = [
     icon: Scale,
     iconColor: '#ca8a04',
     route: 'decision-maker',
-    description: 'Type your options and let the decision maker pick one at random. Includes a quick yes-or-no mode.',
+    description: 'Decision Maker: type your options and it picks one. Yes-or-no mode for when dinner is the hard part.',
     comingSoon: false
   },
   {
@@ -160,7 +160,7 @@ export const tools: Tool[] = [
     icon: Quote,
     iconColor: '#db2777',
     route: 'random-sentence-generator',
-    description: 'Generate random sentences for writing prompts, brainstorming, and language practice. Free and instant.',
+    description: 'Random Sentence Generator for writing prompts and language drills. One click, one odd sentence.',
     comingSoon: false
   },
   {
@@ -169,7 +169,7 @@ export const tools: Tool[] = [
     icon: HelpCircle,
     iconColor: '#0891b2',
     route: 'random-question-generator',
-    description: 'Generate random questions and conversation starters: fun, deep, or ice-breakers. Great for groups and games.',
+    description: 'Random Question Generator for ice-breakers, deep talks and dinner-table silence. Pick fun or serious.',
     comingSoon: false
   },
   {
@@ -178,7 +178,7 @@ export const tools: Tool[] = [
     icon: Lightbulb,
     iconColor: '#f59e0b',
     route: 'random-fact-generator',
-    description: 'Discover random, verified true facts across science, space, animals, history, and more. Fun and family-friendly.',
+    description: 'Random Fact Generator: true facts about science, space, animals and history. Family-friendly, and good for winning arguments.',
     comingSoon: false
   },
   {
@@ -187,7 +187,7 @@ export const tools: Tool[] = [
     icon: Smile,
     iconColor: '#eab308',
     route: 'random-emoji-generator',
-    description: 'Generate random emojis by category, copy one or a whole set in a click. Fun for chats, posts, and games.',
+    description: 'Random Emoji Generator by category. Copy one emoji or a whole set in a click.',
     comingSoon: false
   },
   {
@@ -196,7 +196,7 @@ export const tools: Tool[] = [
     icon: Flame,
     iconColor: '#dc2626',
     route: 'truth-or-dare-generator',
-    description: 'Random truth questions and dare challenges by difficulty. Free and instant, perfect for parties and game night.',
+    description: "Truth or Dare Generator with truths and dares by difficulty. Keeps the party moving when everyone says 'truth'.",
     comingSoon: false
   },
   {
@@ -205,7 +205,7 @@ export const tools: Tool[] = [
     icon: AtSign,
     iconColor: '#0d9488',
     route: 'random-username-generator',
-    description: 'Generate unique, available-looking usernames and handles for gaming, social, and sign-ups. Instant and free.',
+    description: 'Random Username Generator for gaming, social and throwaway accounts. Instant handles that look free to claim.',
     comingSoon: false
   },
   {
@@ -214,7 +214,7 @@ export const tools: Tool[] = [
     icon: Drama,
     iconColor: '#7c3aed',
     route: 'character-name-generator',
-    description: 'Generate character names for stories and games: fantasy or realistic, by style. Great for writers and RPGs.',
+    description: 'Character Name Generator for stories, games and RPG campaigns. Fantasy or realistic, in the style you pick.',
     comingSoon: false
   },
   {
@@ -223,7 +223,7 @@ export const tools: Tool[] = [
     icon: Split,
     iconColor: '#0ea5e9',
     route: 'would-you-rather-generator',
-    description: 'Random would-you-rather questions by category: funny, hard, deep, and more. Free and instant, perfect for parties and road trips.',
+    description: 'Would You Rather Generator with funny, hard and deep dilemmas by category. Built for parties and road trips.',
     comingSoon: false
   },
   {
@@ -232,7 +232,7 @@ export const tools: Tool[] = [
     icon: Gem,
     iconColor: '#7c3aed',
     route: 'mood-ring-generator',
-    description: 'Tap for a random mood-ring color and what it means, from calm blue to stressed black. Free and just for fun.',
+    description: 'Mood Ring Generator: tap for a random color and what it says about you, from calm blue to stressed black. Just for fun.',
     comingSoon: false
   },
   {
@@ -241,7 +241,7 @@ export const tools: Tool[] = [
     icon: Brain,
     iconColor: '#0891b2',
     route: 'trivia-questions-generator',
-    description: 'Random trivia questions with answers, across general knowledge, history, science, movies, sports, and more. Free, perfect for quiz night.',
+    description: "Trivia Questions Generator with answers, across history, science, movies, sports and more. Quiz night host, you're covered.",
     comingSoon: false
   },
   {
@@ -250,7 +250,7 @@ export const tools: Tool[] = [
     icon: Hand,
     iconColor: '#db2777',
     route: 'never-have-i-ever-generator',
-    description: 'Random Never Have I Ever prompts by category: classic, funny, party, couples, and kid-friendly. Free and instant for game night.',
+    description: 'Never Have I Ever Generator with prompts by category: classic, funny, party, couples and kid-friendly. Hand over the finger count.',
     comingSoon: false
   },
   {
@@ -259,7 +259,7 @@ export const tools: Tool[] = [
     icon: Blend,
     iconColor: '#9333ea',
     route: 'color-mixer',
-    description: 'Pick two colors and see what they make, like blue and yellow make green. Paint-style color mixing, free and instant.',
+    description: 'Color Mixer: pick two colors and see what they make. Blue and yellow make green, like in paint class.',
     comingSoon: false
   }
 ];

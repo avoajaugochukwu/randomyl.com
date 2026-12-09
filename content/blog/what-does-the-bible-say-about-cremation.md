@@ -17,7 +17,7 @@ Looking for a verse to sit with today? [Pull one from the random Bible verse gen
 
 ### Is Cremation Against Christian Beliefs? Let’s Find Out.
 
-Thinking about what happens after we pass away isn’t the most cheerful topic, but it’s an important one. If you’re wondering, *what does the Bible say about cremation?*—you’re not alone. Many Christians have debated this topic for years, and today, we’re breaking it down in simple terms.
+Thinking about what happens after we pass away isn’t the most cheerful topic, but it’s an important one. If you’re wondering, *what does the Bible say about cremation?* you’re not alone. Many Christians have debated this topic for years, and today, we’re breaking it down in simple terms.
 
 Whether you’re considering cremation for yourself or a loved one, or you’re just curious, let’s explore what the Bible actually says, what Christian traditions teach, and what it all means for you.
 
@@ -47,7 +47,7 @@ From these examples, it’s clear that cremation did happen in biblical times, b
 
 ### 3. Common Christian Beliefs About Cremation
 
-For centuries, Christian tradition favored burial. Many believers held to the idea that since Jesus was buried and resurrected, burial was the best way to honor Him and follow His example. Some Christians also believed in the idea of *bodily resurrection*—that at the end of time, God will raise the dead. This led to concerns about whether cremation would prevent resurrection.
+For centuries, Christian tradition favored burial. Many believers held to the idea that since Jesus was buried and resurrected, burial was the best way to honor Him and follow His example. Some Christians also believed in the idea of *bodily resurrection*. That at the end of time, God will raise the dead. This led to concerns about whether cremation would prevent resurrection.
 
 But here’s the key point: If God can create us from dust, He can certainly resurrect us from ashes. Cremation does not limit God’s power to restore life.
 
@@ -81,7 +81,7 @@ Looking for a verse to sit with today? [Pull one from the random Bible verse gen
 
 So, what does the Bible say about cremation? Not much directly, but it does emphasize respect for the dead and faith in resurrection. Cremation is a personal choice, and whether you choose burial or cremation, the most important thing is trusting in God’s promise of eternal life.
 
-If you found this article helpful, share it with a friend or explore more faith-based topics on our blog. And remember—God’s love isn’t about how we are buried, but how we live our lives!
+If you found this article helpful, share it with a friend or explore more faith-based topics on our blog. And remember, God’s love isn’t about how we are buried, but how we live our lives!
 
 ---
 

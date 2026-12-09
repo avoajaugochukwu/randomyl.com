@@ -17,7 +17,7 @@ featuredImage: "/blog/forgiveness-in-the-bible.webp"
 
 Have you ever struggled to forgive someone who hurt you? Maybe a friend betrayed your trust, or a family member said something that cut deep. Forgiveness is one of the hardest things we can do, yet it’s also one of the most freeing. The Bible talks a lot about forgiveness, not just as something we should do, but as something that transforms us.
 
-If you’ve ever wondered what the Bible says about forgiveness, this post will break it down in simple, practical terms. We’ll explore why forgiveness is important, what Jesus taught about it, and how you can apply it in your own life. By the end, you’ll see that forgiveness isn’t just for the other person—it’s for you too.
+If you’ve ever wondered what the Bible says about forgiveness, this post will break it down in simple, practical terms. We’ll explore why forgiveness is important, what Jesus taught about it, and how you can apply it in your own life. By the end, you’ll see that forgiveness isn’t just for the other person. It’s for you too.
 
 ---
 
@@ -29,7 +29,7 @@ Forgiveness is a central theme in the Bible. From the Old Testament to the New T
 - **Matthew 6:14-15** – *"For if you forgive other people when they sin against you, your heavenly Father will also forgive you. But if you do not forgive others their sins, your Father will not forgive your sins."*
 - **Colossians 3:13** – *"Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you."*
 
-These verses show us that forgiveness is not just encouraged—it’s commanded. But why is it so important?
+These verses show us that forgiveness is not just encouraged. It’s commanded. But why is it so important?
 
 ---
 
@@ -51,15 +51,15 @@ These verses show us that forgiveness is not just encouraged—it’s commanded.
 
 ### Jesus' Teachings on Forgiveness
 
-Jesus made forgiveness a major part of His teachings. He didn’t just talk about it—He lived it. Let’s look at a few key examples:
+Jesus made forgiveness a major part of His teachings. He didn’t just talk about it. He lived it. Let’s look at a few key examples:
 
 - **The Parable of the Unforgiving Servant (Matthew 18:21-35)**
 
-  Peter asked Jesus how many times he should forgive someone—seven times? Jesus replied, *"Not seven times, but seventy-seven times."* Then, He told a story about a servant who was forgiven a massive debt but refused to forgive a small debt owed to him. Jesus’ message? Since God forgives us, we should forgive others generously.
+  Peter asked Jesus how many times he should forgive someone: seven times? Jesus replied, *"Not seven times, but seventy-seven times."* Then, He told a story about a servant who was forgiven a massive debt but refused to forgive a small debt owed to him. Jesus’ message? Since God forgives us, we should forgive others generously.
 
 - **Jesus Forgiving on the Cross (Luke 23:34)**
 
-  Even while suffering on the cross, Jesus said, *"Father, forgive them, for they do not know what they are doing."* This shows that forgiveness isn’t about whether the other person deserves it—it’s about our own hearts.
+  Even while suffering on the cross, Jesus said, *"Father, forgive them, for they do not know what they are doing."* This shows that forgiveness isn’t about whether the other person deserves it. It’s about our own hearts.
 
 - **The Lord’s Prayer (Matthew 6:9-13)**
 
@@ -95,8 +95,8 @@ Forgiveness sounds good in theory, but in real life, it can be difficult. Here a
 
 ### Conclusion: The Power of Forgiveness
 
-Forgiveness is one of the most powerful gifts you can give—to others and to yourself. The Bible teaches that God has forgiven us completely, and in turn, we should extend that grace to those around us. It’s not always easy, but it brings peace, freedom, and healing.
+Forgiveness is one of the most powerful gifts you can give, to others and to yourself. The Bible teaches that God has forgiven us completely, and in turn, we should extend that grace to those around us. It’s not always easy, but it brings peace, freedom, and healing.
 
-If this post resonated with you, take a moment to reflect: Is there someone you need to forgive today? You don’t have to do it alone—ask God for help, and take it one step at a time.
+If this post resonated with you, take a moment to reflect: Is there someone you need to forgive today? You don’t have to do it alone. Ask God for help, and take it one step at a time.
 
 Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).

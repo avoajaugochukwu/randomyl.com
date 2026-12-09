@@ -17,7 +17,7 @@ Looking for a verse to sit with today? [Pull one from the random Bible verse gen
 
 ### Introduction
 
-Relationships are one of the most important parts of life. Whether it’s with family, friends, or a romantic partner, we all crave connection. But relationships can be tricky—how do we know what makes a good relationship? How do we handle conflict? How can we build love that lasts?
+Relationships are one of the most important parts of life. Whether it’s with family, friends, or a romantic partner, we all crave connection. But relationships can be tricky. How do we know what makes a good relationship? How do we handle conflict? How can we build love that lasts?
 
 The Bible has a lot to say about relationships. Whether you’re looking for wisdom on friendship, marriage, or even handling difficult people, Scripture provides guidance and encouragement. In this post, we’ll explore key Bible verses about relationships and how they can help us build strong, healthy connections with others.
 
@@ -27,7 +27,7 @@ One of the most famous Bible verses about love comes from **1 Corinthians 13:4-7
 
 > "Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It does not dishonor others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs. Love does not delight in evil but rejoices with the truth. It always protects, always trusts, always hopes, always perseveres."
 
-This passage is often read at weddings, but its message applies to all relationships. Love is more than just a feeling—it’s an action. It means being patient when someone frustrates you, being kind even when you don’t feel like it, and forgiving rather than holding grudges. When we build relationships on love, they become stronger and more fulfilling.
+This passage is often read at weddings, but its message applies to all relationships. Love is more than just a feeling. It’s an action. It means being patient when someone frustrates you, being kind even when you don’t feel like it, and forgiving rather than holding grudges. When we build relationships on love, they become stronger and more fulfilling.
 
 ### 2. **Friendship: Choosing the Right People**
 
@@ -35,7 +35,7 @@ The Bible also gives wisdom on friendship. Proverbs 18:24 (NIV) says:
 
 > "One who has unreliable friends soon comes to ruin, but there is a friend who sticks closer than a brother."
 
-True friendship isn’t just about having people around—it’s about choosing the right people. Good friends support and encourage you, while toxic friendships can bring you down. Jesus Himself set an example by surrounding Himself with trusted disciples who shared His values. If you want strong, lasting friendships, look for people who uplift you and bring out the best in you.
+True friendship isn’t just about having people around. It’s about choosing the right people. Good friends support and encourage you, while toxic friendships can bring you down. Jesus Himself set an example by surrounding Himself with trusted disciples who shared His values. If you want strong, lasting friendships, look for people who uplift you and bring out the best in you.
 
 ### 3. **Marriage: A Covenant, Not Just a Contract**
 
@@ -43,7 +43,7 @@ Marriage is one of the deepest relationships in life, and the Bible describes it
 
 > "Husbands, love your wives, just as Christ loved the church and gave himself up for her."
 
-This verse emphasizes selfless love. A healthy marriage isn’t about demanding what we want, but about serving and loving our spouse as Christ loves us—unconditionally and sacrificially. Likewise, in **Proverbs 31:10-11**, a virtuous wife is described as someone her husband can trust completely.
+This verse emphasizes selfless love. A healthy marriage isn’t about demanding what we want, but about serving and loving our spouse as Christ loves us, unconditionally and sacrificially. Likewise, in **Proverbs 31:10-11**, a virtuous wife is described as someone her husband can trust completely.
 
 Marriage isn’t always easy, but when both partners commit to loving each other selflessly, it can be one of the most rewarding relationships in life.
 
@@ -53,7 +53,7 @@ Not every relationship is easy. Sometimes, we deal with difficult people, misund
 
 > "Blessed are the peacemakers, for they will be called children of God."
 
-Being a peacemaker doesn’t mean avoiding conflict—it means handling it with wisdom and love. When conflicts arise, the Bible advises us to speak the truth in love (Ephesians 4:15), be slow to anger (James 1:19), and be willing to forgive (Colossians 3:13). Forgiveness isn’t easy, but it frees us from bitterness and allows relationships to heal.
+Being a peacemaker doesn’t mean avoiding conflict. It means handling it with wisdom and love. When conflicts arise, the Bible advises us to speak the truth in love (Ephesians 4:15), be slow to anger (James 1:19), and be willing to forgive (Colossians 3:13). Forgiveness isn’t easy, but it frees us from bitterness and allows relationships to heal.
 
 ### 5. **Trusting God in Your Relationships**
 

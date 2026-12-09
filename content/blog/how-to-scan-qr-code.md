@@ -19,7 +19,7 @@ Need a QR code? [Make one with the free QR code generator](/tools/random-qr-code
 
 Imagine this: You’re at a restaurant, and instead of flipping through a greasy menu, you see a small square with black and white patterns on your table. A sign next to it says, “Scan for Menu.” You’ve heard of QR codes before, but you’re not quite sure how they work. Sound familiar? You’re not alone!
 
-QR codes (Quick Response codes) have become a big part of our daily lives. You’ll find them on product packaging, event tickets, business cards, and even advertisements. They make accessing information quick and easy—no need to type long website addresses. In this guide, I’ll walk you through how to scan a QR code, whether you have an iPhone, Android device, or need an alternative method.
+QR codes (Quick Response codes) have become a big part of our daily lives. You’ll find them on product packaging, event tickets, business cards, and even advertisements. They make accessing information quick and easy, no need to type long website addresses. In this guide, I’ll walk you through how to scan a QR code, whether you have an iPhone, Android device, or need an alternative method.
 
 ### **What Is a QR Code and Why Should You Care?**
 

@@ -12,7 +12,7 @@ tags: ["bible"]
 
 ## Introduction
 
-When it comes to death, few decisions feel as personal—or as spiritually important—as choosing between **burial or cremation**. Many Christians find themselves torn, wondering what the **Bible says** and whether their decision will reflect their faith.
+When it comes to death, few decisions feel as personal, or as spiritually important, as choosing between **burial or cremation**. Many Christians find themselves torn, wondering what the **Bible says** and whether their decision will reflect their faith.
 
 The truth? The Bible doesn’t offer a single rule. But it does give us **stories, symbols, and principles** that can guide us.
 
@@ -32,7 +32,7 @@ Whether you’re planning ahead or facing a recent loss, this guide will help yo
 
 **Burial** is the most common way the dead are honored in the Bible. Abraham buried Sarah. Joseph’s body was moved to be buried in the Promised Land. Even Jesus was buried in a tomb before His resurrection.
 
-Why does this matter? Because **burial represents honor, rest, and resurrection**—key themes throughout Scripture.
+Why does this matter? Because **burial represents honor, rest, and resurrection**, key themes throughout Scripture.
 
 > Picture a family choosing burial to honor both tradition and the hope of resurrection. They feel comfort knowing they’re part of a biblical lineage.
 
@@ -42,17 +42,17 @@ Why does this matter? Because **burial represents honor, rest, and resurrection*
 - It symbolizes **hope in the resurrection**
 - It allows for a **place of remembrance**
 
-🟢 **Takeaway:** Burial isn't a rule—but it does carry deep spiritual meaning.
+🟢 **Takeaway:** Burial isn't a rule. But it does carry deep spiritual meaning.
 
 ---
 
 ## 2. Understanding Cremation in Scripture
 
-Cremation is rarely mentioned in the Bible, and when it is, the context is usually cultural or situational—not theological. Importantly, the **Bible does not prohibit cremation**.
+Cremation is rarely mentioned in the Bible, and when it is, the context is usually cultural or situational, not theological. Importantly, the **Bible does not prohibit cremation**.
 
 That’s good news for people who choose cremation for **financial, environmental, or personal reasons**.
 
-> Imagine someone choosing cremation because it’s simpler and leaves more money for family. Their heart is focused on generosity—a Christlike value.
+> Imagine someone choosing cremation because it’s simpler and leaves more money for family. Their heart is focused on generosity, a Christlike value.
 
 ### Biblical Notes:
 
@@ -82,7 +82,7 @@ The **body** is described in Scripture as a **temple of the Holy Spirit** (1 Cor
 
 ## 4. Practical and Cultural Considerations
 
-Cost, availability, location, family preferences—these all matter. Burial offers a **physical resting place**, but cremation often makes things simpler and more **financially accessible**.
+Cost, availability, location, family preferences. These all matter. Burial offers a **physical resting place**, but cremation often makes things simpler and more **financially accessible**.
 
 > A family scattered across countries chooses cremation so they can gather later for a united memorial. Their love outweighs logistics.
 
@@ -110,7 +110,7 @@ Let’s clear the air on some common misunderstandings.
 
 ### Myth #4: Cremation is disrespectful
 
-➤ **Truth:** Respect depends on **how** the practice is carried out—not what it is.
+➤ **Truth:** Respect depends on **how** the practice is carried out, not what it is.
 
 🟢 **Instead:**
 
@@ -153,7 +153,7 @@ Let your decision be shaped by Scripture, guided by love, and rooted in peace.
 
 If you're unsure, start with a simple step: **talk with your family or pastor**. Write down your preferences. Pray about what matters most.
 
-Your final act can reflect your life’s values—and your hope in something greater.
+Your final act can reflect your life’s values, and your hope in something greater.
 
 Enjoyed this post? Check out [10 Bible Verses for Every Emotion](/blog/bible-verses-for-every-emotion-printable-chart)
 

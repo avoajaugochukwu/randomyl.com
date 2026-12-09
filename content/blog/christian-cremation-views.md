@@ -12,11 +12,11 @@ tags: ["bible"]
 
 When faced with the decision of how to honor a loved one's remains, many Christians find themselves navigating a complex blend of tradition, Scripture, and personal conviction.
 
-The topic of cremation versus burial isn't just a practical choice. For many believers, it’s tied to deeply held views about the body, the afterlife, and what it means to be faithful—even in death.
+The topic of cremation versus burial isn't just a practical choice. For many believers, it’s tied to deeply held views about the body, the afterlife, and what it means to be faithful, even in death.
 
 To better understand how Christians feel today, we asked 100 people from different backgrounds what they thought about cremation. Their answers were surprising, thoughtful, and deeply human.
 
-Whether you're making your own end-of-life plans or supporting a loved one, this post will walk you through what the Bible says about cremation, whether it's considered a sin, and how it compares to burial—all in simple, honest terms.
+Whether you're making your own end-of-life plans or supporting a loved one, this post will walk you through what the Bible says about cremation, whether it's considered a sin, and how it compares to burial, all in simple, honest terms.
 
 ---
 
@@ -45,7 +45,7 @@ Think of the Church as a large family. Not everyone agrees on everything, but ea
 
 The Bible doesn’t explicitly say “yes” or “no” to cremation. Most references to burial simply reflect ancient cultural norms.
 
-Some verses mention burning of bodies, but these were symbolic acts tied to judgment—not instructions for funerals.
+Some verses mention burning of bodies, but these were symbolic acts tied to judgment, not instructions for funerals.
 
 Picture the Bible like a compass. It gives direction, not strict step-by-step instructions.
 
@@ -73,7 +73,7 @@ This is one of the most common concerns for Christians considering cremation. Th
 
 Sin, in Christian teaching, involves knowingly going against God’s will. Since the Bible doesn’t prohibit cremation, and many churches support it, choosing it is not considered sinful.
 
-Think of it like choosing between two ways to honor someone—neither is “wrong,” as long as the heart is right.
+Think of it like choosing between two ways to honor someone: neither is “wrong,” as long as the heart is right.
 
 > “I thought cremation was for people who didn’t believe in God,” said one reader. “Turns out that’s not true.”
 
@@ -106,13 +106,13 @@ Think of it like choosing between two meaningful traditions. Both can honor life
 
 ### Comparison Table:
 
-**Humor twist:** God isn’t tallying up urns vs. caskets—He sees the heart.
+**Humor twist:** God isn’t tallying up urns vs. caskets. He sees the heart.
 
 ---
 
 ## Don’t Fall for These Cremation Myths
 
-There’s a lot of misinformation out there. Here are some common myths—and the truth behind them:
+There’s a lot of misinformation out there. Here are some common myths, and the truth behind them:
 
 ### Myth #1: “Cremation prevents resurrection.”
 
@@ -120,7 +120,7 @@ God created the universe. He can resurrect you from ashes just as easily as from
 
 ### Myth #2: “Christians should never be cremated.”
 
-That’s tradition—not doctrine. Many churches now allow it.
+That’s tradition, not doctrine. Many churches now allow it.
 
 ### Myth #3: “Cremation is a pagan practice.”
 
@@ -141,11 +141,11 @@ Many churches support cremation, especially when done with respect and faith.
 
 **Q1: Is cremation mentioned in the Bible?**
 
-Yes, but not as a rule. There are symbolic stories, but most biblical figures were buried simply because that was the custom—not a command from God.
+Yes, but not as a rule. There are symbolic stories, but most biblical figures were buried simply because that was the custom, not a command from God.
 
 **Q2: Will cremation affect my resurrection?**
 
-Not at all. God’s ability to raise the dead isn’t limited by how a body returns to dust—whether by decay or fire.
+Not at all. God’s ability to raise the dead isn’t limited by how a body returns to dust, whether by decay or fire.
 
 **Q3: Do all Christian denominations agree on cremation?**
 
@@ -159,7 +159,7 @@ Yes. Cremation is generally less expensive, but cost should never outweigh your 
 
 ## Conclusion: Faith, Not Formula
 
-We’ve covered a lot—Christian views on cremation, what the Bible says, myths, costs, and real stories from believers.
+We’ve covered a lot: Christian views on cremation, what the Bible says, myths, costs, and real stories from believers.
 
 Here’s the truth: This decision is personal, spiritual, and worthy of respect.
 
@@ -169,7 +169,7 @@ So what’s one small step you can take?
 
 Start a conversation. Talk to your family. Ask your pastor. Reflect on what matters to you.
 
-Because honoring your life—or a loved one’s—isn’t about method. It’s about meaning.
+Because honoring your life, or a loved one’s, isn’t about method. It’s about meaning.
 
 **You don’t need all the answers today. You just need the courage to ask the right questions.**
 

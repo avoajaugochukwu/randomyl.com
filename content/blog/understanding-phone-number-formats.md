@@ -23,7 +23,7 @@ In this guide, we’ll break down how phone numbers are structured, why they var
 
 ### 1. The Basic Anatomy of a Phone Number
 
-At its core, a phone number is a unique set of digits assigned to a specific phone line. But these digits aren't random—they follow a structured format designed to make dialing efficient and accurate.
+At its core, a phone number is a unique set of digits assigned to a specific phone line. But these digits aren't random. They follow a structured format designed to make dialing efficient and accurate.
 
 Most phone numbers worldwide consist of three key parts:
 
@@ -71,7 +71,7 @@ When dialing internationally, you usually need to enter a country’s **exit cod
 
 `011 + 44 + [London’s area code] + [local number]`
 
-Skipping the country code could mean calling a completely different place—or worse, an invalid number!
+Skipping the country code could mean calling a completely different place, or worse, an invalid number!
 
 ---
 
