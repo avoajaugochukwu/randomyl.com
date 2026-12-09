@@ -28,7 +28,13 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
   if (!post) return {};
 
   const ogImage = post.featuredImage ? `${baseUrl}${post.featuredImage}` : undefined;
-  const base = pageMetadata({ title: post.title, description: post.metaDescription, path: `/blog/${slug}`, type: 'article' });
+  const base = pageMetadata({
+    title: post.title,
+    description: post.metaDescription,
+    path: `/blog/${slug}`,
+    type: 'article',
+    absoluteTitle: post.title.length > 49,
+  });
 
   return {
     ...base,

@@ -19,6 +19,9 @@ export function MarkdownRenderer({
         remarkPlugins={[remarkGfm]}
         rehypePlugins={[rehypeHighlight]}
         components={{
+          pre({ children }) {
+            return <pre tabIndex={0}>{children}</pre>;
+          },
           img({ src, alt }) {
             if (!src || typeof src !== 'string') return null;
             return (
