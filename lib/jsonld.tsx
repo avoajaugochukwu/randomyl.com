@@ -14,7 +14,7 @@ export function orgJsonLd() {
     name: 'Randomyl',
     url: baseUrl,
     logo: `${baseUrl}/icon`,
-    contactPoint: { '@type': 'ContactPoint', email: 'hello@randomyl.com', contactType: 'customer support' },
+    contactPoint: { '@type': 'ContactPoint', url: `${baseUrl}/contact`, contactType: 'customer support' },
   };
 }
 

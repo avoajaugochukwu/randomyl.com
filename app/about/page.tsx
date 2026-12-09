@@ -3,6 +3,7 @@ import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 import { Metadata } from 'next';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { EmailLink } from '@/components/email-link';
 
 export const metadata: Metadata = pageMetadata({
   title: 'About Randomyl',
@@ -79,7 +80,7 @@ export default function AboutPage() {
           <h2 className="text-2xl font-semibold mt-8">Found a mistake?</h2>
           <p className="text-lg">
             A wrong fact, a broken tool, or a word that shouldn&apos;t be on a list:
-            email <a href="mailto:hello@randomyl.com">hello@randomyl.com</a> and
+            email <EmailLink /> and
             we&apos;ll fix it.
           </p>
 

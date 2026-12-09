@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { pageMetadata } from '@/lib/seo';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
+import { EmailLink } from '@/components/email-link';
 
 export const metadata: Metadata = {
   ...pageMetadata({
@@ -38,7 +39,7 @@ export default function TermsOfServicePage() {
         <h2 className="text-2xl font-semibold mt-6 mb-3">Our content and links</h2>
         <p>The site&apos;s text, design and code belong to Randomyl. Links to other sites are for convenience; we don&apos;t control them.</p>
         <h2 className="text-2xl font-semibold mt-6 mb-3">Changes and contact</h2>
-        <p>We may change these terms and will update the date above when we do. Questions: <a href="mailto:hello@randomyl.com">hello@randomyl.com</a>.</p>
+        <p>We may change these terms and will update the date above when we do. Questions: <EmailLink />.</p>
         </div>
       </section>
     </>
