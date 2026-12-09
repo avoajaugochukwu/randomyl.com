@@ -103,7 +103,7 @@ export default function ObjectGenerator() {
             value={type}
             onValueChange={(value) => setType(value || 'word')}
           >
-            <SelectTrigger className="w-full">
+            <SelectTrigger className="w-full" aria-label="Type of value">
               <SelectValue placeholder="Select type" />
             </SelectTrigger>
             <SelectContent>
@@ -198,7 +198,7 @@ export default function ObjectGenerator() {
                       value={advancedOptions.numberOfLetters === '' ? '' : String(advancedOptions.numberOfLetters)}
                       onValueChange={(value) => handleAdvancedOptionChange('numberOfLetters', Number(value) || '')}
                     >
-                      <SelectTrigger className="w-full">
+                      <SelectTrigger className="w-full" aria-label="Number of letters">
                         <SelectValue placeholder="EQUALS" />
                       </SelectTrigger>
                       <SelectContent>
@@ -218,7 +218,7 @@ export default function ObjectGenerator() {
                       value={advancedOptions.numberOfSyllables === '' ? '' : String(advancedOptions.numberOfSyllables)}
                       onValueChange={(value) => handleAdvancedOptionChange('numberOfSyllables', Number(value) || '')}
                     >
-                      <SelectTrigger className="w-full">
+                      <SelectTrigger className="w-full" aria-label="Number of syllables">
                         <SelectValue placeholder="EQUALS" />
                       </SelectTrigger>
                       <SelectContent>

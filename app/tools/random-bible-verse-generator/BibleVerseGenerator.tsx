@@ -161,7 +161,7 @@ export default function BibleVerseGenerator() {
                 onValueChange={(value) => setTranslation(value || 'KJV')}
                 disabled={loading}
               >
-                <SelectTrigger className="w-full">
+                <SelectTrigger className="w-full" aria-label="Bible translation">
                   <SelectValue placeholder="Select a translation" />
                 </SelectTrigger>
                 <SelectContent>
