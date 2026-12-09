@@ -462,7 +462,7 @@ export default function QRGenerator() {
               handleOptionChange('type', value || 'url');
             }}
           >
-            <SelectTrigger className="w-full">
+            <SelectTrigger className="w-full" aria-label="Content type">
               <SelectValue placeholder="Select type of content" />
             </SelectTrigger>
             <SelectContent>
