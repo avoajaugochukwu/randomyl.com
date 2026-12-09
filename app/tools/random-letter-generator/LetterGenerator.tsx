@@ -6,22 +6,15 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
-import { pickLetters } from './letters';
-
-type LetterSet = 'all' | 'vowels' | 'consonants';
-type LetterCase = 'upper' | 'lower';
-
-const POOLS: Record<LetterSet, string[]> = {
-  all: 'abcdefghijklmnopqrstuvwxyz'.split(''),
-  vowels: 'aeiou'.split(''),
-  consonants: 'bcdfghjklmnpqrstvwxyz'.split(''),
-};
+import { buildPool, formatLetter, pickLetters, type LetterCase, type LetterSet } from './letters';
 
 export default function LetterGenerator() {
   const [count, setCount] = useState(1);
   const [letterSet, setLetterSet] = useState<LetterSet>('all');
   const [letterCase, setLetterCase] = useState<LetterCase>('upper');
   const [noRepeats, setNoRepeats] = useState(false);
+  const [exclude, setExclude] = useState('');
+  const [joined, setJoined] = useState(false);
   const [results, setResults] = useState<string[]>([]);
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
@@ -29,20 +22,23 @@ export default function LetterGenerator() {
   const generate = () => {
     setError('');
     const n = Math.max(1, Math.min(count, 50));
-    const pool = POOLS[letterSet];
+    const pool = buildPool(letterSet, exclude);
 
+    if (pool.length === 0) {
+      setError('Every letter in this set is excluded. Remove some letters from the exclude box.');
+      return;
+    }
     if (noRepeats && n > pool.length) {
       setError(`Can't pick ${n} unique letters, there are only ${pool.length} to choose from. Lower the count or turn off "no repeats".`);
       return;
     }
 
-    const out = pickLetters(pool, n, noRepeats).map((l) => (letterCase === 'upper' ? l.toUpperCase() : l.toLowerCase()));
-    setResults(out);
+    setResults(pickLetters(pool, n, noRepeats).map((l) => formatLetter(l, letterCase)));
   };
 
   const copy = () => {
     if (!results.length) return;
-    navigator.clipboard.writeText(results.join(', ')).then(() => {
+    navigator.clipboard.writeText(results.join(joined ? '' : ', ')).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
       toast.success('Copied to clipboard!');
@@ -65,6 +61,7 @@ export default function LetterGenerator() {
             <option value="all">Whole alphabet (A–Z)</option>
             <option value="vowels">Vowels only</option>
             <option value="consonants">Consonants only</option>
+            <option value="scattergories">Scattergories letters (no Q, U, V, X, Y, Z)</option>
           </select>
         </div>
         <div className="flex flex-col gap-1.5">
@@ -74,13 +71,23 @@ export default function LetterGenerator() {
             className="h-9 rounded-md border border-input bg-transparent px-3 text-sm">
             <option value="upper">Uppercase</option>
             <option value="lower">Lowercase</option>
+            <option value="pair">Both (Aa)</option>
           </select>
+        </div>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="exclude">Exclude letters</Label>
+          <Input id="exclude" value={exclude} placeholder="e.g. QXZ"
+            onChange={(e) => setExclude(e.target.value)} />
         </div>
       </div>
 
       <label className="flex items-center gap-2 text-sm cursor-pointer select-none">
         <input type="checkbox" checked={noRepeats} onChange={(e) => setNoRepeats(e.target.checked)} />
         No repeats (unique letters only)
+      </label>
+      <label className="flex items-center gap-2 text-sm cursor-pointer select-none">
+        <input type="checkbox" checked={joined} onChange={(e) => setJoined(e.target.checked)} />
+        Join as one string (like KQTRB)
       </label>
 
       <Button onClick={generate} className="w-full">
@@ -100,9 +107,9 @@ export default function LetterGenerator() {
               {copied ? 'Copied!' : 'Copy'}
             </Button>
           </div>
-          {results.length === 1 ? (
+          {results.length === 1 || joined ? (
             <div className="p-6 border rounded bg-card text-card-foreground text-center">
-              <span className="text-5xl font-bold">{results[0]}</span>
+              <span className="text-5xl font-bold break-all">{results.join('')}</span>
             </div>
           ) : (
             <div className="flex flex-wrap gap-2">
