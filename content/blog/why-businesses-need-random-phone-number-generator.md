@@ -23,7 +23,7 @@ Let’s break down why businesses need a random phone number generator and how i
 
 A **random phone number generator** is a tool that creates valid, but often non-functional, phone numbers for various purposes. These numbers can be used for testing software, protecting privacy, or even managing customer service more effectively.
 
-Think of it like a **disposable email address**—it’s a way to use a phone number without having to commit to a real one. Businesses use these generated numbers in different ways, which we’ll explore below.
+Think of it like a **disposable email address**. It’s a way to use a phone number without having to commit to a real one. Businesses use these generated numbers in different ways, which we’ll explore below.
 
 ---
 

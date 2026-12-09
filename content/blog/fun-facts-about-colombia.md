@@ -28,7 +28,7 @@ Only Brazil, which is far larger, beats it. Colombia is one of just 17 "megadive
 
 ### 3. It has more bird species than any other country
 
-Colombia ranks first on the planet for birds, with around [1,941 recorded species](https://en.wikipedia.org/wiki/Biodiversity_of_Colombia) — more than all of Europe and North America combined.
+Colombia ranks first on the planet for birds, with around [1,941 recorded species](https://en.wikipedia.org/wiki/Biodiversity_of_Colombia), more than all of Europe and North America combined.
 
 ### 4. It also leads the world in orchids
 
@@ -82,7 +82,7 @@ Colombia's culture is a blend of Indigenous, African, and European roots, and it
 
 ### 15. The national sport involves gunpowder
 
-Tejo is Colombia's official national sport. Players throw a heavy steel disc at a clay board holding small gunpowder packets called *mecha* — and a direct hit makes them [explode](https://www.cnn.com/travel/article/tejo-colombia-national-sport). It was declared the national sport by law in 2000.
+Tejo is Colombia's official national sport. Players throw a heavy steel disc at a clay board holding small gunpowder packets called *mecha*, and a direct hit makes them [explode](https://www.cnn.com/travel/article/tejo-colombia-national-sport). It was declared the national sport by law in 2000.
 
 ### 16. Tejo is about 500 years old
 

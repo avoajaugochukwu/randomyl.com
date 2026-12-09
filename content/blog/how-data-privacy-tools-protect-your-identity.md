@@ -30,7 +30,7 @@ A random phone number generator is a tool that creates temporary or disposable p
 - Avoiding spam calls and texts
 - Protecting your privacy on dating apps, job applications, or classified ads
 
-Think of it like using a temporary email address when signing up for a newsletter—you get the benefit without exposing your personal details.
+Think of it like using a temporary email address when signing up for a newsletter. You get the benefit without exposing your personal details.
 
 Some services provide a single-use number that expires quickly, while others offer numbers that can receive texts and calls for a longer period.
 

@@ -35,7 +35,7 @@ One of the most well-known verses about anxiety is **Philippians 4:6-7:**
 
 *“Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which transcends all understanding, will guard your hearts and your minds in Christ Jesus.”*
 
-This verse reminds us that when we feel anxious, we should turn to prayer. Instead of holding onto worry, we can give it to God, trusting that He will take care of us. Imagine carrying a heavy backpack all day—prayer is like setting that burden down and letting God carry it for you.
+This verse reminds us that when we feel anxious, we should turn to prayer. Instead of holding onto worry, we can give it to God, trusting that He will take care of us. Imagine carrying a heavy backpack all day. Prayer is like setting that burden down and letting God carry it for you.
 
 ---
 
@@ -55,7 +55,7 @@ Fear often fuels anxiety, making us doubt and worry about things we can’t cont
 
 *“So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.”*
 
-Think about when a small child is afraid of the dark. They feel safe when a parent is nearby. God is like that parent—always with us, always ready to protect and strengthen us.
+Think about when a small child is afraid of the dark. They feel safe when a parent is nearby. God is like that parent, always with us, always ready to protect and strengthen us.
 
 ---
 
@@ -65,7 +65,7 @@ Sometimes, anxiety feels like an endless loop of worries running through our min
 
 *“Cast all your anxiety on Him because He cares for you.”*
 
-This verse reminds us that we don’t have to handle our worries alone. Imagine throwing a ball to someone—when you cast your anxiety on God, you are giving it over to Him, trusting that He will handle it.
+This verse reminds us that we don’t have to handle our worries alone. Imagine throwing a ball to someone. When you cast your anxiety on God, you are giving it over to Him, trusting that He will handle it.
 
 ---
 
@@ -75,7 +75,7 @@ One of the greatest promises in Scripture is that God offers peace that goes bey
 
 *“Peace I leave with you; my peace I give you. I do not give to you as the world gives. Do not let your hearts be troubled and do not be afraid.”*
 
-This means that no matter what is happening around us, we can find a deep, lasting peace in God. It’s different from temporary relief or distractions—it’s a peace that calms the soul, even in difficult moments.
+This means that no matter what is happening around us, we can find a deep, lasting peace in God. It’s different from temporary relief or distractions. It’s a peace that calms the soul, even in difficult moments.
 
 ---
 

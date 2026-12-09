@@ -1,7 +1,7 @@
 ---
 title: "Truth or Dare Questions: 150+ Ideas for Any Group"
 slug: "truth-or-dare-questions"
-excerpt: "A huge, sorted bank of truth or dare questions you can read straight off the screen — for friends, couples, teens, kids, parties, and over text."
+excerpt: "A huge, sorted bank of truth or dare questions you can read straight off the screen, for friends, couples, teens, kids, parties, and over text."
 metaDescription: "150+ truth or dare questions sorted for friends, couples, teens, kids, parties, and texting. Funny, deep, and clean ideas you can use right now on game night."
 primaryKeyword: "truth or dare questions"
 date: "2026-06-09T12:00:00.000Z"
@@ -10,9 +10,9 @@ author: "Ugo Charles"
 tags: ["games","questions"]
 ---
 
-> Truth or dare works best when the questions fit the crowd. Pick "truth" to answer a question honestly, or "dare" to do a silly challenge. Below are 150+ ideas sorted by who's playing — friends, couples, teens, kids, party groups, and over text — so you can read them right off the screen.
+> Truth or dare works best when the questions fit the crowd. Pick "truth" to answer a question honestly, or "dare" to do a silly challenge. Below are 150+ ideas sorted by who's playing, friends, couples, teens, kids, party groups, and over text, so you can read them right off the screen.
 
-Truth or dare is one of those games that never really goes out of style. It breaks the ice at a party, fills the quiet stretch of a sleepover, and turns a long video call into something you'll actually remember. The trick is matching the questions to the people in the room. A dare that's perfect for a group of teens at a sleepover is all wrong for a table of eight-year-olds — and a get-to-know-you truth that's great for new coworkers would feel flat between two people who've been dating for years.
+Truth or dare is one of those games that never really goes out of style. It breaks the ice at a party, fills the quiet stretch of a sleepover, and turns a long video call into something you'll actually remember. The trick is matching the questions to the people in the room. A dare that's perfect for a group of teens at a sleepover is all wrong for a table of eight-year-olds, and a get-to-know-you truth that's great for new coworkers would feel flat between two people who've been dating for years.
 
 So this isn't one giant pile. It's sorted by crowd and by mood, with separate banks for friends, couples, teens, kids, party groups, and texting. Skim to the section that fits your night and start reading.
 
@@ -20,7 +20,7 @@ So this isn't one giant pile. It's sorted by crowd and by mood, with separate ba
 
 Players take turns. On your turn you choose **truth** or **dare**. If you pick truth, you answer the question honestly. If you pick dare, you do the challenge. Then the turn passes to the next person.
 
-Two rules make the difference between a fun night and an awkward one. First, [agree on boundaries before you start](https://truthordarequest.com/blog/how-to-play-truth-or-dare/) — decide what's off-limits and keep dares "humorous, harmless, and reversible." Second, allow a **pass**. A safe word or a one-pass-per-round rule means nobody gets cornered into something they hate. As [one guide puts it](https://explore.st-aug.edu/exp/truth-or-dare-rules-fun-fair-and-fully-consensual-every-essential-guide-you-need), the goal is to laugh *with* each other, not *at* each other.
+Two rules make the difference between a fun night and an awkward one. First, [agree on boundaries before you start](https://truthordarequest.com/blog/how-to-play-truth-or-dare/), decide what's off-limits and keep dares "humorous, harmless, and reversible." Second, allow a **pass**. A safe word or a one-pass-per-round rule means nobody gets cornered into something they hate. As [one guide puts it](https://explore.st-aug.edu/exp/truth-or-dare-rules-fun-fair-and-fully-consensual-every-essential-guide-you-need), the goal is to laugh *with* each other, not *at* each other.
 
 If you want endless fresh prompts pulled at random instead of scrolling a list, our [truth or dare generator](/tools/truth-or-dare-generator) does exactly that. But the banks below are built to read off the screen as-is.
 
@@ -107,7 +107,7 @@ Mix these into any game. They stay safe, silly, and reversible.
 
 ### Mildly embarrassing dares
 
-59. Call a friend and sing "Happy Birthday" — it's not their birthday.
+59. Call a friend and sing "Happy Birthday". It's not their birthday.
 60. Wear your shirt backward until your next turn.
 61. Let someone draw a small mustache on you.
 62. Post a deliberately cheesy status and leave it up for 10 minutes.
@@ -167,7 +167,7 @@ These are split into sweet and a separate suggestive bank you can skip entirely 
 
 ### Spicy for couples (18+)
 
-Keep these suggestive and playful — a private game just for the two of you.
+Keep these suggestive and playful, a private game just for the two of you.
 
 96. What's the most attractive outfit you've ever seen me in?
 97. What's a compliment you've thought about me but never said out loud?
@@ -287,11 +287,11 @@ The best games are the ones tuned to the people in the room. Read the crowd, kee
 
 ### What are good truth questions?
 
-Good truth questions match the group's comfort level and invite a real answer rather than a one-word reply. For new groups, lean on light get-to-know-you questions; for close friends, you can go deeper. The best ones are open-ended — "what's a moment that changed how you see things?" beats "do you like pizza?" — because they spark a story instead of a yes or no.
+Good truth questions match the group's comfort level and invite a real answer rather than a one-word reply. For new groups, lean on light get-to-know-you questions; for close friends, you can go deeper. The best ones are open-ended, "what's a moment that changed how you see things?" beats "do you like pizza?" because they spark a story instead of a yes or no.
 
 ### What are some good dares?
 
-Strong dares are funny, harmless, and reversible — think singing in an accent, doing a silly dance, or showing an embarrassing photo. Avoid anything dangerous, mean, or that someone can't undo. A reliable test: if it might hurt someone, break something, or cause lasting embarrassment, swap it for a sillier option. The goal is a laugh everyone shares.
+Strong dares are funny, harmless, and reversible. Think singing in an accent, doing a silly dance, or showing an embarrassing photo. Avoid anything dangerous, mean, or that someone can't undo. A reliable test: if it might hurt someone, break something, or cause lasting embarrassment, swap it for a sillier option. The goal is a laugh everyone shares.
 
 ### How do you play truth or dare over text?
 
@@ -299,4 +299,4 @@ Take turns choosing truth or dare in your chat. If they pick truth, you send a q
 
 ### Is truth or dare safe for kids?
 
-Yes, as long as you use a clean question bank and set boundaries first. Stick to imaginative, silly prompts — superpowers, animal impressions, favorite foods — and keep dares physical and harmless, like dancing like a robot or hopping like a bunny. Agree on what's off-limits before you start and always allow a pass so every kid stays comfortable.
+Yes, as long as you use a clean question bank and set boundaries first. Stick to imaginative, silly prompts, superpowers, animal impressions, favorite foods, and keep dares physical and harmless, like dancing like a robot or hopping like a bunny. Agree on what's off-limits before you start and always allow a pass so every kid stays comfortable.

@@ -2,7 +2,7 @@
 title: "Women of the Bible: Stories of Strength and Faith"
 slug: "women-of-the-bible-stories-of-strength-courage-and-faith"
 excerpt: "Women of the Bible and their stories of strength, courage and faith, from Eve to Mary."
-metaDescription: "Discover the inspiring stories of women in the Bible—leaders, warriors, queens, and mothers—who displayed faith, courage, and wisdom. Learn how their legacy continues to impact us today."
+metaDescription: "Discover the inspiring stories of women in the Bible, leaders, warriors, queens, and mothers, who displayed faith, courage, and wisdom. Learn how their legacy continues to impact us today."
 primaryKeyword: "women of the bible"
 date: "2025-03-02T03:53:00.000Z"
 lastModified: "2025-05-03T22:05:00.000Z"
@@ -13,7 +13,7 @@ featuredImage: "/blog/women-of-the-bible-stories-of-strength-courage-and-faith.w
 
 ![Women of the Bible: Stories of Strength, Courage, and Faith](/blog/women-of-the-bible-stories-of-strength-courage-and-faith.webp)
 
-The Bible is filled with incredible stories of faith, resilience, and wisdom. While many people are familiar with the prominent male figures—Moses, David, and Paul—there are also extraordinary women whose stories have shaped history. These women displayed remarkable strength, intelligence, and courage, often in times when society gave them little power.
+The Bible is filled with incredible stories of faith, resilience, and wisdom. While many people are familiar with the prominent male figures, Moses, David, and Paul, there are also extraordinary women whose stories have shaped history. These women displayed remarkable strength, intelligence, and courage, often in times when society gave them little power.
 
 In this post, we’ll explore some of the most inspiring women in the Bible, what we can learn from their stories, and why their legacy still matters today.
 
@@ -29,11 +29,11 @@ Ruth’s story is one of love, loyalty, and second chances. After losing her hus
 
 > “Where you go, I will go, and where you stay, I will stay.” (Ruth 1:16)
 
-Her commitment to Naomi led her to Bethlehem, where she eventually married Boaz. Ruth’s life took a remarkable turn—she became the great-grandmother of King David and an ancestor of Jesus. Her story teaches us about faithfulness, kindness, and how our choices can impact future generations.
+Her commitment to Naomi led her to Bethlehem, where she eventually married Boaz. Ruth’s life took a remarkable turn. She became the great-grandmother of King David and an ancestor of Jesus. Her story teaches us about faithfulness, kindness, and how our choices can impact future generations.
 
 ## **3. Esther: The Queen Who Saved Her People**
 
-Esther’s story is like something out of a movie—an ordinary Jewish girl becomes a queen and ends up saving her entire people from destruction. When a plot was discovered to wipe out the Jewish population, Esther risked her life by approaching the king uninvited (which could have resulted in her execution). Through courage and wisdom, she exposed the evil plan and protected her people.
+Esther’s story is like something out of a movie, an ordinary Jewish girl becomes a queen and ends up saving her entire people from destruction. When a plot was discovered to wipe out the Jewish population, Esther risked her life by approaching the king uninvited (which could have resulted in her execution). Through courage and wisdom, she exposed the evil plan and protected her people.
 
 Her famous moment of bravery is captured in these words:
 

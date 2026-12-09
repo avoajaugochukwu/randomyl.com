@@ -40,7 +40,7 @@ However, the Bible does talk a lot about honoring God with our bodies:
 - *“Do you not know that your bodies are temples of the Holy Spirit?”* (1 Corinthians 6:19-20)
 - *“Whatever you do, do it all for the glory of God.”* (1 Corinthians 10:31)
 
-Some interpret these verses to mean that anything we do to our bodies—whether it’s eating, dressing, or getting tattoos—should honor God. If a tattoo is meaningful and represents faith, love, or something good, is it really dishonoring God? That’s a question each person must answer for themselves.
+Some interpret these verses to mean that anything we do to our bodies, whether it’s eating, dressing, or getting tattoos, should honor God. If a tattoo is meaningful and represents faith, love, or something good, is it really dishonoring God? That’s a question each person must answer for themselves.
 
 ### 3. Do Tattoos Go Against Christianity’s Values?
 
