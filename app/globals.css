@@ -626,6 +626,7 @@
 .art-body blockquote p { margin: 0; }
 .art-body img { border-radius: 14px; border: 1px solid var(--hair); margin: 32px auto; }
 .art-body pre { background: var(--ink); color: var(--paper); border-radius: 14px; padding: 22px; overflow-x: auto; margin: 0 0 26px; font-size: 14px; line-height: 1.6; }
+.art-body pre code.hljs { overflow-x: visible; }
 .art-body code { font-family: var(--mono); font-size: .92em; }
 .art-body :not(pre) > code { background: var(--paper-2); border: 1px solid var(--hair); border-radius: 5px; padding: 2px 6px; }
 .art-body hr { border: 0; border-top: 1px solid var(--hair); margin: 44px 0; }
