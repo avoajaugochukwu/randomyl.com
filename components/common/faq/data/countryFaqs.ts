@@ -35,7 +35,7 @@ export const countryFaqs: FAQItemType[] = [
     id: 6,
     question: 'Does each result include the flag and capital city?',
     answer:
-      'Yes. Every card shows the flag, the country name, its capital city and its continent. A few countries split their capital: South Africa lists Pretoria, Cape Town and Bloemfontein.',
+      'Yes. Every card shows the flag, the country name, its capital city and its continent. Some countries split their capital between cities, like South Africa (Pretoria, Cape Town, Bloemfontein) and Bolivia (Sucre, La Paz), so the card lists each one.',
   },
   {
     id: 7,

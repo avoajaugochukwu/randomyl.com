@@ -14,7 +14,7 @@ export const teamFaqs: FAQItemType[] = [
   {
     id: 3,
     question: "Can I set the number of people per team instead?",
-    answer: "Yes. Change 'Split by' to 'People per team' and enter the size you want. No team goes over that size. If the numbers don't divide evenly, some teams get one fewer person. For example, 10 people in teams of 3 gives teams of 3, 3, 2 and 2."
+    answer: "Yes. Change 'Split by' to 'People per team' and enter the size you want. No team goes over that size, and teams stay as even as possible. For example, 10 people in teams of 3 gives teams of 3, 3, 2 and 2."
   },
   {
     id: 4,
@@ -49,7 +49,7 @@ export const teamFaqs: FAQItemType[] = [
   {
     id: 10,
     question: "How do I make random groups of 2, 3 or 4?",
-    answer: "Set 'Split by' to 'People per team' and enter 2, 3 or 4. For 24 students in pairs, that gives 12 pairs. If the count doesn't divide evenly, a few groups have one person fewer."
+    answer: "Set 'Split by' to 'People per team' and enter 2, 3 or 4. For 24 students in pairs, that gives 12 pairs. If the count doesn't divide evenly, some groups are a little smaller."
   },
   {
     id: 11,
