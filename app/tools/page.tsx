@@ -20,7 +20,7 @@ export default function ToolsPage() {
     <>
       <Hero
         title="The Generators"
-        description="Every Randomyl tool in one place — pick one, tune it, and roll. Free, instant, and no sign-up required."
+        description="Every Randomyl tool in one place: pick one, tune it, and roll. Free, instant, and no sign-up required."
         tag={`Tools · ${liveCount} live`}
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools' }]}
       />

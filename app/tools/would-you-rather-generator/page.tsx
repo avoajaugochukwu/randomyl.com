@@ -10,7 +10,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Would You Rather Generator',
-  description: 'Free would you rather generator. Get random would-you-rather questions — funny, hard, deep, food, gross, and kid-friendly. Instant, no sign-up.',
+  description: 'Free would you rather generator. Get random would-you-rather questions: funny, hard, deep, food, gross, and kid-friendly. Instant, no sign-up.',
   path: '/tools/would-you-rather-generator',
 });
 
@@ -26,7 +26,7 @@ export default function WouldYouRatherGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Would You Rather Generator"
-        description="Get random would-you-rather questions by category — funny, hard, deep, food, gross, and kid-friendly. Free, instant, perfect for parties, road trips, and game night."
+        description="Get random would-you-rather questions by category: funny, hard, deep, food, gross, and kid-friendly. Free, instant, perfect for parties, road trips, and game night."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Would You Rather Generator' }]}
       />

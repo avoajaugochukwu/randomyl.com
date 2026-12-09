@@ -4,12 +4,12 @@ export const numberFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "How does the random number generator work?",
-    answer: "You set a minimum and maximum, choose how many numbers you want, and click Generate. The tool picks numbers within that range right in your browser — nothing is sent to a server, so it's instant and private."
+    answer: "You set a minimum and maximum, choose how many numbers you want, and click Generate. The tool picks numbers within that range right in your browser, nothing is sent to a server, so it's instant and private."
   },
   {
     id: 2,
     question: "Can I generate numbers with no repeats?",
-    answer: "Yes. Turn on 'No repeats (unique numbers only)' and every number in your result will be different. Just make sure your range is at least as large as the number of values you're requesting — you can't draw 10 unique numbers from a range of 5."
+    answer: "Yes. Turn on 'No repeats (unique numbers only)' and every number in your result will be different. Just make sure your range is at least as large as the number of values you're requesting: you can't draw 10 unique numbers from a range of 5."
   },
   {
     id: 3,
@@ -19,7 +19,7 @@ export const numberFaqs: FAQItemType[] = [
   {
     id: 4,
     question: "Can I generate a number between 1 and 10, or 1 and 100?",
-    answer: "Absolutely — that's the most common use. Set the minimum to 1 and the maximum to 10 (or 100, or any value) and generate. You can also sort the results low-to-high or high-to-low."
+    answer: "Absolutely: that's the most common use. Set the minimum to 1 and the maximum to 10 (or 100, or any value) and generate. You can also sort the results low-to-high or high-to-low."
   },
   {
     id: 5,

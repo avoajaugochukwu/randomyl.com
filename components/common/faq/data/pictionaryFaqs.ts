@@ -4,15 +4,15 @@ export const pictionaryFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "How does the Pictionary word generator work?",
-    answer: "Pick a game (Pictionary or charades), choose a difficulty, set how many words you want, and click Generate. You'll get random prompts instantly — no setup, no cards, no sign-up."
+    answer: "Pick a game (Pictionary or charades), choose a difficulty, set how many words you want, and click Generate. You'll get random prompts instantly: no setup, no cards, no sign-up."
   },
   {
     id: 2,
     question: "What's the difference between the difficulty levels?",
     answer: [
-      "• Easy — short, simple words like 'cat' or 'sun', great for kids and quick rounds.",
-      "• Medium — everyday objects and scenes like 'lighthouse' or 'snowman'.",
-      "• Hard — abstract ideas and phrases like 'photosynthesis' or 'time travel' for a real challenge."
+      "• Easy: short, simple words like 'cat' or 'sun', great for kids and quick rounds.",
+      "• Medium: everyday objects and scenes like 'lighthouse' or 'snowman'.",
+      "• Hard: abstract ideas and phrases like 'photosynthesis' or 'time travel' for a real challenge."
     ]
   },
   {
@@ -33,7 +33,7 @@ export const pictionaryFaqs: FAQItemType[] = [
   {
     id: 6,
     question: "Do I need to install anything or sign up?",
-    answer: "No. It runs free in your browser with no account and no app to install — just open the page and start playing."
+    answer: "No. It runs free in your browser with no account and no app to install, just open the page and start playing."
   },
   {
     id: 7,

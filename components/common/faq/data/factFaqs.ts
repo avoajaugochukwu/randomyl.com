@@ -5,7 +5,7 @@ export const factFaqs: FAQItemType[] = [
     id: 1,
     question: 'How does the random fact generator work?',
     answer:
-      'Pick a category (or leave it on "All facts"), choose how many facts you want, and press Generate. The tool instantly draws facts at random from a curated list, right in your browser. There is no waiting, no sign-up, and no API calls — everything happens on your device.',
+      'Pick a category (or leave it on "All facts"), choose how many facts you want, and press Generate. The tool instantly draws facts at random from a curated list, right in your browser. There is no waiting, no sign-up, and no API calls, everything happens on your device.',
   },
   {
     id: 2,

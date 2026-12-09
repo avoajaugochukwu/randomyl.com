@@ -4,12 +4,12 @@ export const teamFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "How does the random team generator work?",
-    answer: "Paste your list of names, choose how many teams you want, and click Generate. The tool shuffles everyone randomly and spreads them across your teams right in your browser — nothing is sent to a server, so it's instant and private."
+    answer: "Paste your list of names, choose how many teams you want, and click Generate. The tool shuffles everyone randomly and spreads them across your teams right in your browser, nothing is sent to a server, so it's instant and private."
   },
   {
     id: 2,
     question: "How do I enter the names?",
-    answer: "Type or paste names into the box — one per line works best, but you can also separate them with commas. Blank lines and extra spaces are ignored automatically, so you don't have to tidy up your list first."
+    answer: "Type or paste names into the box, one per line works best, but you can also separate them with commas. Blank lines and extra spaces are ignored automatically, so you don't have to tidy up your list first."
   },
   {
     id: 3,
@@ -24,12 +24,12 @@ export const teamFaqs: FAQItemType[] = [
   {
     id: 5,
     question: "Can I re-shuffle the teams?",
-    answer: "Absolutely. Just click Generate again for a brand-new random split. Re-shuffle as many times as you like until you get a line-up everyone is happy with — it's completely free every time."
+    answer: "Absolutely. Just click Generate again for a brand-new random split. Re-shuffle as many times as you like until you get a line-up everyone is happy with, it's completely free every time."
   },
   {
     id: 6,
     question: "What's the difference between teams and groups?",
-    answer: "Nothing functional — it's just the label. Use the team version for sports and competitions, or the group version for classroom and project breakouts. Both shuffle and split your names exactly the same way."
+    answer: "Nothing functional: it's just the label. Use the team version for sports and competitions, or the group version for classroom and project breakouts. Both shuffle and split your names exactly the same way."
   },
   {
     id: 7,

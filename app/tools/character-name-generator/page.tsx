@@ -25,7 +25,7 @@ export default function CharacterNameGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Character Name Generator"
-        description="Generate character names for stories and games — fantasy or realistic, by style and gender. Free, instant, perfect for writers and RPGs."
+        description="Generate character names for stories and games: fantasy or realistic, by style and gender. Free, instant, perfect for writers and RPGs."
         tag="Generator · Names & Writing"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Character Name Generator' }]}
       />

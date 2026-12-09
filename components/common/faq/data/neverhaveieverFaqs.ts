@@ -5,7 +5,7 @@ export const neverhaveieverFaqs: FAQItemType[] = [
     id: 1,
     question: 'How does the Never Have I Ever generator work?',
     answer:
-      'Choose a category (or leave it on "All categories"), pick how many prompts you want, and press Generate. The tool instantly pulls random Never Have I Ever statements from a curated list, right in your browser — no waiting and no sign-up.',
+      'Choose a category (or leave it on "All categories"), pick how many prompts you want, and press Generate. The tool instantly pulls random Never Have I Ever statements from a curated list, right in your browser, no waiting and no sign-up.',
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ export const neverhaveieverFaqs: FAQItemType[] = [
     id: 4,
     question: 'Is it appropriate for all ages?',
     answer:
-      'Yes. The prompts are family-friendly, with a dedicated "For kids" category for younger players. There is nothing explicit — the party and couples sets are playful rather than crude.',
+      'Yes. The prompts are family-friendly, with a dedicated "For kids" category for younger players. There is nothing explicit, the party and couples sets are playful rather than crude.',
   },
   {
     id: 5,

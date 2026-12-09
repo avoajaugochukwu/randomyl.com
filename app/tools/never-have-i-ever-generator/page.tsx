@@ -10,7 +10,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Never Have I Ever Generator',
-  description: 'Free Never Have I Ever generator. Random prompts by category — classic, funny, party, couples, and kid-friendly. Instant, no sign-up.',
+  description: 'Free Never Have I Ever generator. Random prompts by category: classic, funny, party, couples, and kid-friendly. Instant, no sign-up.',
   path: '/tools/never-have-i-ever-generator',
 });
 
@@ -26,7 +26,7 @@ export default function NeverHaveIEverGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Never Have I Ever Generator"
-        description="Get random Never Have I Ever prompts by category — classic, funny, party, couples, and kid-friendly. Free, instant, perfect for parties and game night."
+        description="Get random Never Have I Ever prompts by category: classic, funny, party, couples, and kid-friendly. Free, instant, perfect for parties and game night."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Never Have I Ever Generator' }]}
       />

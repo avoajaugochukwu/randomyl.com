@@ -30,7 +30,7 @@ export default function PartOfSpeechGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Adjective Generator"
-        description="Generate random adjectives, verbs, nouns, and adverbs — just pick a part of speech and roll. Free and instant, for writing prompts, grammar practice, and games."
+        description="Generate random adjectives, verbs, nouns, and adverbs, just pick a part of speech and roll. Free and instant, for writing prompts, grammar practice, and games."
         tag="Generator · Words & Language"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Adjective Generator' }]}
       />

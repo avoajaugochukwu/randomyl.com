@@ -4,12 +4,12 @@ export const posFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "What kinds of words can this generator make?",
-    answer: "Pick a part of speech — adjective, verb, noun, or adverb — and the tool generates random words of exactly that type. Switch between them anytime with a single tap."
+    answer: "Pick a part of speech: adjective, verb, noun, or adverb, and the tool generates random words of exactly that type. Switch between them anytime with a single tap."
   },
   {
     id: 2,
     question: "Can I generate random adjectives?",
-    answer: "Yes — adjectives are the default. You'll get descriptive words like 'brave', 'radiant', or 'rugged', perfect for writing, naming, and describing-word exercises."
+    answer: "Yes: adjectives are the default. You'll get descriptive words like 'brave', 'radiant', or 'rugged', perfect for writing, naming, and describing-word exercises."
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ export const posFaqs: FAQItemType[] = [
   {
     id: 5,
     question: "Is it useful for teachers and students?",
-    answer: "Very. It's great for grammar lessons, ESL practice, parts-of-speech worksheets, and Mad Libs-style activities — and every word is family-friendly."
+    answer: "Very. It's great for grammar lessons, ESL practice, parts-of-speech worksheets, and Mad Libs-style activities, and every word is family-friendly."
   },
   {
     id: 6,

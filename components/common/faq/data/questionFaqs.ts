@@ -5,7 +5,7 @@ export const questionFaqs: FAQItemType[] = [
     id: 1,
     question: 'How does the random question generator work?',
     answer:
-      'Pick a category (or leave it on "All questions"), choose how many questions you want, and press Generate. The tool instantly draws questions at random from a curated list, right in your browser. There is no waiting, no sign-up, and no API calls — everything happens on your device.',
+      'Pick a category (or leave it on "All questions"), choose how many questions you want, and press Generate. The tool instantly draws questions at random from a curated list, right in your browser. There is no waiting, no sign-up, and no API calls, everything happens on your device.',
   },
   {
     id: 2,

@@ -26,7 +26,7 @@ export default function TriviaGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Trivia Questions Generator"
-        description="Get random trivia questions with answers — general knowledge, history, science, movies, music, sports, and animals. Free, instant, perfect for quiz night and the classroom."
+        description="Get random trivia questions with answers: general knowledge, history, science, movies, music, sports, and animals. Free, instant, perfect for quiz night and the classroom."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Trivia Questions Generator' }]}
       />

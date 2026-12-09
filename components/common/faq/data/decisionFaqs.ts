@@ -4,17 +4,17 @@ export const decisionFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "How does the decision maker work?",
-    answer: "Type in your choices, then click Decide. The tool picks one of them at random right in your browser — nothing is sent to a server, so it's instant and private. There's also a quick yes-or-no mode for simple calls."
+    answer: "Type in your choices, then click Decide. The tool picks one of them at random right in your browser, nothing is sent to a server, so it's instant and private. There's also a quick yes-or-no mode for simple calls."
   },
   {
     id: 2,
     question: "How do I enter my options?",
-    answer: "Put one option per line in the text box, or separate them with commas — both work. Blank lines and extra spaces are ignored, so you don't have to tidy your list up first."
+    answer: "Put one option per line in the text box, or separate them with commas, both work. Blank lines and extra spaces are ignored, so you don't have to tidy your list up first."
   },
   {
     id: 3,
     question: "Is the choice really random and fair?",
-    answer: "Yes. Every option has an equal chance of being chosen, and the pick is made fresh each time you click Decide. There's no hidden bias and no memory of previous results — it's like rolling a fair die over your list."
+    answer: "Yes. Every option has an equal chance of being chosen, and the pick is made fresh each time you click Decide. There's no hidden bias and no memory of previous results, it's like rolling a fair die over your list."
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ export const decisionFaqs: FAQItemType[] = [
   {
     id: 6,
     question: "Can it handle a long list of options?",
-    answer: "Absolutely. You can add as many options as you like — a handful or dozens — and each one still gets an equal chance of being picked. Just keep one per line (or comma-separated) and click Decide."
+    answer: "Absolutely. You can add as many options as you like, a handful or dozens, and each one still gets an equal chance of being picked. Just keep one per line (or comma-separated) and click Decide."
   },
   {
     id: 7,

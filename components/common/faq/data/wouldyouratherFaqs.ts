@@ -5,7 +5,7 @@ export const wouldyouratherFaqs: FAQItemType[] = [
     id: 1,
     question: 'How does the would you rather generator work?',
     answer:
-      'Choose a category (or leave it on "All categories"), pick how many questions you want, and press Generate. The tool instantly pulls random would-you-rather dilemmas from a curated list, right in your browser — no waiting, no sign-up, and nothing to install.',
+      'Choose a category (or leave it on "All categories"), pick how many questions you want, and press Generate. The tool instantly pulls random would-you-rather dilemmas from a curated list, right in your browser: no waiting, no sign-up, and nothing to install.',
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ export const wouldyouratherFaqs: FAQItemType[] = [
     id: 4,
     question: 'How do you play would you rather?',
     answer:
-      'One person reads a question out loud, and everyone has to pick one of the two options — no choosing "neither" or "both." It is even more fun when players explain why they chose what they did, which usually sparks a good debate.',
+      'One person reads a question out loud, and everyone has to pick one of the two options, no choosing "neither" or "both." It is even more fun when players explain why they chose what they did, which usually sparks a good debate.',
   },
   {
     id: 5,

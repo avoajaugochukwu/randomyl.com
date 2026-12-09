@@ -9,8 +9,8 @@ import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Color Mixer — What Two Colors Make',
-  description: 'Free color mixer. Pick two colors and see what they make — like blue and yellow make green. Paint-style color mixing, instant, no sign-up.',
+  title: 'Color Mixer: What Two Colors Make',
+  description: 'Free color mixer. Pick two colors and see what they make, like blue and yellow make green. Paint-style color mixing, instant, no sign-up.',
   path: '/tools/color-mixer',
 });
 
@@ -26,7 +26,7 @@ export default function ColorMixerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Color Mixer"
-        description="Pick two colors and see what they make — like blue and yellow make green. Based on paint-style mixing, instant and free."
+        description="Pick two colors and see what they make, like blue and yellow make green. Based on paint-style mixing, instant and free."
         tag="Generator · Color & Design"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Color Mixer' }]}
       />

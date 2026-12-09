@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!words) return {};
   const U = L.toUpperCase();
   return pageMetadata({
-    title: `Words That Start With ${U} — ${words.length} Common Words`,
+    title: `Words That Start With ${U}: ${words.length} Common Words`,
     description: `A handy list of ${words.length} common English words that start with the letter ${U}, grouped by length (3–8+ letters). Great for word games, Wordle, Scrabble, and writing.`,
     path: `/words-that-start-with/${L}`,
   });
@@ -66,7 +66,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title={`Words That Start With ${U}`}
-        description={`${words.length} common English words that begin with the letter ${U}${sample ? ` — like ${sample}` : ''}. Grouped by length, perfect for word games, Wordle openers, Scrabble, and writing.`}
+        description={`${words.length} common English words that begin with the letter ${U}${sample ? `, like ${sample}` : ''}. Grouped by length, perfect for word games, Wordle openers, Scrabble, and writing.`}
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },
@@ -93,7 +93,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
         <p className="prose-intro">
           There are plenty of everyday words that start with <strong>{U}</strong>. Below are{' '}
           <strong>{words.length}</strong> common ones, sorted into groups by how many letters they
-          have so you can quickly find the right fit — a short 3-letter answer, a 5-letter Wordle
+          have so you can quickly find the right fit, a short 3-letter answer, a 5-letter Wordle
           opener, or a longer word for Scrabble and crosswords. Want a single pick at random? Use the
           button above, or the{' '}
           <Link href="/tools/random-word-generator">random word generator</Link>.
@@ -123,7 +123,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
               opening guess that starts with {U}.
             </li>
             <li>
-              <strong>Scrabble &amp; Words With Friends:</strong> longer words score more — scan the
+              <strong>Scrabble &amp; Words With Friends:</strong> longer words score more: scan the
               7- and 8-letter groups for high-value plays.
             </li>
             <li>
@@ -142,7 +142,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
           <h3>How many words start with the letter {U}?</h3>
           <p>
             English has thousands of words beginning with {U}, including rare and technical terms.
-            This page lists {words.length} of the most common, everyday words that start with {U} —
+            This page lists {words.length} of the most common, everyday words that start with {U}, 
             the ones you are most likely to actually use.
           </p>
           <h3>What is a good 5-letter word that starts with {U}?</h3>

@@ -25,7 +25,7 @@ export default function SentenceGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Sentence Generator"
-        description="Generate complete, varied random sentences for writing prompts, brainstorming, and language practice — fresh every time. Free, instant, no sign-up."
+        description="Generate complete, varied random sentences for writing prompts, brainstorming, and language practice, fresh every time. Free, instant, no sign-up."
         tag="Generator · Words & Language"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Sentence Generator' }]}
       />

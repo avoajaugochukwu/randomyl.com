@@ -4,18 +4,18 @@ export const animalFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "How does the random animal generator work?",
-    answer: "Pick a category (or leave it on 'All animals'), choose how many animals you want, and press Generate. The tool instantly picks animals at random from its built-in lists right in your browser — no waiting, no sign-up, and nothing sent to a server."
+    answer: "Pick a category (or leave it on 'All animals'), choose how many animals you want, and press Generate. The tool instantly picks animals at random from its built-in lists right in your browser: no waiting, no sign-up, and nothing sent to a server."
   },
   {
     id: 2,
     question: "What animal categories can I choose from?",
     answer: [
       "You can pull from any of these groups, or mix them all together with 'All animals':",
-      "• Mammals — lions, elephants, foxes, and more",
-      "• Birds — eagles, owls, penguins, parrots",
-      "• Reptiles & amphibians — turtles, frogs, lizards, snakes",
-      "• Sea life — dolphins, octopuses, sharks, seahorses",
-      "• Insects & bugs — butterflies, bees, ladybugs, beetles"
+      "• Mammals: lions, elephants, foxes, and more",
+      "• Birds: eagles, owls, penguins, parrots",
+      "• Reptiles & amphibians: turtles, frogs, lizards, snakes",
+      "• Sea life: dolphins, octopuses, sharks, seahorses",
+      "• Insects & bugs: butterflies, bees, ladybugs, beetles"
     ]
   },
   {

@@ -10,7 +10,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random Letter Generator',
-  description: 'Free random letter generator. Pick random letters A–Z — uppercase or lowercase, vowels or consonants, one or many at a time. Instant, no sign-up.',
+  description: 'Free random letter generator. Pick random letters A–Z: uppercase or lowercase, vowels or consonants, one or many at a time. Instant, no sign-up.',
   path: '/tools/random-letter-generator',
 });
 
@@ -26,7 +26,7 @@ export default function LetterGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Letter Generator"
-        description="Pick random letters from A to Z — uppercase or lowercase, the whole alphabet or just vowels or consonants. Free, instant, no sign-up."
+        description="Pick random letters from A to Z: uppercase or lowercase, the whole alphabet or just vowels or consonants. Free, instant, no sign-up."
         tag="Generator · Words & Language"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Letter Generator' }]}
       />

@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!words) return {};
   const U = L.toUpperCase();
   return pageMetadata({
-    title: `Words That End In ${U} — ${words.length} Common Words`,
+    title: `Words That End In ${U}: ${words.length} Common Words`,
     description: `A handy list of ${words.length} common English words that end in the letter ${U}, grouped by length (3–8+ letters). Great for word games, Wordle, Scrabble, and rhymes.`,
     path: `/words-that-end-in/${L}`,
   });
@@ -67,7 +67,7 @@ export default async function WordsEndingInPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title={`Words That End In ${U}`}
-        description={`${words.length} common English words that end in the letter ${U}${sample ? ` — like ${sample}` : ''}. Grouped by length, perfect for word games, Wordle, Scrabble, and rhymes.`}
+        description={`${words.length} common English words that end in the letter ${U}${sample ? `, like ${sample}` : ''}. Grouped by length, perfect for word games, Wordle, Scrabble, and rhymes.`}
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },
@@ -93,7 +93,7 @@ export default async function WordsEndingInPage({ params }: Props) {
 
         {rare ? (
           <p className="prose-intro">
-            Very few English words end in the letter <strong>{U}</strong> — here are the most common
+            Very few English words end in the letter <strong>{U}</strong>: here are the most common
             ones. If you need more options for a word game, browse{' '}
             <Link href="/words-that-end-in">other ending letters</Link> or the{' '}
             <Link href="/words-that-start-with">words that start with each letter</Link>.
@@ -101,7 +101,7 @@ export default async function WordsEndingInPage({ params }: Props) {
         ) : (
           <p className="prose-intro">
             Plenty of everyday words end in <strong>{U}</strong>. Below are <strong>{words.length}</strong>{' '}
-            common ones, sorted by length so you can quickly find the right fit — a short 3-letter
+            common ones, sorted by length so you can quickly find the right fit, a short 3-letter
             answer, a 5-letter Wordle solution, or a longer word for Scrabble and crosswords. Want a
             single pick at random? Use the button above, or the{' '}
             <Link href="/tools/random-word-generator">random word generator</Link>.
@@ -156,7 +156,7 @@ export default async function WordsEndingInPage({ params }: Props) {
           </p>
           <h3>What is a good 5-letter word that ends in {U}?</h3>
           <p>
-            Check the 5-letter group above — five-letter words ending in {U} are useful for solving
+            Check the 5-letter group above, five-letter words ending in {U} are useful for solving
             Wordle once you know the final letter.
           </p>
           <h3>Where can I get a random word that ends in {U}?</h3>

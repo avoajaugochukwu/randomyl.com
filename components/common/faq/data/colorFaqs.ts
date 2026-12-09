@@ -11,7 +11,7 @@ export const colorFaqs: FAQItemType[] = [
     id: 2,
     question: 'What is the difference between HEX and RGB?',
     answer:
-      'They are two ways of writing the same color. HEX is a six-digit code like #A1B2C3, commonly used in CSS and design tools. RGB lists the red, green, and blue amounts separately, like rgb(161, 178, 195). Use whichever format your app, stylesheet, or design program prefers — they describe an identical color.',
+      'They are two ways of writing the same color. HEX is a six-digit code like #A1B2C3, commonly used in CSS and design tools. RGB lists the red, green, and blue amounts separately, like rgb(161, 178, 195). Use whichever format your app, stylesheet, or design program prefers, they describe an identical color.',
   },
   {
     id: 3,

@@ -11,7 +11,7 @@ export const truthordareFaqs: FAQItemType[] = [
     id: 2,
     question: 'What is the difference between truth, dare, and mixed?',
     answer:
-      'Truth gives you a question to answer honestly. Dare gives you a fun challenge to act out. Mixed randomly chooses one or the other each time you generate, so you never know whether you will get a question or a challenge — just like the classic party game.',
+      'Truth gives you a question to answer honestly. Dare gives you a fun challenge to act out. Mixed randomly chooses one or the other each time you generate, so you never know whether you will get a question or a challenge, just like the classic party game.',
   },
   {
     id: 3,
@@ -23,14 +23,14 @@ export const truthordareFaqs: FAQItemType[] = [
     id: 4,
     question: 'Is the content family-friendly and clean?',
     answer:
-      'Yes. Every truth and dare is written to be wholesome and broadly appropriate for teens, families, and group gatherings. There is nothing involving alcohol, anything romantic of a sexual nature, or unsafe physical challenges — just clean, lighthearted fun.',
+      'Yes. Every truth and dare is written to be wholesome and broadly appropriate for teens, families, and group gatherings. There is nothing involving alcohol, anything romantic of a sexual nature, or unsafe physical challenges, just clean, lighthearted fun.',
   },
   {
     id: 5,
     question: 'How do you play truth or dare?',
     answer: [
       'Gather a group and decide on a play order, then take turns.',
-      'On your turn, choose truth or dare — or use Mixed to let the generator decide for you.',
+      'On your turn, choose truth or dare, or use Mixed to let the generator decide for you.',
       'Generate a prompt and either answer the question honestly or complete the dare.',
       'Pass to the next player and keep going for as many rounds as you like.',
     ],

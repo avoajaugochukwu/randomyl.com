@@ -10,7 +10,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random Number Generator',
-  description: 'Free random number generator. Pick numbers between any range, generate multiple at once, with no repeats and sorting. Instant, no sign-up — for raffles, games, lotteries, and testing.',
+  description: 'Free random number generator. Pick numbers between any range, generate multiple at once, with no repeats and sorting. Instant, no sign-up: for raffles, games, lotteries, and testing.',
   path: '/tools/random-number-generator',
 });
 
@@ -30,7 +30,7 @@ export default function NumberGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Number Generator"
-        description="Pick a random number in any range — one at a time or in bulk, with no-repeat and sorting options. Free, instant, and no sign-up required."
+        description="Pick a random number in any range: one at a time or in bulk, with no-repeat and sorting options. Free, instant, and no sign-up required."
         tag="Generator · Numbers & Utility"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Number Generator' }]}
       />

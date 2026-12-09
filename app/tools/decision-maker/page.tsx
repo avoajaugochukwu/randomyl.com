@@ -30,7 +30,7 @@ export default function DecisionMakerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Decision Maker"
-        description="Can't decide? Type your options and let the decision maker pick one at random — fair, fast, and unbiased. Free, no sign-up."
+        description="Can't decide? Type your options and let the decision maker pick one at random: fair, fast, and unbiased. Free, no sign-up."
         tag="Generator · Decisions"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Decision Maker' }]}
       />

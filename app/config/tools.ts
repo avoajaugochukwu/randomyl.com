@@ -70,7 +70,7 @@ export const tools: Tool[] = [
     icon: Hash,
     iconColor: '#0891b2',
     route: 'random-number-generator',
-    description: 'Pick random numbers in any range — single or bulk, with no-repeat and sorting options. Instant and free.',
+    description: 'Pick random numbers in any range: single or bulk, with no-repeat and sorting options. Instant and free.',
     comingSoon: false
   },
   {
@@ -88,7 +88,7 @@ export const tools: Tool[] = [
     icon: Palette,
     iconColor: '#7c3aed',
     route: 'pictionary-word-generator',
-    description: 'Random Pictionary and charades words by difficulty — easy for kids, hard for adults. Ready for game night.',
+    description: 'Random Pictionary and charades words by difficulty, easy for kids, hard for adults. Ready for game night.',
     comingSoon: false
   },
   {
@@ -169,7 +169,7 @@ export const tools: Tool[] = [
     icon: HelpCircle,
     iconColor: '#0891b2',
     route: 'random-question-generator',
-    description: 'Generate random questions and conversation starters — fun, deep, or ice-breakers. Great for groups and games.',
+    description: 'Generate random questions and conversation starters: fun, deep, or ice-breakers. Great for groups and games.',
     comingSoon: false
   },
   {
@@ -187,7 +187,7 @@ export const tools: Tool[] = [
     icon: Smile,
     iconColor: '#eab308',
     route: 'random-emoji-generator',
-    description: 'Generate random emojis by category — copy one or a whole set in a click. Fun for chats, posts, and games.',
+    description: 'Generate random emojis by category, copy one or a whole set in a click. Fun for chats, posts, and games.',
     comingSoon: false
   },
   {
@@ -196,7 +196,7 @@ export const tools: Tool[] = [
     icon: Flame,
     iconColor: '#dc2626',
     route: 'truth-or-dare-generator',
-    description: 'Random truth questions and dare challenges by difficulty. Free and instant — perfect for parties and game night.',
+    description: 'Random truth questions and dare challenges by difficulty. Free and instant, perfect for parties and game night.',
     comingSoon: false
   },
   {
@@ -214,7 +214,7 @@ export const tools: Tool[] = [
     icon: Drama,
     iconColor: '#7c3aed',
     route: 'character-name-generator',
-    description: 'Generate character names for stories and games — fantasy or realistic, by style. Great for writers and RPGs.',
+    description: 'Generate character names for stories and games: fantasy or realistic, by style. Great for writers and RPGs.',
     comingSoon: false
   },
   {
@@ -223,7 +223,7 @@ export const tools: Tool[] = [
     icon: Split,
     iconColor: '#0ea5e9',
     route: 'would-you-rather-generator',
-    description: 'Random would-you-rather questions by category — funny, hard, deep, and more. Free and instant, perfect for parties and road trips.',
+    description: 'Random would-you-rather questions by category: funny, hard, deep, and more. Free and instant, perfect for parties and road trips.',
     comingSoon: false
   },
   {
@@ -232,7 +232,7 @@ export const tools: Tool[] = [
     icon: Gem,
     iconColor: '#7c3aed',
     route: 'mood-ring-generator',
-    description: 'Tap for a random mood-ring color and what it means — from calm blue to stressed black. Free and just for fun.',
+    description: 'Tap for a random mood-ring color and what it means, from calm blue to stressed black. Free and just for fun.',
     comingSoon: false
   },
   {
@@ -241,7 +241,7 @@ export const tools: Tool[] = [
     icon: Brain,
     iconColor: '#0891b2',
     route: 'trivia-questions-generator',
-    description: 'Random trivia questions with answers, across general knowledge, history, science, movies, sports, and more. Free — perfect for quiz night.',
+    description: 'Random trivia questions with answers, across general knowledge, history, science, movies, sports, and more. Free, perfect for quiz night.',
     comingSoon: false
   },
   {
@@ -250,7 +250,7 @@ export const tools: Tool[] = [
     icon: Hand,
     iconColor: '#db2777',
     route: 'never-have-i-ever-generator',
-    description: 'Random Never Have I Ever prompts by category — classic, funny, party, couples, and kid-friendly. Free and instant for game night.',
+    description: 'Random Never Have I Ever prompts by category: classic, funny, party, couples, and kid-friendly. Free and instant for game night.',
     comingSoon: false
   },
   {
@@ -259,7 +259,7 @@ export const tools: Tool[] = [
     icon: Blend,
     iconColor: '#9333ea',
     route: 'color-mixer',
-    description: 'Pick two colors and see what they make — like blue and yellow make green. Paint-style color mixing, free and instant.',
+    description: 'Pick two colors and see what they make, like blue and yellow make green. Paint-style color mixing, free and instant.',
     comingSoon: false
   }
 ];

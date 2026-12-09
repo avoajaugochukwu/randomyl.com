@@ -9,7 +9,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Truth or Dare Generator',
-  description: 'Free truth or dare generator. Random clean truth questions and dare challenges by difficulty — perfect for parties, sleepovers, and game night.',
+  description: 'Free truth or dare generator. Random clean truth questions and dare challenges by difficulty: perfect for parties, sleepovers, and game night.',
   path: '/tools/truth-or-dare-generator',
 });
 
@@ -25,7 +25,7 @@ export default function TruthOrDareGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Truth or Dare Generator"
-        description="Random clean truth questions and dare challenges by difficulty — truths only, dares only, or a mix. Free, instant, and ready for game night."
+        description="Random clean truth questions and dare challenges by difficulty: truths only, dares only, or a mix. Free, instant, and ready for game night."
         tag="Generator · Games & Fun"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Truth or Dare' }]}
       />

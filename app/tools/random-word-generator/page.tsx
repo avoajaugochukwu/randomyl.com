@@ -30,7 +30,7 @@ export default function WordGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Word Generator"
-        description="Generate random English words — filter by length or starting letter, single or in bulk. Perfect for word games, brainstorming, and writing prompts."
+        description="Generate random English words: filter by length or starting letter, single or in bulk. Perfect for word games, brainstorming, and writing prompts."
         tag="Generator · Words & Language"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Word Generator' }]}
       />

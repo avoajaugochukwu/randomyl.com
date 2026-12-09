@@ -19,7 +19,7 @@ export const letterFaqs: FAQItemType[] = [
   {
     id: 4,
     question: "What does the 'No repeats' option do?",
-    answer: "When 'No repeats' is on, every letter in the result is unique — none are picked twice. If you ask for more letters than the selected pool holds (for example 10 unique vowels when there are only 5), you'll see a friendly message instead of a result."
+    answer: "When 'No repeats' is on, every letter in the result is unique, none are picked twice. If you ask for more letters than the selected pool holds (for example 10 unique vowels when there are only 5), you'll see a friendly message instead of a result."
   },
   {
     id: 5,
@@ -41,6 +41,6 @@ export const letterFaqs: FAQItemType[] = [
   {
     id: 7,
     question: "Is it free and private?",
-    answer: "Completely free, no sign-up, and it runs entirely in your browser — your choices and results never leave your device."
+    answer: "Completely free, no sign-up, and it runs entirely in your browser, your choices and results never leave your device."
   }
 ];

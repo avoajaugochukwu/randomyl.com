@@ -10,7 +10,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Pictionary Word Generator',
-  description: 'Free Pictionary and charades word generator. Get random words by difficulty (easy, medium, hard) for kids and adults. No sign-up — perfect for game night.',
+  description: 'Free Pictionary and charades word generator. Get random words by difficulty (easy, medium, hard) for kids and adults. No sign-up, perfect for game night.',
   path: '/tools/pictionary-word-generator',
 });
 
@@ -30,7 +30,7 @@ export default function PictionaryGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Pictionary Word Generator"
-        description="Random words for Pictionary and charades, by difficulty — easy for kids, hard for adults. Free, instant, and ready for game night."
+        description="Random words for Pictionary and charades, by difficulty, easy for kids, hard for adults. Free, instant, and ready for game night."
         tag="Generator · Games & Fun"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Pictionary Generator' }]}
       />

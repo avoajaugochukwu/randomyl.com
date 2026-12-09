@@ -30,7 +30,7 @@ export default function TeamGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Team Generator"
-        description="Paste your names and split them into fair, random teams in seconds — re-shuffle as often as you like. Free, instant, no sign-up."
+        description="Paste your names and split them into fair, random teams in seconds, re-shuffle as often as you like. Free, instant, no sign-up."
         tag="Generator · Groups & Picking"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Team Generator' }]}
       />

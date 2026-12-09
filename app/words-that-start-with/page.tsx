@@ -29,7 +29,7 @@ export default function WordsHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Words That Start With Every Letter"
-        description="Pick a letter to see a list of common English words that start with it, grouped by length — handy for Wordle, Scrabble, crosswords, and word games."
+        description="Pick a letter to see a list of common English words that start with it, grouped by length: handy for Wordle, Scrabble, crosswords, and word games."
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },

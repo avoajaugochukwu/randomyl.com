@@ -45,7 +45,7 @@ export default function Home() {
               <p className="lede">
                 Stop wasting time fabricating test data, word lists, or
                 placeholder content by hand. Randomyl spins up exactly what you
-                need in seconds — so you can focus on what you actually do best.
+                need in seconds, so you can focus on what you actually do best.
               </p>
               <div className="hero-cta">
                 <Link className="btn btn-accent" href="/tools">

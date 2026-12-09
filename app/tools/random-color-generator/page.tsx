@@ -9,7 +9,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random Color Generator',
-  description: 'Free random color generator with hex and RGB codes and live swatches. Generate a single color or a whole palette instantly — perfect for design and inspiration.',
+  description: 'Free random color generator with hex and RGB codes and live swatches. Generate a single color or a whole palette instantly, perfect for design and inspiration.',
   path: '/tools/random-color-generator',
 });
 
@@ -25,7 +25,7 @@ export default function ColorGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Color Generator"
-        description="Generate random colors with hex and RGB codes and live swatches — one color or a whole palette. Free, instant, no sign-up."
+        description="Generate random colors with hex and RGB codes and live swatches, one color or a whole palette. Free, instant, no sign-up."
         tag="Generator · Design & Color"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Color Generator' }]}
       />

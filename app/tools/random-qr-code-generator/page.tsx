@@ -17,7 +17,7 @@ export default function QRGeneratorPage() {
     <>
       <Hero
         title="QR Code Generator"
-        description="Generate QR codes with custom content and styling — scannable, exportable, and ready to embed anywhere."
+        description="Generate QR codes with custom content and styling: scannable, exportable, and ready to embed anywhere."
         tag="Generator · Marketing & Web"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'QR Code Generator' }]}
       />

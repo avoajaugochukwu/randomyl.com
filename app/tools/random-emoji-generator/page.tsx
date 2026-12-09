@@ -9,7 +9,7 @@ import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random Emoji Generator',
-  description: 'Free random emoji generator. Get random emojis by category — copy one or a whole set in a tap. Fun for chats, captions, and games.',
+  description: 'Free random emoji generator. Get random emojis by category, copy one or a whole set in a tap. Fun for chats, captions, and games.',
   path: '/tools/random-emoji-generator',
 });
 

@@ -1,5 +1,5 @@
 // Verified, evergreen facts sourced via Perplexity (sonar, grounded) and human-reviewed 2026-06-09.
-// Client-side data — the generator serves these instantly with no runtime API call.
+// Client-side data: the generator serves these instantly with no runtime API call.
 
 export type FactCategory = 'science' | 'space' | 'animals' | 'history' | 'humanBody' | 'geography' | 'food';
 

@@ -35,7 +35,7 @@ export default function LetterGenerator() {
     const pool = POOLS[letterSet];
 
     if (noRepeats && n > pool.length) {
-      setError(`Can't pick ${n} unique letters — there are only ${pool.length} to choose from. Lower the count or turn off "no repeats".`);
+      setError(`Can't pick ${n} unique letters, there are only ${pool.length} to choose from. Lower the count or turn off "no repeats".`);
       return;
     }
 

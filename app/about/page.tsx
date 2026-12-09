@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = pageMetadata({
   title: 'About',
-  description: 'Learn about Randomyl — our collection of fast, free random generator tools and the team behind them.',
+  description: 'Learn about Randomyl: our collection of fast, free random generator tools and the team behind them.',
   path: '/about',
 });
 

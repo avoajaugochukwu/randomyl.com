@@ -32,7 +32,7 @@ export function Footer() {
           <div className="foot-brand">
             <div className="nm">Randomyl</div>
             <p>
-              Your go-to platform for generating random data of any type — fast,
+              Your go-to platform for generating random data of any type, fast,
               free, and no account required.
             </p>
           </div>

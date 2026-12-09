@@ -9,7 +9,7 @@ export const wordFaqs: FAQItemType[] = [
   {
     id: 2,
     question: "Can I get words of a specific length?",
-    answer: "Yes. Use the 'Word length' dropdown to get only 3, 4, 5, 6, 7, or 8-letter words — handy for crosswords, Wordle-style games, and puzzles. Leave it on 'Any length' for a full mix."
+    answer: "Yes. Use the 'Word length' dropdown to get only 3, 4, 5, 6, 7, or 8-letter words: handy for crosswords, Wordle-style games, and puzzles. Leave it on 'Any length' for a full mix."
   },
   {
     id: 3,
@@ -41,6 +41,6 @@ export const wordFaqs: FAQItemType[] = [
   {
     id: 7,
     question: "Is it free and private?",
-    answer: "Completely free, no sign-up, and it runs entirely in your browser — your filters and results never leave your device."
+    answer: "Completely free, no sign-up, and it runs entirely in your browser, your filters and results never leave your device."
   }
 ];

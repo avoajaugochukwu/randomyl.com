@@ -23,7 +23,7 @@ export interface MixResult {
   hex: string;
 }
 
-// Subtractive (paint / pigment) mixing — what people mean by "what does X and Y make".
+// Subtractive (paint / pigment) mixing, what people mean by "what does X and Y make".
 // Keys are the two color keys sorted alphabetically and joined with "+".
 export const mixes: Record<string, MixResult> = {
   'blue+red': { name: 'Purple', hex: '#7c3aed' },

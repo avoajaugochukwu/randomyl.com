@@ -11,7 +11,7 @@ export const sentenceFaqs: FAQItemType[] = [
     id: 2,
     question: 'Are the generated sentences grammatical?',
     answer:
-      'Yes. The templates are written as complete English sentences, and the word banks are chosen so they fit those patterns. The result reads as proper, grammatical English — though the meaning is intentionally random and sometimes playful.',
+      'Yes. The templates are written as complete English sentences, and the word banks are chosen so they fit those patterns. The result reads as proper, grammatical English, though the meaning is intentionally random and sometimes playful.',
   },
   {
     id: 3,
@@ -45,6 +45,6 @@ export const sentenceFaqs: FAQItemType[] = [
     id: 7,
     question: 'Is the random sentence generator free?',
     answer:
-      'Yes, it is completely free with no sign-up required. Everything runs instantly in your browser — there are no API calls, no limits, and no cost.',
+      'Yes, it is completely free with no sign-up required. Everything runs instantly in your browser: there are no API calls, no limits, and no cost.',
   },
 ];

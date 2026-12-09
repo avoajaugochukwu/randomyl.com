@@ -60,7 +60,7 @@ export default function ColorMixer() {
         )}
       </p>
       <p className="text-center text-sm text-muted-foreground">
-        Based on paint / pigment (subtractive) mixing — the kind you do with paints, markers, and dyes.
+        Based on paint / pigment (subtractive) mixing: the kind you do with paints, markers, and dyes.
       </p>
     </div>
   );

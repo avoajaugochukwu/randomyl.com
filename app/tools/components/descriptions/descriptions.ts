@@ -121,7 +121,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   number: {
     about: {
       title: "Random Number Generator",
-      description: "Our random number generator picks numbers in any range you set, instantly and right in your browser. Generate a single number or thousands at once, force unique results with no repeats, and sort them however you like — no sign-up and no limits."
+      description: "Our random number generator picks numbers in any range you set, instantly and right in your browser. Generate a single number or thousands at once, force unique results with no repeats, and sort them however you like, no sign-up and no limits."
     },
     features: [
       "Any minimum and maximum range",
@@ -129,7 +129,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
       "No-repeat (unique) mode",
       "Sort low-to-high, high-to-low, or random order",
       "One-click copy",
-      "Runs fully in your browser — fast and private"
+      "Runs fully in your browser, fast and private"
     ],
     useCases: [
       "Raffles and giveaway draws",
@@ -143,7 +143,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   word: {
     about: {
       title: "Random Word Generator",
-      description: "Our random word generator produces real English words on demand. Filter by exact length or starting letter, generate one word or a whole list, and copy your results in a click — perfect for games, brainstorming, and beating writer's block."
+      description: "Our random word generator produces real English words on demand. Filter by exact length or starting letter, generate one word or a whole list, and copy your results in a click: perfect for games, brainstorming, and beating writer's block."
     },
     features: [
       "Filter by word length",
@@ -173,7 +173,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
       "Kid-friendly and adult-friendly words",
       "Generate one word or a whole round",
       "Copy the full list",
-      "No sign-up — start playing instantly"
+      "No sign-up: start playing instantly"
     ],
     useCases: [
       "Family game night",
@@ -187,7 +187,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   pos: {
     about: {
       title: "Random Adjective Generator",
-      description: "Our part-of-speech generator gives you random adjectives, verbs, nouns, and adverbs at the tap of a button. Pick the word type you need and generate a list instantly — ideal for writing exercises, grammar lessons, and word games."
+      description: "Our part-of-speech generator gives you random adjectives, verbs, nouns, and adverbs at the tap of a button. Pick the word type you need and generate a list instantly: ideal for writing exercises, grammar lessons, and word games."
     },
     features: [
       "Adjectives, verbs, nouns, and adverbs",
@@ -231,7 +231,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   color: {
     about: {
       title: "Random Color Generator",
-      description: "Our random color generator creates colors at random and shows each one as a live swatch with its hex and RGB codes. Generate a single color or a full palette and copy the codes in one click — perfect for design and inspiration."
+      description: "Our random color generator creates colors at random and shows each one as a live swatch with its hex and RGB codes. Generate a single color or a full palette and copy the codes in one click, perfect for design and inspiration."
     },
     features: [
       "Live color swatches",
@@ -275,7 +275,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   team: {
     about: {
       title: "Random Team Generator",
-      description: "Our random team generator takes your list of names and splits them into fair, random teams or groups. Just paste names, choose how many teams you want, and shuffle — perfect for class, sports, and game night."
+      description: "Our random team generator takes your list of names and splits them into fair, random teams or groups. Just paste names, choose how many teams you want, and shuffle: perfect for class, sports, and game night."
     },
     features: [
       "Paste any list of names",
@@ -341,7 +341,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   sentence: {
     about: {
       title: "Random Sentence Generator",
-      description: "Our random sentence generator builds complete, varied sentences from curated word banks. Generate one sentence or a batch to spark writing, warm up, or practice a language — fresh every time."
+      description: "Our random sentence generator builds complete, varied sentences from curated word banks. Generate one sentence or a batch to spark writing, warm up, or practice a language, fresh every time."
     },
     features: [
       "Complete, grammatical sentences",
@@ -385,7 +385,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   fact: {
     about: {
       title: "Random Fact Generator",
-      description: "Our random fact generator surfaces fascinating, verified true facts across science, space, animals, history, the human body, geography, and food. Every fact is human-reviewed and evergreen — generate one or a whole batch to learn something new."
+      description: "Our random fact generator surfaces fascinating, verified true facts across science, space, animals, history, the human body, geography, and food. Every fact is human-reviewed and evergreen, generate one or a whole batch to learn something new."
     },
     features: [
       "Hand-verified, accurate facts",
@@ -407,7 +407,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   emoji: {
     about: {
       title: "Random Emoji Generator",
-      description: "Our random emoji generator picks emojis at random from categories like faces, animals, food, and symbols. Generate a single emoji or a whole string and copy them in a tap — fun for chats, captions, and games."
+      description: "Our random emoji generator picks emojis at random from categories like faces, animals, food, and symbols. Generate a single emoji or a whole string and copy them in a tap: fun for chats, captions, and games."
     },
     features: [
       "Pick by category or all emojis",
@@ -429,7 +429,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   truthordare: {
     about: {
       title: "Truth or Dare Generator",
-      description: "Our truth or dare generator delivers random truth questions and dare challenges by difficulty, so the game never stalls. Choose truths, dares, or a mix and keep the laughs coming — no cards needed."
+      description: "Our truth or dare generator delivers random truth questions and dare challenges by difficulty, so the game never stalls. Choose truths, dares, or a mix and keep the laughs coming, no cards needed."
     },
     features: [
       "Random truths and dares",
@@ -473,7 +473,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   charname: {
     about: {
       title: "Character Name Generator",
-      description: "Our character name generator creates names for stories, games, and worlds — fantasy or realistic, in a range of styles. Generate a list of options to name heroes, villains, NPCs, and everyone in between."
+      description: "Our character name generator creates names for stories, games, and worlds: fantasy or realistic, in a range of styles. Generate a list of options to name heroes, villains, NPCs, and everyone in between."
     },
     features: [
       "Fantasy and realistic styles",
@@ -495,7 +495,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   wouldyourather: {
     about: {
       title: "Would You Rather Generator",
-      description: "Our would-you-rather generator serves up random either-or questions across categories — funny, hard, deep, food, gross, and kid-friendly. Pick a category or mix them all for an endless supply of dilemmas to debate."
+      description: "Our would-you-rather generator serves up random either-or questions across categories: funny, hard, deep, food, gross, and kid-friendly. Pick a category or mix them all for an endless supply of dilemmas to debate."
     },
     features: [
       "Seven categories, from funny to deep",
@@ -517,7 +517,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   moodring: {
     about: {
       title: "Mood Ring Generator",
-      description: "Our mood ring generator gives you a random mood-ring color and what it traditionally means — from calm blue to stressed black. It is a playful nod to classic mood rings, which change color with skin temperature rather than reading real emotions."
+      description: "Our mood ring generator gives you a random mood-ring color and what it traditionally means, from calm blue to stressed black. It is a playful nod to classic mood rings, which change color with skin temperature rather than reading real emotions."
     },
     features: [
       "Tap for a random mood-ring color",
@@ -539,7 +539,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   trivia: {
     about: {
       title: "Trivia Questions Generator",
-      description: "Our trivia questions generator serves up random questions with answers across eight categories — general knowledge, geography, history, science, movies, music, sports, and animals. Generate a quick set for a quiz round, then reveal each answer when you are ready."
+      description: "Our trivia questions generator serves up random questions with answers across eight categories: general knowledge, geography, history, science, movies, music, sports, and animals. Generate a quick set for a quiz round, then reveal each answer when you are ready."
     },
     features: [
       "Eight categories plus an all-mixed mode",
@@ -561,7 +561,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   neverhaveiever: {
     about: {
       title: "Never Have I Ever Generator",
-      description: "Our Never Have I Ever generator gives you random prompts across categories — classic, funny, party, couples, and kid-friendly. Pick a category or mix them all for an endless stream of statements to play with."
+      description: "Our Never Have I Ever generator gives you random prompts across categories: classic, funny, party, couples, and kid-friendly. Pick a category or mix them all for an endless stream of statements to play with."
     },
     features: [
       "Five categories, from classic to couples",
@@ -583,7 +583,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   colormixer: {
     about: {
       title: "Color Mixer",
-      description: "Our color mixer shows you what two colors make when you blend them, based on paint and pigment (subtractive) mixing — the kind you do with paints, markers, and dyes. Pick any two colors and instantly see the result with a live swatch."
+      description: "Our color mixer shows you what two colors make when you blend them, based on paint and pigment (subtractive) mixing: the kind you do with paints, markers, and dyes. Pick any two colors and instantly see the result with a live swatch."
     },
     features: [
       "Mix any two of ten common colors",

@@ -5,13 +5,13 @@ export const charnameFaqs: FAQItemType[] = [
     id: 1,
     question: 'How does the character name generator work?',
     answer:
-      'Pick a style and gender, choose how many names you want, and hit Generate. Each result pairs a random first name with a random surname from curated banks — for example "Lyra Thornwood" — so you get instant, ready-to-use character names. Everything runs in your browser, so results appear immediately with no loading or sign-up.',
+      'Pick a style and gender, choose how many names you want, and hit Generate. Each result pairs a random first name with a random surname from curated banks, for example "Lyra Thornwood", so you get instant, ready-to-use character names. Everything runs in your browser, so results appear immediately with no loading or sign-up.',
   },
   {
     id: 2,
     question: 'What is the difference between fantasy and realistic names?',
     answer:
-      'Fantasy names are invented, evocative names suited to high-fantasy worlds, RPGs, and sci-fi — think Eldrin Ashmere or Sylvara Moonshadow. Realistic names are common real-world given names and surnames spanning many cultures, ideal for contemporary or historical fiction. Switch between the two with the Style dropdown.',
+      'Fantasy names are invented, evocative names suited to high-fantasy worlds, RPGs, and sci-fi, think Eldrin Ashmere or Sylvara Moonshadow. Realistic names are common real-world given names and surnames spanning many cultures, ideal for contemporary or historical fiction. Switch between the two with the Style dropdown.',
   },
   {
     id: 3,
@@ -39,7 +39,7 @@ export const charnameFaqs: FAQItemType[] = [
     id: 6,
     question: 'Can I copy a whole batch of names at once?',
     answer:
-      'Yes. After generating, use "Copy with commas" to grab the full list as a single comma-separated line, or "Copy line by line" to paste each name on its own row — handy for character sheets, spreadsheets, or notes. A toast confirms when the names are on your clipboard.',
+      'Yes. After generating, use "Copy with commas" to grab the full list as a single comma-separated line, or "Copy line by line" to paste each name on its own row: handy for character sheets, spreadsheets, or notes. A toast confirms when the names are on your clipboard.',
   },
   {
     id: 7,
