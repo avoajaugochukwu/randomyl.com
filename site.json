@@ -16,5 +16,7 @@
     "triggerUuid": "6877b74b-2bf6-49c6-a764-8b5b73c70a0c",
     "workersDev": "randomyl-com.avoajacharles.workers.dev",
     "releaseHook": true
-  }
+  },
+  "cadence": "off",
+  "cadenceNote": "Revived 2026-12-09; set weekly after the 2026-12-19 review (schedule rows S58-S60)"
 }
