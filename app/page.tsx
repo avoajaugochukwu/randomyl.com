@@ -19,7 +19,16 @@ const QUICK_TILES = [
   { href: '/tools/random-phone-number-generator', name: 'Fake phone numbers', out: '+1 (212) 555-0147' },
 ];
 
-const liveCount = tools.filter((t) => !t.comingSoon).length;
+const POPULAR_LINKS = [
+  { href: '/tools/decision-maker', label: 'Easy decision maker' },
+  { href: '/blog/how-to-generate-random-phone-numbers', label: 'How to generate random phone numbers' },
+  { href: '/blog/understanding-phone-number-formats', label: 'Phone number formats by country' },
+  { href: '/tools/random-word-generator/5-letter', label: 'Random 5-letter word generator' },
+  { href: '/blog/how-to-scan-qr-code', label: 'How to scan a QR code' },
+  { href: '/blog/fun-facts-about-chile', label: 'Fun facts about Chile' },
+];
+
+const liveCount =tools.filter((t) => !t.comingSoon).length;
 
 export const metadata: Metadata = pageMetadata({
   title: 'Randomyl: Free Random Generators for Games, Class and Tests',
@@ -112,6 +121,14 @@ export default function Home() {
               No recent posts found.
             </p>
           )}
+          <h3 className="text-xl font-semibold mt-12 mb-4">Popular picks</h3>
+          <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2 text-lg">
+            {POPULAR_LINKS.map((l) => (
+              <li key={l.href}>
+                <Link className="underline underline-offset-4" href={l.href}>{l.label}</Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </>
