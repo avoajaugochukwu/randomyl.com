@@ -91,6 +91,21 @@ Before using a randomly generated number, read the terms of service of the platf
 
 If a website promises to "bypass verification" with a fake number, that’s a red flag. Many businesses have strict security measures, and violating them could result in account bans, or worse.
 
+### Is Making a Fake Phone Number Illegal?
+
+Making a number in the right format is not the problem. What you do with it is. Rules differ by country, and this is not legal advice.
+
+| Use | Usually fine? | Why |
+|---|---|---|
+| Mock data, QA, demos | Yes | Nobody is contacted or misled |
+| Fiction and screenshots | Yes | Reserved blocks like 555-0100 to 555-0199 belong to no one |
+| Calling or texting generated numbers | No | They can match real people |
+| Giving a fake number to deceive someone | No | That is deception, and may be fraud |
+
+### Temp Numbers and Creating Accounts
+
+Can you use a random number to create an account? A generated number can't receive a code, so the sign-up fails anyway. A site's terms may also ban fake numbers. If a site asks for a number, give a real one or skip the service. For temp number apps, check the app's and the site's rules in your country. This site does not support sign-up use.
+
 ### 4. **Be Mindful of Where You Use a Random Number**
 
 If you’re just testing an app, you’re probably fine. But if you’re trying to trick a system, you might be on thin ice legally.
@@ -99,7 +114,7 @@ If you’re just testing an app, you’re probably fine. But if you’re trying 
 
 **Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
 
-**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [phone number formats](/blog/understanding-phone-number-formats)
+**Related guides:** [make a fake phone number](/blog/how-to-create-a-fake-phone-number) safely for fiction · [generate random phone numbers](/blog/how-to-generate-random-phone-numbers) for testing
 
 ### Conclusion: Think Before You Generate!
 

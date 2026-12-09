@@ -5,6 +5,7 @@ import { FAQList } from "@/components/common/faq/FAQList";
 import Hero from "@/components/common/Hero";
 import PhoneNumberGenerator from './PhoneNumberGenerator';
 import { Metadata } from 'next';
+import Link from 'next/link';
 import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 // User should be able to enter details manually in separate input fields
@@ -32,6 +33,13 @@ export default function RandomPhoneNumberGenerator() {
         <PhoneNumberGenerator />
       </section>
       <ToolDescription toolKey="phone" />
+      <section className="wrap">
+        <p>
+          More: <Link href="/blog/how-to-generate-random-phone-numbers">how to generate random phone numbers</Link> by hand or code,{' '}
+          <Link href="/blog/understanding-phone-number-formats">phone number formats</Link> by country, and{' '}
+          <Link href="/blog/is-it-legal-to-use-a-random-phone-number-generator">is a random phone number generator legal</Link>.
+        </p>
+      </section>
       <FAQList type="phone" />
       <OtherTools current="phone" />
     </>

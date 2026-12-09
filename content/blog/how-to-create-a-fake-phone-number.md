@@ -33,6 +33,32 @@ Now that you know the why, let’s get into the how.
 
 ---
 
+### The Fastest Way: Build One by Hand
+
+For mock data, screenshots or a story, you don't need an app. Build a number that can never ring anyone:
+
+1. Pick a real area code, like 212 for New York.
+2. Add 555.
+3. Add 01 and two more digits.
+
+Result: (212) 555-0147. In the US and Canada, 555-0100 to 555-0199 is reserved for fiction and not in service. A US number has the same shape for a cell and a landline, so this works as a fake cell number too.
+
+For the UK, use these Ofcom drama ranges:
+
+| Type | Safe range |
+|---|---|
+| Mobile | 07700 900000 to 900999 |
+| London | 020 7946 0000 to 0999 |
+| Manchester | 0161 496 0000 to 0999 |
+| Leeds | 0113 496 0000 to 0999 |
+| Cardiff | 029 2018 0000 to 0999 |
+
+Want a batch? Use the [random phone number generator](/tools/random-phone-number-generator) or follow the steps to [generate random phone numbers](/blog/how-to-generate-random-phone-numbers).
+
+**Can a fake number be traced?** A number from these blocks isn't connected to a person or a SIM, so there is nothing to trace. A real temporary number from an app is run by that app, so don't assume it is anonymous.
+
+**Can I make a fake text number?** You can make a number that looks like one. It can't receive texts.
+
 ### Method 1: Use a Temporary Phone Number App
 
 One of the easiest ways to create a fake phone number is by using an app that generates temporary or virtual numbers. These numbers function just like a regular phone number for texting and calling but aren’t tied to your identity.
@@ -146,6 +172,6 @@ Creating a fake phone number that looks real is easier than ever, thanks to mode
 
 **Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
 
-**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [phone number formats](/blog/understanding-phone-number-formats)
+**Related guides:** [generate random phone numbers](/blog/how-to-generate-random-phone-numbers) in bulk · [random phone number generator legal](/blog/is-it-legal-to-use-a-random-phone-number-generator) basics
 
 ### 🔥 Bonus Tip: Want more digital security tips? Check out our guide on *How to Stop Spam Calls for Good!*

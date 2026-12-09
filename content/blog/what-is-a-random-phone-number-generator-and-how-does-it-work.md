@@ -80,6 +80,31 @@ If you need a number for verification purposes, you may need a temporary or disp
 
 ---
 
+### Valid Format vs Real Number
+
+A generator checks the shape of a number, not who owns it. These are two different things:
+
+| Question | What it means | Does a generator guarantee it? |
+|---|---|---|
+| Is the format valid? | Right country code, right length, right starting digits | Yes |
+| Is it assigned to someone? | A carrier gave it to a customer | No |
+| Can it get a text or call? | A phone or SIM is attached | No |
+
+Here are the rules a generator follows:
+
+1. **Pick the country code.** The US and Canada share +1. The UK is +44. Germany is +49.
+2. **Pick a valid start.** In the US and Canada, the area code and the next three digits can't start with 0 or 1. In the UK, mobiles start with 07.
+3. **Fill the rest at random.** A US number has 10 digits after +1. A UK mobile has 10 digits after +44.
+4. **Format it.** For example (212) 555-0147 or +44 7700 900123.
+
+International numbers can have at most 15 digits in total, including the country code. That cap comes from the ITU's E.164 standard.
+
+A random number in the right format can match a real line by chance. The safe ones come from reserved blocks, like 555-0100 to 555-0199 in the US and Canada.
+
+### Mobile and Cell Phone Number Generators
+
+A mobile phone number generator is the same tool with mobile rules switched on. For the UK it starts every number with 07. It still can't tell you if the number is a mobile on a real network. In the US, a cell number and a landline have the same shape, so a "fake cell phone number" is just a US number.
+
 ### How to Generate a Random Phone Number
 
 If you need a random phone number, you can use online tools that specialize in generating them. Here’s how:
@@ -94,11 +119,25 @@ Popular tools for generating random phone numbers include:
 - Fake Number Generator
 - RandomPhoneNumber.com
 - PrepostSEO Phone Number Generator
+### FAQ
+
+**What is a random phone number generator?**
+
+It is a tool that builds phone numbers in the right format for a country. The numbers are made up, not pulled from a phone book.
+
+**How does a random phone number generator work?**
+
+It picks a country code, follows that country's start and length rules, and fills the other digits at random.
+
+**Is a generated number real?**
+
+It looks real. It is not looked up or assigned to you, but it can match a real line by chance.
+
 ---
 
 **Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
 
-**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [phone number formats](/blog/understanding-phone-number-formats) · [is it legal?](/blog/is-it-legal-to-use-a-random-phone-number-generator)
+**Related guides:** [phone number formats](/blog/understanding-phone-number-formats) for each country's rules · [generate random phone numbers](/blog/how-to-generate-random-phone-numbers) with code or a spreadsheet
 
 ### Conclusion
 

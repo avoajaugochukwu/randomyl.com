@@ -91,6 +91,35 @@ Understanding these number types can help you avoid unnecessary charges and conn
 
 ---
 
+### Phone Number Formats by Country
+
+| Country | Code | Digits after the code | Example |
+|---|---|---|---|
+| United States, Canada | +1 | 10 | +1 212 555 0147 |
+| United Kingdom (mobile) | +44 | 10 | +44 7700 900123 |
+| Mexico | +52 | 10 | +52 55 1234 5678 |
+| India | +91 | 10 | +91 98765 43210 |
+| Germany | +49 | 10 to 11 | +49 151 23456789 |
+
+### How Many Digits Are in a Phone Number?
+
+It depends on the country. In the US and Canada it is 10, written as a 3-digit area code, a 3-digit exchange code and a 4-digit line number. In the UK a mobile is 11 digits at home (07...) and 10 after the country code abroad. Worldwide, the ITU's E.164 standard allows at most 15 digits, and that count includes the country code.
+
+### What Is a 12 Digit Phone Number?
+
+A 12 digit number is usually an international number: a country code plus the local number. +44 7700 900123 is one. It is written in E.164 form, which is a plus sign, the country code, and the number with no spaces.
+
+### International and Foreign Phone Number Format
+
+To format an international number:
+
+1. Start with a plus sign.
+2. Add the country code, like 44 for the UK.
+3. Add the national number. Drop the leading 0 that you dial at home (07700 becomes 7700).
+4. Keep spaces for people, or remove them for storage. E.164 stores digits only, like +447700900123.
+
+For a UK mobile, 07700 900123 becomes +44 7700 900123.
+
 ### 5. How to Format Phone Numbers Correctly (and Why It Matters)
 
 Proper formatting makes phone numbers easier to read and reduces dialing errors. Different countries have their own formatting rules, but here are some best practices:
@@ -105,7 +134,7 @@ A well-formatted number ensures people can easily contact you without confusion.
 
 **Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
 
-**Related guides:** [how to generate random phone numbers](/blog/how-to-generate-random-phone-numbers) · [what a phone number generator is](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work) · [is it legal?](/blog/is-it-legal-to-use-a-random-phone-number-generator)
+**Related guides:** [generate random phone numbers](/blog/how-to-generate-random-phone-numbers) in any format · [what is a random phone number generator](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work)
 
 ### Conclusion: Now You Know the Secret Behind Phone Numbers!
 

@@ -57,7 +57,7 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   phone: {
     about: {
       title: "Phone Number Generator",
-      description: "Generate valid-format phone numbers for any country or region. Our phone number generator creates numbers that match real-world formats, perfect for testing, mock data, or development needs."
+      description: "Generate valid-format phone numbers for any country or region. Describe the country, area code or count you want, like \"5 UK mobile numbers\", and get a list in the right format. The numbers are made up: they cannot get texts or calls, so use them for testing and mock data only."
     },
     features: [
       "Multiple country format support",
