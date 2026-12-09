@@ -16,6 +16,37 @@ Chile looks like someone took a country and stretched it. It runs down nearly th
 
 I checked each of these against reputable sources, with the load-bearing ones linked inline so you can dig deeper. Use them for trivia night, a school report, a travel daydream, or just to win an argument.
 
+## 5 facts about Chile
+
+- It stretches about 4,300 km (2,670 mi) from north to south and averages only about 175 km (109 mi) wide.
+- Its Atacama Desert is the driest non-polar desert in the world.
+- The capital is Santiago.
+- Easter Island, with its moai statues, has been part of Chile since 1888.
+- Chile produced two Nobel Prize-winning poets, Gabriela Mistral and Pablo Neruda.
+
+## Chile at a glance
+
+| Quick fact | Answer |
+| --- | --- |
+| Capital | Santiago |
+| Population | 18,480,432 (2024 census) |
+| Area | 756,102 km² (291,933 sq mi) |
+| Length | About 4,300 km (2,670 mi) north to south |
+| Official language | Spanish |
+| Currency | Chilean peso (CLP) |
+
+Source: [Wikipedia, Chile](https://en.wikipedia.org/wiki/Chile).
+
+## Chile facts for kids
+
+- Chile is a long, skinny country on the west coast of South America.
+- It has a desert so dry that some spots have never recorded measurable rain.
+- It has a deer so small it is the world's smallest, the pudú.
+- It has giant stone faces on Easter Island, called moai.
+- Spanish is the language most people speak.
+
+Want more? All 35 facts are below.
+
 ## Geography and extremes
 
 Chile's geography is where most of its "wait, really?" facts live. The combination of a giant ocean, the Andes, and one very dry desert makes for some serious extremes.
@@ -181,6 +212,14 @@ Chile packs an outrageous amount into one narrow strip of land: the driest deser
 If this sparked the travel-and-trivia itch, keep it going. You can roll a surprise destination with the free [random country generator](/tools/random-country-generator), then go hunting for facts the same way you just did here. For more country deep-dives, try our [fun facts about Mexico](/blog/fun-facts-about-mexico) and [fun facts about Colombia](/blog/fun-facts-about-colombia). And if you just want some [funny animal facts](/blog/funny-animal-facts) after meeting the pudú, we've got those too.
 
 ## Frequently asked questions
+
+### Why is Chile so unique?
+
+Its shape and its extremes. Chile is about 4,300 km long and about 175 km wide on average, so it runs from desert to glaciers in one country. It also has the Atacama Desert, the oldest known mummies and Easter Island. See [Wikipedia](https://en.wikipedia.org/wiki/Chile).
+
+### What are the capital and language of Chile?
+
+The capital is Santiago and the official language is Spanish, according to [Wikipedia](https://en.wikipedia.org/wiki/Chile). Want a different country to read about? Try the [random country generator](/tools/random-country-generator).
 
 ### Is Chile really the longest country in the world?
 

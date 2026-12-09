@@ -25,6 +25,17 @@ The verse "Jesus wept" appears in the Gospel of John, during the story of **Laza
 
 But Jesus didn’t arrive in time. Lazarus had already died and had been in the tomb for **four days**. When Jesus finally reached Bethany, He saw Mary, Martha, and many others mourning. It was in this moment, as He looked upon their sorrow, that Jesus Himself wept.
 
+### **John 11:35 in Different Translations**
+
+| Translation | John 11:35 |
+| --- | --- |
+| KJV | Jesus wept. |
+| NIV | Jesus wept. |
+| ESV | Jesus wept. |
+| NLT | Then Jesus wept. |
+
+Source: [Bible Gateway](https://www.biblegateway.com/passage/?search=John+11%3A35&version=KJV;NIV;ESV;NLT). The Greek is closer to "Jesus shed tears," according to [Wikipedia](https://en.wikipedia.org/wiki/Jesus_wept).
+
 ---
 
 ## **Why Did Jesus Cry?**
@@ -70,6 +81,32 @@ If Jesus wept, then it’s okay for us to cry, too. We don’t have to hide our 
 Even though Jesus wept, He didn’t leave the story in sadness. Moments later, He performed one of His greatest miracles, raising Lazarus from the dead! This shows us that while grief is real, it is not the end of the story.
 
 As Christians, we have hope because of Jesus. He conquered death through His own resurrection, and He promises eternal life to all who believe in Him (John 11:25-26). No matter what we face, we can trust that God is working toward a greater purpose.
+
+---
+
+## **Jesus Wept: Common Questions**
+
+### **What does John 11:35 say?**
+
+"Jesus wept." It is the shortest verse in the King James Version. It is in chapter 11 of the Gospel of John. Curious how chapters work? See [how many chapters in the Bible](/blog/how-many-chapters-in-the-bible).
+
+### **What is the meaning behind "Jesus wept"?**
+
+It shows Jesus feeling real grief at the death of his friend Lazarus. Readers also see it as compassion for people, and as anger at the hold death has over them. See [Wikipedia](https://en.wikipedia.org/wiki/Jesus_wept).
+
+### **What bible verse says "Jesus wept"?**
+
+John 11:35. Luke 19:41 is a related verse where Jesus weeps over Jerusalem, listed as a cross-reference by [Bible Gateway](https://www.biblegateway.com/passage/?search=John+11%3A35&version=KJV;NIV;ESV;NLT).
+
+### **What does "Jesus wept" mean in slang?**
+
+People say it when something goes wrong or to show disbelief. It is a mild curse, not a Bible quote. [Green's Dictionary of Slang](https://greensdictofslang.com/entry/dfht47q) defines it as "a general and blasphemous oath."
+
+### **Why do Brits say "Jesus wept"?**
+
+In Great Britain, Ireland and Australia, people sometimes say it when something goes wrong. Many devout Christians find it offensive. It is the same two words as the verse, used as an exclamation. See [Wikipedia](https://en.wikipedia.org/wiki/Jesus_wept).
+
+Want a verse to read next? Try the [random Bible verse generator](/tools/random-bible-verse-generator).
 
 ---
 

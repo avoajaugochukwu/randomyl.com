@@ -63,6 +63,34 @@ If your camera doesn’t recognize the QR code:
 
 💡 *Fun Fact: Samsung users can also scan QR codes using Samsung Internet or the Bixby Vision feature!*
 
+### **3. Scanning with the iPhone Code Scanner**
+
+Apple says you can also use the Code Scanner in Control Center. To add it:
+
+1. Open Control Center.
+1. Touch and hold the background of the screen, then tap **Add a Control**.
+1. Tap the **Scan Code** control, then tap anywhere to go back to Control Center.
+
+To scan, open Control Center, tap **Scan Code**, hold your iPhone so the code is in view, then tap the link to open it. Source: [Apple Support](https://support.apple.com/en-au/HT208843).
+
+### **4. Scanning with the Android Quick Settings Scanner**
+
+1. Swipe down from the top of the screen to open Quick Settings.
+1. Tap **Scan QR code**. If you don't see it, swipe left or tap the pencil icon to add it.
+1. Point the scanner at the code.
+
+On a Pixel camera, open Camera, then Settings, then More settings, and turn on **Camera scan suggestions**. Show the whole code, then tap the bubble that appears. You don't need to take a picture. Source: [Google Pixel Help](https://support.google.com/pixelcamera/answer/16561572?hl=en).
+
+### **5. A QR Code on Your Own Screen or in a Saved Photo (Android)**
+
+Your phone can't point its camera at its own screen. On Android, use Circle to Search:
+
+1. Press and hold the home button. With gesture navigation, long-press the navigation bar.
+1. Wait for the Google search bar to appear.
+1. Circle the QR code with your finger. Circle to Search scans it.
+
+Source: [Android.com](https://www.android.com/intl/en_us/articles/how-do-you-scan-qr-codes-on-android). If the code is on your computer, scan it with your phone's camera. Apple's iPhone QR pages do not cover scanning from a saved photo.
+
 ### **Alternative Ways to Scan a QR Code**
 
 Don’t have a smartphone with a built-in QR scanner? No worries! Here are some alternative methods:
@@ -110,6 +138,32 @@ Sometimes, scanning a QR code doesn’t work right away. Here’s how to trouble
 🔸 **Your phone doesn’t recognize the QR code** → Use Google Lens or download a scanner app.
 🔸 **The QR code is expired** → Some QR codes have a time limit. Try checking with the provider.
 🔸 **Poor lighting** → If it’s too dark, turn on your phone’s flashlight.
+
+### **Is It Safe to Scan a QR Code?**
+
+Scanning is safe. Opening a bad link is the risk. The FTC advises:
+
+- Inspect the link before you open it. Look for misspellings or a switched letter.
+- Do not scan a code in an email or text you were not expecting, especially if it pushes you to act right away.
+- Scammers can cover real codes, like those on parking meters, with their own.
+- If a message seems real, contact the company with a phone number or website you already know is real.
+- Keep your phone's system updated and use strong passwords with multi-factor authentication.
+
+Source: [FTC Consumer Advice](https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information).
+
+### **QR Code Scanning FAQ**
+
+**Where is the scanner on my iPhone?**
+Open the Camera app, or add the Scan Code control to Control Center and tap it. See the steps above.
+
+**How do I open a QR code?**
+Hold your phone so the whole code is in view. Wait for the link or bubble to appear, then tap it.
+
+**What happens when you scan a QR code?**
+Your phone reads the code and shows a link. Apple says to tap the link to open the content, so nothing opens until you tap. Check the link first.
+
+**How do I scan a QR code that appears on my screen?**
+Use Circle to Search on Android, or scan it with a second device. Need a code to test with? Try the [QR code generator](/tools/random-qr-code-generator).
 
 ### **Final Thoughts: Start Scanning!**
 
