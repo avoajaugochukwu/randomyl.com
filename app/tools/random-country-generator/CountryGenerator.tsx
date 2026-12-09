@@ -6,19 +6,9 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
-import { countries, Country, Region } from './countries';
+import { Country, Region, pickCountries } from './countries';
 
 const regions: Region[] = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'];
-
-function sample<T>(arr: T[], n: number): T[] {
-  const pool = [...arr];
-  const out: T[] = [];
-  while (out.length < n && pool.length) {
-    const i = Math.floor(Math.random() * pool.length);
-    out.push(pool.splice(i, 1)[0]);
-  }
-  return out;
-}
 
 export default function CountryGenerator() {
   const [region, setRegion] = useState<string>('all');
@@ -27,9 +17,7 @@ export default function CountryGenerator() {
   const [copied, setCopied] = useState(false);
 
   const generate = () => {
-    const pool = region === 'all' ? countries : countries.filter((c) => c.region === region);
-    const n = Math.max(1, Math.min(count, 10));
-    setResults(sample(pool, Math.min(n, pool.length)));
+    setResults(pickCountries(region, Math.max(1, Math.min(count, 10))));
   };
 
   const copy = (text: string) => {

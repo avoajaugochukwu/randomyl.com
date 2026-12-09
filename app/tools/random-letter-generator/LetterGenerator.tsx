@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
+import { pickLetters } from './letters';
 
 type LetterSet = 'all' | 'vowels' | 'consonants';
 type LetterCase = 'upper' | 'lower';
@@ -15,10 +16,6 @@ const POOLS: Record<LetterSet, string[]> = {
   vowels: 'aeiou'.split(''),
   consonants: 'bcdfghjklmnpqrstvwxyz'.split(''),
 };
-
-function randInt(min: number, max: number): number {
-  return Math.floor(Math.random() * (max - min + 1)) + min;
-}
 
 export default function LetterGenerator() {
   const [count, setCount] = useState(1);
@@ -39,19 +36,7 @@ export default function LetterGenerator() {
       return;
     }
 
-    let out: string[] = [];
-    if (noRepeats) {
-      const shuffled = [...pool];
-      for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = randInt(0, i);
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-      }
-      out = shuffled.slice(0, n);
-    } else {
-      for (let i = 0; i < n; i++) out.push(pool[randInt(0, pool.length - 1)]);
-    }
-
-    out = out.map((l) => (letterCase === 'upper' ? l.toUpperCase() : l.toLowerCase()));
+    const out = pickLetters(pool, n, noRepeats).map((l) => (letterCase === 'upper' ? l.toUpperCase() : l.toLowerCase()));
     setResults(out);
   };
 

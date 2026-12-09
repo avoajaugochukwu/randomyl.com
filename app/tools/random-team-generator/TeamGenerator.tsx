@@ -7,19 +7,11 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from 'sonner';
+import { parseNames, splitIntoTeams } from './teams';
 
 export interface TeamPreset {
   unitLabel?: 'Team' | 'Group';
   units?: number;
-}
-
-function shuffle<T>(arr: T[]): T[] {
-  const out = [...arr];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
 }
 
 export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) {
@@ -35,10 +27,7 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
 
   const generate = () => {
     setError('');
-    const parsed = names
-      .split(/[\n,]+/)
-      .map((n) => n.trim())
-      .filter((n) => n.length > 0);
+    const parsed = parseNames(names);
 
     if (parsed.length < 2) {
       setError('Please enter at least 2 names (one per line, or separated by commas).');
@@ -46,14 +35,7 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
       return;
     }
 
-    const n = Math.max(2, Math.min(units, parsed.length));
-    const shuffled = shuffle(parsed);
-    const buckets: string[][] = Array.from({ length: n }, () => []);
-    shuffled.forEach((name, i) => {
-      buckets[i % n].push(name);
-    });
-
-    setResults(buckets);
+    setResults(splitIntoTeams(parsed, units));
   };
 
   const copy = () => {

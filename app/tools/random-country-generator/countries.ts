@@ -121,3 +121,18 @@ export const countries: Country[] = [
   { name: 'Vanuatu', flag: '🇻🇺', capital: 'Port Vila', region: 'Oceania' },
   { name: 'Solomon Islands', flag: '🇸🇧', capital: 'Honiara', region: 'Oceania' },
 ];
+
+function sample<T>(arr: T[], n: number): T[] {
+  const pool = [...arr];
+  const out: T[] = [];
+  while (out.length < n && pool.length) {
+    const i = Math.floor(Math.random() * pool.length);
+    out.push(pool.splice(i, 1)[0]);
+  }
+  return out;
+}
+
+export function pickCountries(region: string, count: number): Country[] {
+  const pool = region === 'all' ? countries : countries.filter((c) => c.region === region);
+  return sample(pool, count);
+}
