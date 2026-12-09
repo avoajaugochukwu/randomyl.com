@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Hero from '@/components/common/Hero';
@@ -7,24 +8,11 @@ import { wordsByEnding } from './wordsByEnding';
 
 const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Words That End In Every Letter (A–Z Word Lists)',
-  description:
-    'Browse common English words that end in each letter A to Z, grouped by length. Perfect for Wordle, Scrabble, crosswords, rhymes, and word games.',
-  openGraph: {
-    title: 'Words That End In Every Letter (A–Z)',
-    description: 'Common word lists for every ending letter of the alphabet, grouped by length.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/words-that-end-in`,
-    languages: {
-      'en-US': `${baseUrl}/words-that-end-in`,
-      'x-default': `${baseUrl}/words-that-end-in`,
-    },
-  },
-};
+  description: 'Browse common English words that end in each letter A to Z, grouped by length. Perfect for Wordle, Scrabble, crosswords, rhymes, and word games.',
+  path: '/words-that-end-in',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

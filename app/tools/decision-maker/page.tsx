@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import DecisionMaker from './DecisionMaker';
 import Hero from '@/components/common/Hero';
@@ -7,23 +8,11 @@ import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Decision Maker',
   description: 'Free decision maker. Type your options and let it pick one at random, or use the quick yes-or-no mode. Fast, fair, and unbiased.',
-  openGraph: {
-    title: 'Decision Maker | Randomyl',
-    description: 'Free decision maker. Type your options and let it pick one at random, or use the quick yes-or-no mode. Fast, fair, and unbiased.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/decision-maker`,
-    languages: {
-      'en-US': `${baseUrl}/tools/decision-maker`,
-      'x-default': `${baseUrl}/tools/decision-maker`,
-    },
-  },
-};
+  path: '/tools/decision-maker',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

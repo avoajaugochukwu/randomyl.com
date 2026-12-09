@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import EmojiGenerator from './EmojiGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Emoji Generator',
   description: 'Free random emoji generator. Get random emojis by category — copy one or a whole set in a tap. Fun for chats, captions, and games.',
-  openGraph: { title: 'Random Emoji Generator | Randomyl', description: 'Generate random emojis by category and copy them in a tap. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-emoji-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/random-emoji-generator`, 'x-default': `${baseUrl}/tools/random-emoji-generator` },
-  },
-};
+  path: '/tools/random-emoji-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Random Emoji Generator',

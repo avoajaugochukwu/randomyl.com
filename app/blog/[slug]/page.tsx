@@ -5,6 +5,7 @@ import { PostRow } from '@/components/PostRow';
 import { getPostBySlug, getPostSlugs, getAllPosts } from '@/lib/posts';
 import { baseUrl } from '@/app/metadata';
 import { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 
 type BlogPageProps = {
   params: Promise<{ slug: string }>;
@@ -25,17 +26,15 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
 
   if (!post) return {};
 
-  const url = `${baseUrl}/blog/${slug}`;
   const ogImage = post.featuredImage ? `${baseUrl}${post.featuredImage}` : undefined;
+  const base = pageMetadata({ title: post.title, description: post.metaDescription, path: `/blog/${slug}`, type: 'article' });
 
   return {
-    title: post.title,
-    description: post.metaDescription,
+    ...base,
     authors: [{ name: post.author }],
     openGraph: {
+      ...base.openGraph,
       title: post.title,
-      description: post.metaDescription,
-      url,
       type: 'article',
       publishedTime: post.date,
       modifiedTime: post.lastModified,
@@ -48,13 +47,6 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
       title: post.title,
       description: post.metaDescription,
       ...(ogImage ? { images: [ogImage] } : {}),
-    },
-    alternates: {
-      canonical: url,
-      languages: {
-        'en-US': url,
-        'x-default': url,
-      },
     },
   };
 }

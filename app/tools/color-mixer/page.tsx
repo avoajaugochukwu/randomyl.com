@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import ColorMixer from './ColorMixer';
@@ -7,16 +8,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Color Mixer — What Two Colors Make',
   description: 'Free color mixer. Pick two colors and see what they make — like blue and yellow make green. Paint-style color mixing, instant, no sign-up.',
-  openGraph: { title: 'Color Mixer | Randomyl', description: 'Pick two colors and see what they make. Free paint-style color mixing tool.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/color-mixer`,
-    languages: { 'en-US': `${baseUrl}/tools/color-mixer`, 'x-default': `${baseUrl}/tools/color-mixer` },
-  },
-};
+  path: '/tools/color-mixer',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Color Mixer',

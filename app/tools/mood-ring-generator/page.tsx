@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import MoodRingGenerator from './MoodRingGenerator';
@@ -7,16 +8,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Mood Ring Generator',
   description: 'Free mood ring generator. Tap for a random mood-ring color and its meaning — from calm blue to stressed black. Instant, fun, no sign-up.',
-  openGraph: { title: 'Mood Ring Generator | Randomyl', description: 'Get a random mood-ring color and what it means. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/mood-ring-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/mood-ring-generator`, 'x-default': `${baseUrl}/tools/mood-ring-generator` },
-  },
-};
+  path: '/tools/mood-ring-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Mood Ring Generator',

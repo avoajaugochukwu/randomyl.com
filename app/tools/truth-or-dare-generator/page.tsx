@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import TruthOrDareGenerator from './TruthOrDareGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Truth or Dare Generator',
   description: 'Free truth or dare generator. Random clean truth questions and dare challenges by difficulty — perfect for parties, sleepovers, and game night.',
-  openGraph: { title: 'Truth or Dare Generator | Randomyl', description: 'Random truth questions and dare challenges by difficulty. Free, clean, and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/truth-or-dare-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/truth-or-dare-generator`, 'x-default': `${baseUrl}/tools/truth-or-dare-generator` },
-  },
-};
+  path: '/tools/truth-or-dare-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Truth or Dare Generator',

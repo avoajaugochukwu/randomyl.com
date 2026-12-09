@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import PictionaryGenerator from './PictionaryGenerator';
 import Hero from '@/components/common/Hero';
@@ -7,23 +8,11 @@ import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Pictionary Word Generator',
   description: 'Free Pictionary and charades word generator. Get random words by difficulty (easy, medium, hard) for kids and adults. No sign-up — perfect for game night.',
-  openGraph: {
-    title: 'Pictionary & Charades Word Generator | Randomyl',
-    description: 'Random Pictionary and charades words by difficulty. Free, instant, great for game night.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/pictionary-word-generator`,
-    languages: {
-      'en-US': `${baseUrl}/tools/pictionary-word-generator`,
-      'x-default': `${baseUrl}/tools/pictionary-word-generator`,
-    },
-  },
-};
+  path: '/tools/pictionary-word-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

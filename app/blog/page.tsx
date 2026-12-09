@@ -1,25 +1,14 @@
+import { pageMetadata } from '@/lib/seo';
+import type { Metadata } from 'next';
 import { getAllPosts } from '@/lib/posts';
 import { PostRow } from '@/components/PostRow';
 import Hero from '@/components/common/Hero';
-import { baseUrl } from '../metadata';
 
-export const metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Blog',
   description: 'Guides and articles on random data generation, QR codes, Bible study tools, data privacy, and more from the Randomyl team.',
-  openGraph: {
-    title: 'Blog | Randomyl',
-    description: 'Guides and articles on random data generation, QR codes, Bible study tools, data privacy, and more from the Randomyl team.',
-    url: `${baseUrl}/blog`,
-    type: 'website',
-  },
-  alternates: {
-    canonical: `${baseUrl}/blog`,
-    languages: {
-      'en-US': `${baseUrl}/blog`,
-      'x-default': `${baseUrl}/blog`,
-    },
-  },
-};
+  path: '/blog',
+});
 
 export default function BlogIndex() {
   const posts = getAllPosts();

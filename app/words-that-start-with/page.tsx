@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Hero from '@/components/common/Hero';
@@ -7,24 +8,11 @@ import { wordsByLetter } from './wordsByLetter';
 
 const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Words That Start With Every Letter (A–Z Word Lists)',
-  description:
-    'Browse common English words that start with each letter A to Z, grouped by length. Perfect for Wordle, Scrabble, crosswords, word games, and writing.',
-  openGraph: {
-    title: 'Words That Start With Every Letter (A–Z)',
-    description: 'Common word lists for every letter of the alphabet, grouped by length.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/words-that-start-with`,
-    languages: {
-      'en-US': `${baseUrl}/words-that-start-with`,
-      'x-default': `${baseUrl}/words-that-start-with`,
-    },
-  },
-};
+  description: 'Browse common English words that start with each letter A to Z, grouped by length. Perfect for Wordle, Scrabble, crosswords, word games, and writing.',
+  path: '/words-that-start-with',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

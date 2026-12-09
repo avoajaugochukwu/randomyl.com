@@ -1,25 +1,13 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import { Mailbox, MapPin, Phone } from 'lucide-react';
 import ContactForm from './ContactForm';
-import { baseUrl } from '../metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Contact Us',
   description: "Get in touch with the team behind Randomyl. We'd love to hear from you!",
-  openGraph: {
-    title: 'Contact Us | Randomyl',
-    description: "Get in touch with the team behind Randomyl. We'd love to hear from you!",
-    url: `${baseUrl}/contact`,
-    type: 'website',
-  },
-  alternates: {
-    canonical: `${baseUrl}/contact`,
-    languages: {
-      'en-US': `${baseUrl}/contact`,
-      'x-default': `${baseUrl}/contact`,
-    },
-  },
-};
+  path: '/contact',
+});
 
 export default function ContactPage() {
   return (

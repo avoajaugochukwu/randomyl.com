@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import AnimalGenerator from './AnimalGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Animal Generator',
   description: 'Free random animal generator. Get random animals from around the world — mammals, birds, reptiles, sea life, and more. Great for kids, games, and writing prompts.',
-  openGraph: { title: 'Random Animal Generator | Randomyl', description: 'Generate random animals for kids, games, and writing prompts. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-animal-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/random-animal-generator`, 'x-default': `${baseUrl}/tools/random-animal-generator` },
-  },
-};
+  path: '/tools/random-animal-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Random Animal Generator',

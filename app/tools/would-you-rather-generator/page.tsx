@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import WouldYouRatherGenerator from './WouldYouRatherGenerator';
@@ -7,16 +8,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Would You Rather Generator',
   description: 'Free would you rather generator. Get random would-you-rather questions — funny, hard, deep, food, gross, and kid-friendly. Instant, no sign-up.',
-  openGraph: { title: 'Would You Rather Generator | Randomyl', description: 'Random would-you-rather questions by category — funny, hard, deep, and more. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/would-you-rather-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/would-you-rather-generator`, 'x-default': `${baseUrl}/tools/would-you-rather-generator` },
-  },
-};
+  path: '/tools/would-you-rather-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Would You Rather Generator',

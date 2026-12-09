@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import DecisionMaker from '../DecisionMaker';
@@ -19,14 +20,11 @@ export async function generateMetadata({ params }: { params: Promise<{ variant: 
   const { variant } = await params;
   const v = getVariant(HUB, variant);
   if (!v) return {};
-  const url = `${baseUrl}/tools/${HUB}/${v.slug}`;
-  return {
+  return pageMetadata({
     title: v.metaTitle,
     description: v.description,
-    openGraph: { title: `${v.h1} | Randomyl`, description: v.description, type: 'website' },
-    robots: { index: true, follow: true },
-    alternates: { canonical: url, languages: { 'en-US': url, 'x-default': url } },
-  };
+    path: `/tools/${HUB}/${v.slug}`,
+  });
 }
 
 export default async function DecisionVariantPage({ params }: { params: Promise<{ variant: string }> }) {

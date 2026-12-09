@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import PartOfSpeechGenerator from './PartOfSpeechGenerator';
 import Hero from '@/components/common/Hero';
@@ -7,23 +8,11 @@ import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Adjective Generator',
   description: 'Free random adjective, verb, noun, and adverb generator. Pick a part of speech and generate random words instantly. Great for writing, grammar practice, and games.',
-  openGraph: {
-    title: 'Random Adjective & Verb Generator | Randomyl',
-    description: 'Generate random adjectives, verbs, nouns, and adverbs by part of speech. Free and instant.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-adjective-generator`,
-    languages: {
-      'en-US': `${baseUrl}/tools/random-adjective-generator`,
-      'x-default': `${baseUrl}/tools/random-adjective-generator`,
-    },
-  },
-};
+  path: '/tools/random-adjective-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

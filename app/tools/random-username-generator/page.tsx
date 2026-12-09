@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import UsernameGenerator from './UsernameGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Username Generator',
   description: 'Free random username generator. Get unique, memorable usernames and handles for gaming, social media, and sign-ups. Instant and free.',
-  openGraph: { title: 'Random Username Generator | Randomyl', description: 'Generate unique usernames and handles for gaming and social media. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-username-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/random-username-generator`, 'x-default': `${baseUrl}/tools/random-username-generator` },
-  },
-};
+  path: '/tools/random-username-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Random Username Generator',

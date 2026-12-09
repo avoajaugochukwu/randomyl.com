@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import NumberGenerator from './NumberGenerator';
 import Hero from '@/components/common/Hero';
@@ -7,23 +8,11 @@ import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Number Generator',
   description: 'Free random number generator. Pick numbers between any range, generate multiple at once, with no repeats and sorting. Instant, no sign-up — for raffles, games, lotteries, and testing.',
-  openGraph: {
-    title: 'Random Number Generator | Randomyl',
-    description: 'Generate random numbers in any range — single picks or bulk, with no-repeat and sorting options. Free and instant.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-number-generator`,
-    languages: {
-      'en-US': `${baseUrl}/tools/random-number-generator`,
-      'x-default': `${baseUrl}/tools/random-number-generator`,
-    },
-  },
-};
+  path: '/tools/random-number-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

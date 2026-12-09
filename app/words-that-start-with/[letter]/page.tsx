@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -34,14 +35,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const words = wordsByLetter[L];
   if (!words) return {};
   const U = L.toUpperCase();
-  const url = `${baseUrl}/words-that-start-with/${L}`;
-  return {
+  return pageMetadata({
     title: `Words That Start With ${U} — ${words.length} Common Words`,
     description: `A handy list of ${words.length} common English words that start with the letter ${U}, grouped by length (3–8+ letters). Great for word games, Wordle, Scrabble, and writing.`,
-    openGraph: { title: `Words That Start With ${U}`, description: `${words.length} common words that start with ${U}, grouped by length.`, type: 'website' },
-    robots: { index: true, follow: true },
-    alternates: { canonical: url, languages: { 'en-US': url, 'x-default': url } },
-  };
+    path: `/words-that-start-with/${L}`,
+  });
 }
 
 export default async function WordsStartingWithPage({ params }: Props) {

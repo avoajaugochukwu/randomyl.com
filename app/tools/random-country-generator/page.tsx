@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import CountryGenerator from './CountryGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Country Generator',
   description: 'Free random country generator with flags and capital cities. Pick random countries from around the world for geography, games, and travel ideas.',
-  openGraph: { title: 'Random Country Generator | Randomyl', description: 'Generate random countries with flags and capitals. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-country-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/random-country-generator`, 'x-default': `${baseUrl}/tools/random-country-generator` },
-  },
-};
+  path: '/tools/random-country-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Random Country Generator',

@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import CharacterNameGenerator from './CharacterNameGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Character Name Generator',
   description: 'Free character name generator for stories and games. Generate fantasy or realistic character names by style and gender. Great for writers, RPGs, and worldbuilding.',
-  openGraph: { title: 'Character Name Generator | Randomyl', description: 'Generate fantasy or realistic character names for stories and games. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/character-name-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/character-name-generator`, 'x-default': `${baseUrl}/tools/character-name-generator` },
-  },
-};
+  path: '/tools/character-name-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Character Name Generator',

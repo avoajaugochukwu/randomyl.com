@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import TeamGenerator from './TeamGenerator';
 import Hero from '@/components/common/Hero';
@@ -7,23 +8,11 @@ import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Team Generator',
   description: 'Free random team generator. Paste a list of names and split them into fair, random teams or groups. Perfect for class, sports, and game night.',
-  openGraph: {
-    title: 'Random Team Generator | Randomyl',
-    description: 'Free random team generator. Paste a list of names and split them into fair, random teams or groups. Perfect for class, sports, and game night.',
-    type: 'website',
-  },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-team-generator`,
-    languages: {
-      'en-US': `${baseUrl}/tools/random-team-generator`,
-      'x-default': `${baseUrl}/tools/random-team-generator`,
-    },
-  },
-};
+  path: '/tools/random-team-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org',

@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import NeverHaveIEverGenerator from './NeverHaveIEverGenerator';
@@ -7,16 +8,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Never Have I Ever Generator',
   description: 'Free Never Have I Ever generator. Random prompts by category — classic, funny, party, couples, and kid-friendly. Instant, no sign-up.',
-  openGraph: { title: 'Never Have I Ever Generator | Randomyl', description: 'Random Never Have I Ever questions by category. Free and instant — perfect for game night.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/never-have-i-ever-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/never-have-i-ever-generator`, 'x-default': `${baseUrl}/tools/never-have-i-ever-generator` },
-  },
-};
+  path: '/tools/never-have-i-ever-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Never Have I Ever Generator',

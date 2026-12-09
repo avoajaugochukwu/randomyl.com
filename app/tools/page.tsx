@@ -1,28 +1,18 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Hero from '@/components/common/Hero';
 import ToolsList from '@/components/tools/ToolsList';
 import ToolSearch from '@/components/tools/ToolSearch';
-import { baseUrl } from '@/app/metadata';
 import { tools } from '@/app/config/tools';
 import { buildSearchIndex } from '@/lib/search';
 
 const liveCount = tools.filter((t) => !t.comingSoon).length;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Generator Tools',
   description: 'Explore our collection of random generators. Generate phone numbers, nouns, text, and more with our AI-powered tools.',
-  robots: {
-    index: true,
-    follow: true,
-  },
-  alternates: {
-    canonical: `${baseUrl}/tools`,
-    languages: {
-      'en-US': `${baseUrl}/tools`,
-      'x-default': `${baseUrl}/tools`,
-    },
-  },
-};
+  path: '/tools',
+});
 
 export default function ToolsPage() {
   const searchIndex = buildSearchIndex();

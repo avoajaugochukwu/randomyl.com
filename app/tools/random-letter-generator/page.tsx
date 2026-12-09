@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import LetterGenerator from './LetterGenerator';
@@ -7,16 +8,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Letter Generator',
   description: 'Free random letter generator. Pick random letters A–Z — uppercase or lowercase, vowels or consonants, one or many at a time. Instant, no sign-up.',
-  openGraph: { title: 'Random Letter Generator | Randomyl', description: 'Pick random letters A–Z, vowels or consonants, upper or lowercase. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-letter-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/random-letter-generator`, 'x-default': `${baseUrl}/tools/random-letter-generator` },
-  },
-};
+  path: '/tools/random-letter-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Random Letter Generator',

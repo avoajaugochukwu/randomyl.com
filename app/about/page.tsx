@@ -1,25 +1,13 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { baseUrl } from '../metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'About',
   description: 'Learn about Randomyl — our collection of fast, free random generator tools and the team behind them.',
-  openGraph: {
-    title: 'About | Randomyl',
-    description: 'Learn about Randomyl — our collection of fast, free random generator tools and the team behind them.',
-    url: `${baseUrl}/about`,
-    type: 'website',
-  },
-  alternates: {
-    canonical: `${baseUrl}/about`,
-    languages: {
-      'en-US': `${baseUrl}/about`,
-      'x-default': `${baseUrl}/about`,
-    },
-  },
-};
+  path: '/about',
+});
 
 export default function AboutPage() {
   return (

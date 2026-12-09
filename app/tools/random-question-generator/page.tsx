@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import QuestionGenerator from './QuestionGenerator';
 import Hero from '@/components/common/Hero';
@@ -6,16 +7,11 @@ import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Random Question Generator',
   description: 'Free random question generator. Get conversation starters, ice-breakers, and deep questions for groups, classrooms, dates, and games.',
-  openGraph: { title: 'Random Question Generator | Randomyl', description: 'Generate random questions and conversation starters. Free and instant.', type: 'website' },
-  robots: { index: true, follow: true },
-  alternates: {
-    canonical: `${baseUrl}/tools/random-question-generator`,
-    languages: { 'en-US': `${baseUrl}/tools/random-question-generator`, 'x-default': `${baseUrl}/tools/random-question-generator` },
-  },
-};
+  path: '/tools/random-question-generator',
+});
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Random Question Generator',
