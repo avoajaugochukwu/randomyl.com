@@ -4,7 +4,6 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { EmailLink } from '@/components/email-link';
 import { CopyEmailButton } from '@/components/copy-email-button';
-import ContactForm from './ContactForm';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Contact Us',
@@ -22,20 +21,16 @@ export default function ContactPage() {
           Get in touch
         </h1>
         <p className="lede">
-          Have a question, a tool idea or a mistake to report? Send us a message.
+          Have a question, a tool idea or a mistake to report? Email us.
         </p>
-        <div className="flex flex-wrap items-center gap-3 text-lg">
-          <span>Prefer email?</span>
-          <EmailLink />
-          <CopyEmailButton />
-        </div>
       </div>
 
       <div className="grid lg:grid-cols-12 gap-12">
         <div className="lg:col-span-7 min-w-0">
-          <div className="border rounded-lg p-6 bg-card">
-            <h2 className="text-2xl font-semibold mb-6">Send us a message</h2>
-            <ContactForm />
+          <div className="border rounded-lg p-6 bg-card space-y-4">
+            <h2 className="text-2xl font-semibold">Email us</h2>
+            <p className="text-lg">Write to <EmailLink /> and we&apos;ll reply by email.</p>
+            <CopyEmailButton />
           </div>
         </div>
 
@@ -51,7 +46,7 @@ export default function ContactPage() {
           <section aria-labelledby="next-heading">
             <h2 id="next-heading" className="text-2xl font-semibold mb-4">What happens next</h2>
             <ol className="list-decimal space-y-2 pl-5 text-muted-foreground">
-              <li>You send the form.</li>
+              <li>You send an email.</li>
               <li>We read every message.</li>
               <li>We reply by email.</li>
             </ol>
@@ -86,7 +81,7 @@ export default function ContactPage() {
               <h3 className="text-lg font-medium">Can I suggest a new generator tool?</h3>
               <p className="text-muted-foreground">
                 Absolutely! We&apos;re always looking to expand our collection of tools. 
-                Use the contact form to send us your ideas.
+                Email us your ideas.
               </p>
             </div>
           </div>
