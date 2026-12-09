@@ -99,5 +99,20 @@ export const nounFaqs: FAQItemType[] = [
     id: 13,
     question: "Do you offer API access to the noun generator?",
     answer: "Yes! For developers who need programmatic access to our noun generator, we offer an API. Contact us for documentation and access details."
-  }
-]; 
+  },
+  {
+    id: 90,
+    question: "How do I get an abstract noun generator list?",
+    answer: "Type 'Give me 10 abstract nouns' in the box and press Generate Nouns. You get words like freedom, courage and honesty, each with a short definition."
+  },
+  {
+    id: 91,
+    question: "How do I get a random concrete noun?",
+    answer: "Type 'Generate 5 concrete nouns'. Concrete nouns name things you can see or touch, like apple, bridge or dog."
+  },
+  {
+    id: 92,
+    question: "What is the difference between a concrete and an abstract noun?",
+    answer: "A concrete noun names something you can sense, like a table. An abstract noun names an idea, feeling or quality, like justice. See the table above the FAQ."
+  },
+];

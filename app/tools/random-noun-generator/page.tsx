@@ -1,6 +1,7 @@
 import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import NounGenerator from './NounGenerator';
+import NounGuide from './NounGuide';
 import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
 import ToolDescription from '../components/descriptions/Description';
@@ -24,6 +25,7 @@ export default function NounGeneratorPage() {
       <section className="wrap" id="app">
         <NounGenerator />
       </section>
+      <NounGuide />
       <ToolDescription toolKey="noun" />
       <FAQList type="noun" />
       <OtherTools current="noun" />

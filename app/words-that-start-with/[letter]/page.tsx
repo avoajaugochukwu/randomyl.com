@@ -50,6 +50,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
   const U = L.toUpperCase();
   const url = `${baseUrl}/words-that-start-with/${L}`;
   const groups = lengthGroups(words);
+  const five = words.filter((w) => w.length === 5);
   const sample = words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 6).join(', ');
 
   const jsonLd = {
@@ -149,6 +150,19 @@ export default async function WordsStartingWithPage({ params }: Props) {
           <p>
             Check the 5-letter group above for options. Five-letter words that start with {U} make
             handy Wordle starting guesses.
+          </p>
+          <h3>What are some 5 letter words that start with {U}?</h3>
+          <p>
+            {five.length > 0
+              ? `This list has ${five.length}: ${five.join(', ')}.`
+              : `This list has no 5-letter words that start with ${U}.`}{' '}
+            For random picks, use the{' '}
+            <Link href="/tools/random-word-generator/5-letter">random 5 letter word generator</Link>.
+          </p>
+          <h3>What are the words beginning with {U}?</h3>
+          <p>
+            The groups above list {words.length} common words beginning with {U}, sorted by length from 3
+            letters up. Use the random word button to pick one.
           </p>
           <h3>Where can I get a random word that starts with {U}?</h3>
           <p>
