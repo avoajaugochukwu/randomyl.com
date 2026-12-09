@@ -212,12 +212,12 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
       description: "Our random letter generator picks letters of the alphabet at random, right in your browser. Choose uppercase or lowercase, the whole alphabet or just vowels or consonants, and generate one letter or a whole set instantly."
     },
     features: [
-      "Pick from A–Z, vowels only, or consonants only",
-      "Uppercase or lowercase output",
-      "Generate one letter or many at once",
-      "Optional no-repeat mode",
-      "One-click copy",
-      "Instant and free, no sign-up"
+      "Pick from A–Z, vowels, consonants, or Scattergories letters",
+      "Exclude any letters you don't want",
+      "Uppercase, lowercase, or both (Aa)",
+      "Up to 50 letters, with an optional no-repeat mode",
+      "Join letters into one string, copy in one click",
+      "Free, no sign-up"
     ],
     useCases: [
       "Word and alphabet games",
@@ -279,11 +279,11 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
     },
     features: [
       "Paste any list of names",
-      "Choose the number of teams or groups",
-      "Fair, evenly-sized random split",
-      "Re-shuffle as many times as you like",
+      "Split by number of teams or people per team",
+      "Optional skill balancing with team totals",
+      "Even head counts on every shuffle",
       "Copy the results in a click",
-      "Free, instant, no sign-up"
+      "Free, no sign-up"
     ],
     useCases: [
       "PE class and sports teams",
@@ -297,15 +297,15 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   country: {
     about: {
       title: "Random Country Generator",
-      description: "Our random country generator picks countries at random from around the world, complete with flags and capital cities. Generate one country or a list for geography practice, games, and travel inspiration."
+      description: "Our random country generator picks from all 195 countries, complete with flags and capital cities. Generate one country or a list for geography practice, games, and travel inspiration."
     },
     features: [
-      "Random countries from every continent",
+      "All 195 countries (UN members and observers)",
       "Flag and capital city for each",
-      "Generate one or many at once",
-      "Filter by region (where available)",
-      "Copy your list in a click",
-      "Free, instant, no sign-up"
+      "Filter by continent or first letter",
+      "Flag quiz mode with tap to reveal",
+      "Up to 20 at once, copy in one click",
+      "Free, no sign-up"
     ],
     useCases: [
       "Geography lessons and quizzes",
