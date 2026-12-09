@@ -1,18 +1,16 @@
 import { MetadataRoute } from 'next'
 import { baseUrl } from './metadata'
 
-export default function robots(): MetadataRoute.Robots {
+const TRAINING_BOTS = ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended', 'Applebot-Extended'];
+const SEARCH_BOTS = ['Googlebot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'Applebot', 'ChatGPT-User', 'Claude-User', 'Perplexity-User'];
 
+export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-      disallow: [
-        '/private/',
-        '/admin/',
-        '/api/',
-      ],
-    },
+    rules: [
+      { userAgent: '*', allow: '/', disallow: ['/api/'] },
+      ...SEARCH_BOTS.map((userAgent) => ({ userAgent, allow: '/', disallow: ['/api/'] })),
+      ...TRAINING_BOTS.map((userAgent) => ({ userAgent, disallow: '/' })),
+    ],
     sitemap: `${baseUrl}/sitemap.xml`,
   }
-} 
+}

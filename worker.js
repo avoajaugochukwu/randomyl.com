@@ -1,11 +1,20 @@
 // Cloudflare Worker entry: one 308 from any non-canonical host (www, *.workers.dev)
 // to DOMAIN, then hand off to the OpenNext handler (.open-next/ is made by `npm run cf:build`).
-// Draft-mode (preview) responses get noindex + no-store here, so one place covers every route.
+// Security headers and draft-mode noindex are set here, so one place covers every route.
 // Not in proxy.ts: Node middleware is experimental on OpenNext and next.config host redirects misfire.
 import handler from "./.open-next/worker.js";
 import { DOMAIN } from "./lib/site";
 
 const LOCAL = new Set(["localhost", "127.0.0.1"]);
+
+const SECURITY_HEADERS = {
+  "Strict-Transport-Security": "max-age=63072000; includeSubDomains",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "X-Frame-Options": "DENY",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+  "Content-Security-Policy": "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+};
 
 const worker = {
   async fetch(request, env, ctx) {
@@ -16,12 +25,14 @@ const worker = {
       url.port = "";
       return Response.redirect(url.toString(), 308);
     }
-    const response = await handler.fetch(request, env, ctx);
-    if (!(request.headers.get("cookie") ?? "").includes("__prerender_bypass=")) return response;
-    const draft = new Response(response.body, response);
-    draft.headers.set("X-Robots-Tag", "noindex, nofollow");
-    draft.headers.set("Cache-Control", "private, no-store");
-    return draft;
+    const upstream = await handler.fetch(request, env, ctx);
+    const response = new Response(upstream.body, upstream);
+    for (const [name, value] of Object.entries(SECURITY_HEADERS)) response.headers.set(name, value);
+    if ((request.headers.get("cookie") ?? "").includes("__prerender_bypass=")) {
+      response.headers.set("X-Robots-Tag", "noindex, nofollow");
+      response.headers.set("Cache-Control", "private, no-store");
+    }
+    return response;
   },
 };
 

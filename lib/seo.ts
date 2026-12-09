@@ -6,18 +6,23 @@ type PageMetaInput = {
   description: string;
   path: string;
   type?: 'website' | 'article';
+  absoluteTitle?: boolean;
 };
+
+const ogImage = { url: `${baseUrl}/opengraph-image`, width: 1200, height: 630, alt: 'Randomyl: free random generators' };
 
 export function pageUrl(path: string): string {
   return path === '/' ? baseUrl : `${baseUrl}${path}`;
 }
 
-export function pageMetadata({ title, description, path, type = 'website' }: PageMetaInput): Metadata {
+export function pageMetadata({ title, description, path, type = 'website', absoluteTitle = false }: PageMetaInput): Metadata {
   const url = pageUrl(path);
+  const fullTitle = absoluteTitle ? title : `${title} | Randomyl`;
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: { canonical: url, languages: { 'en-US': url, 'x-default': url } },
-    openGraph: { title: `${title} | Randomyl`, description, url, type },
+    alternates: { canonical: url },
+    openGraph: { title: fullTitle, description, url, type, siteName: 'Randomyl', locale: 'en_US', images: [ogImage] },
+    twitter: { card: 'summary_large_image', title: fullTitle, description, images: [ogImage.url] },
   };
 }

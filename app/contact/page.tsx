@@ -1,4 +1,5 @@
 import { pageMetadata } from '@/lib/seo';
+import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 import { Metadata } from 'next';
 import { Mailbox, MapPin, Phone } from 'lucide-react';
 import ContactForm from './ContactForm';
@@ -12,6 +13,7 @@ export const metadata: Metadata = pageMetadata({
 export default function ContactPage() {
   return (
     <div className="container mx-auto px-4 py-16 max-w-4xl">
+      <JsonLd data={breadcrumbJsonLd([{ label: 'Home', href: '/' }, { label: 'Contact' }])} />
       <div className="space-y-5 mb-12">
         <span className="tag">Contact</span>
         <h1 className="display" style={{ fontSize: 'clamp(40px,6vw,76px)' }}>

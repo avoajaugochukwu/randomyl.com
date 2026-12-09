@@ -1,19 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
+import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Randomyl',
-  description: 'Read the Privacy Policy for Randomyl.',
-  // Prevent search engines from indexing placeholder pages (remove later)
-  robots: {
-    index: false,
-    follow: false,
-  },
+  ...pageMetadata({
+    title: 'Privacy Policy',
+    description: "How Randomyl handles data: Google Analytics, Cloudflare logs, AI tool prompts sent to OpenAI, and what we never do with your information.",
+    path: '/privacy-policy',
+  }),
+  robots: { index: false, follow: true },
 };
 
 export default function PrivacyPolicyPage() {
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd([{ label: 'Home', href: '/' }, { label: 'Privacy Policy' }])} />
       <header className="page-head">
         <div className="wrap">
           <div className="crumb">
@@ -25,48 +27,20 @@ export default function PrivacyPolicyPage() {
       </header>
       <section className="wrap" style={{ paddingBottom: 'clamp(40px,6vw,72px)' }}>
         <div className="legal">
-        <p>
-          <em>Last Updated: 03/05/2025</em>
-        </p>
-        <p>
-          Welcome to Randomyl! This Privacy Policy explains how we collect,
-          use, disclose, and safeguard your information when you visit our
-          website randomyl.com and use our services. Please read this
-          privacy policy carefully. If you do not agree with the terms of this
-          privacy policy, please do not access the site.
-        </p>
-        <h2 className="text-2xl font-semibold mt-6 mb-3">
-          Collection of Your Information
-        </h2>
-        <p>
-          We may collect information about you in a variety of ways. The
-          information we may collect on the Site includes... [Add details about
-          data collected, e.g., personal data, derivative data, financial data,
-          etc.]
-        </p>
-        <h2 className="text-2xl font-semibold mt-6 mb-3">
-          Use of Your Information
-        </h2>
-        <p>
-          Having accurate information about you permits us to provide you with a
-          smooth, efficient, and customized experience. Specifically, we may use
-          information collected about you via the Site to... [Add details about
-          how data is used, e.g., create account, process payments, email you,
-          etc.]
-        </p>
-        <h2 className="text-2xl font-semibold mt-6 mb-3">
-          Disclosure of Your Information
-        </h2>
-        <p>
-          We may share information we have collected about you in certain
-          situations... [Add details about data sharing, e.g., by law, third-party
-          service providers, business transfers, etc.]
-        </p>
-        {/* Add more sections as needed: Security, Cookies, Policy for Children, Contact Us, etc. */}
-        <p>
-          [Placeholder for more detailed privacy policy content. You should
-          consult with a legal professional to draft a comprehensive policy.]
-        </p>
+        <p><em>Last updated: December 9, 2026</em></p>
+        <p>Randomyl is a set of free random generators. You don&apos;t need an account, and we don&apos;t ask for your name or email to use any tool. This page explains the little data that does move when you visit.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">What we collect</h2>
+        <p><strong>Analytics.</strong> We use Google Analytics 4 to count visits and see which tools people use. It sets cookies and records things like pages viewed, rough location, device and browser. Google explains how it uses this data at <a href="https://www.google.com/policies/privacy/partners/">google.com/policies/privacy/partners/</a>. Cloudflare, which serves the site, also runs cookieless Web Analytics and keeps standard request logs (IP address, time, page).</p>
+        <p><strong>What you type into a tool.</strong> Most generators run in your browser and send nothing to us. The AI-assisted ones (phone number, noun, object, Bible verse and QR code) send your prompt to our server, which passes it to OpenAI to make the result. We don&apos;t store these prompts. Don&apos;t type personal details into them.</p>
+        <p><strong>Email.</strong> If you write to hello@randomyl.com, we keep your message and address only to reply.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">What we don&apos;t do</h2>
+        <p>We don&apos;t sell or rent personal data. We don&apos;t run ads. We don&apos;t build profiles of visitors.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Cookies and Do Not Track</h2>
+        <p>The only cookies come from Google Analytics. You can block them in your browser or with Google&apos;s opt-out add-on, and every tool still works. We don&apos;t respond to Do Not Track signals, because there is no common standard for them.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Children</h2>
+        <p>Randomyl isn&apos;t aimed at children under 13, and we don&apos;t knowingly collect their data.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Changes and contact</h2>
+        <p>If this policy changes, we update the date at the top of this page. Questions: <a href="mailto:hello@randomyl.com">hello@randomyl.com</a>.</p>
         </div>
       </section>
     </>

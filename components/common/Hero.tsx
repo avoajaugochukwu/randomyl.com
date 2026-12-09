@@ -1,9 +1,5 @@
 import Link from 'next/link';
-
-interface Crumb {
-  label: string;
-  href?: string;
-}
+import { JsonLd, breadcrumbJsonLd, type Crumb } from '@/lib/jsonld';
 
 interface HeroProps {
   title: string;
@@ -15,6 +11,7 @@ interface HeroProps {
 export default function Hero({ title, description, tag, crumb }: HeroProps) {
   return (
     <header className="tool-head">
+      {crumb && crumb.length > 1 && <JsonLd data={breadcrumbJsonLd(crumb)} />}
       <div className="wrap">
         {crumb && crumb.length > 0 && (
           <div className="crumb">

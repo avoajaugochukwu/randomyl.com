@@ -1,4 +1,5 @@
 import { pageMetadata } from '@/lib/seo';
+import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 import { Metadata } from 'next';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
@@ -12,6 +13,7 @@ export const metadata: Metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <div className="container mx-auto px-4 py-16 max-w-4xl">
+      <JsonLd data={breadcrumbJsonLd([{ label: 'Home', href: '/' }, { label: 'About' }])} />
       <div className="space-y-8">
         <div className="space-y-5">
           <span className="tag">About</span>

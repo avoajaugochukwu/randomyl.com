@@ -1,9 +1,19 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
+import { JsonLd, websiteJsonLd, orgJsonLd } from '@/lib/jsonld';
 import ToolsList from '@/components/tools/ToolsList';
 import ToolSearch from '@/components/tools/ToolSearch';
 import { PostRow } from '@/components/PostRow';
 import { getAllPosts } from '@/lib/posts';
 import { buildSearchIndex } from '@/lib/search';
+
+export const metadata: Metadata = pageMetadata({
+  title: 'Randomyl - Generate Random Data Instantly',
+  description: 'Generate random data in seconds. Perfect for businesses, freelancers, and professionals looking to streamline their data generation process.',
+  path: '/',
+  absoluteTitle: true,
+});
 
 export default function Home() {
   const posts = getAllPosts().slice(0, 4);
@@ -11,6 +21,7 @@ export default function Home() {
 
   return (
     <>
+      <JsonLd data={[websiteJsonLd(), orgJsonLd()]} />
       {/* HERO */}
       <header className="hero-a">
         <div className="wrap">

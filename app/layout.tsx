@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { Header } from "@/components/common/Header";
 import { Footer } from "@/components/common/Footer";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import { metadata, jsonLd } from "./metadata";
+import { metadata } from "./metadata";
 import { buildSearchIndex } from "@/lib/search";
 
 const instrumentSerif = Instrument_Serif({
@@ -50,10 +50,6 @@ export default function RootLayout({
         <Header searchIndex={searchIndex} />
         <main className="flex-grow">{children}</main>
         <Footer />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
         <GoogleAnalytics gaId="G-6M5JV3JERT" />
       </body>
     </html>

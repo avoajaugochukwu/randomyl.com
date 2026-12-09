@@ -1,19 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/seo';
+import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Randomyl',
-  description: 'Read the Terms of Service for Randomyl.',
-  // Prevent search engines from indexing placeholder pages (remove later)
-  robots: {
-    index: false,
-    follow: false,
-  },
+  ...pageMetadata({
+    title: 'Terms of Service',
+    description: "The rules for using Randomyl: free for any use, fair-use limits, generated phone numbers for testing only, and no warranty on results.",
+    path: '/terms-of-service',
+  }),
+  robots: { index: false, follow: true },
 };
 
 export default function TermsOfServicePage() {
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd([{ label: 'Home', href: '/' }, { label: 'Terms of Service' }])} />
       <header className="page-head">
         <div className="wrap">
           <div className="crumb">
@@ -25,48 +27,18 @@ export default function TermsOfServicePage() {
       </header>
       <section className="wrap" style={{ paddingBottom: 'clamp(40px,6vw,72px)' }}>
         <div className="legal">
-        <p>
-          <em>Last Updated: 03/05/2025</em>
-        </p>
-        <p>
-          Please read these Terms of Service (&quot;Terms&quot;, &quot;Terms of Service&quot;)
-          carefully before using the randomyl.com website (the &quot;Service&quot;)
-          operated by Randomyl (&quot;us&quot;, &quot;we&quot;, or &quot;our&quot;).
-        </p>
-        <p>
-          Your access to and use of the Service is conditioned upon your
-          acceptance of and compliance with these Terms. These Terms apply to
-          all visitors, users, and others who wish to access or use the Service.
-          By accessing or using the Service you agree to be bound by these
-          Terms. If you disagree with any part of the terms then you do not have
-          permission to access the Service.
-        </p>
-        <h2 className="text-2xl font-semibold mt-6 mb-3">Accounts</h2>
-        <p>
-          When you create an account with us, you guarantee that you are above
-          the age of 18, and that the information you provide us is accurate,
-          complete, and current at all times... [Add details about account
-          responsibilities, termination, etc.]
-        </p>
-        <h2 className="text-2xl font-semibold mt-6 mb-3">
-          Intellectual Property
-        </h2>
-        <p>
-          The Service and its original content, features, and functionality are
-          and will remain the exclusive property of Randomyl and its
-          licensors... [Add details about IP rights.]
-        </p>
-        <h2 className="text-2xl font-semibold mt-6 mb-3">Links To Other Web Sites</h2>
-        <p>
-          Our Service may contain links to third-party web sites or services
-          that are not owned or controlled by Randomyl... [Add disclaimer about
-          third-party links.]
-        </p>
-        {/* Add more sections as needed: Termination, Governing Law, Changes, Contact Us, etc. */}
-        <p>
-          [Placeholder for more detailed terms of service content. You should
-          consult with a legal professional to draft comprehensive terms.]
-        </p>
+        <p><em>Last updated: December 9, 2026</em></p>
+        <p>These terms cover your use of randomyl.com. By using the site you agree to them.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Free to use</h2>
+        <p>Every generator is free and needs no account. You can use what you generate for personal, classroom, testing or commercial work.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Use it fairly</h2>
+        <p>Don&apos;t use Randomyl to break the law, to harass anyone, or to pass off a generated phone number, name or other detail as a real person&apos;s. Generated phone numbers are for testing, mock data and examples, not for signing up to services or calling strangers. Don&apos;t scrape the site at high volume or try to overload it.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">No guarantees</h2>
+        <p>Results are random and some come from an AI model, so they can be wrong. Bible verses and facts should be checked against a trusted source before you rely on them. The site is provided &quot;as is&quot;, without any warranty, and we aren&apos;t liable for losses that come from using it.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Our content and links</h2>
+        <p>The site&apos;s text, design and code belong to Randomyl. Links to other sites are for convenience; we don&apos;t control them.</p>
+        <h2 className="text-2xl font-semibold mt-6 mb-3">Changes and contact</h2>
+        <p>We may change these terms and will update the date above when we do. Questions: <a href="mailto:hello@randomyl.com">hello@randomyl.com</a>.</p>
         </div>
       </section>
     </>

@@ -6,6 +6,7 @@ import { getPostBySlug, getPostSlugs, getAllPosts } from '@/lib/posts';
 import { baseUrl } from '@/app/metadata';
 import { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
+import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 
 type BlogPageProps = {
   params: Promise<{ slug: string }>;
@@ -91,10 +92,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
 
   return (
     <article className="article">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={[jsonLd, breadcrumbJsonLd([{ label: 'Home', href: '/' }, { label: 'Blog', href: '/blog' }, { label: post.title }])]} />
       <div className="wrap">
         <div className="art-head">
           <div className="crumb">
