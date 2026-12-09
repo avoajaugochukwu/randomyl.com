@@ -25,7 +25,7 @@ export default function QuestionGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Question Generator"
-        description="Get random conversation starters, ice-breakers, and thought-provoking questions for groups, classrooms, and games. Free, instant, no sign-up."
+        description="This random question generator gives conversation starters, icebreakers and deep questions for groups, classrooms and games. Free, no sign-up."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Question Generator' }]}
       />

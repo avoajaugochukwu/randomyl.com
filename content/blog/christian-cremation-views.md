@@ -1,7 +1,7 @@
 ---
-title: "What Christians Think About Cremation"
+title: "Christian Views on Cremation: What Believers Think"
 slug: "christian-cremation-views"
-excerpt: "What do Christians really believe about cremation? We asked 100 people and found surprising, heartfelt answers grounded in Scripture and tradition."
+excerpt: "Christian views on cremation: what believers think, what Scripture says, and how churches teach it today."
 metaDescription: "Is cremation okay for Christians? We asked 100 believers what they think. Explore biblical insights, common myths, and what churches really teach today."
 date: "2025-06-02T10:58:00.000Z"
 lastModified: "2025-06-02T11:30:00.000Z"

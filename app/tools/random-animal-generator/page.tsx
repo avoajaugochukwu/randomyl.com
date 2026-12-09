@@ -25,7 +25,7 @@ export default function AnimalGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Animal Generator"
-        description="Generate random animals from around the world: mammals, birds, reptiles, sea life, and more. Free, instant, and kid-friendly."
+        description="This random animal generator picks animals from around the world: mammals, birds, reptiles, sea life and more. Free, instant and kid-friendly."
         tag="Generator · Fun & Learning"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Animal Generator' }]}
       />

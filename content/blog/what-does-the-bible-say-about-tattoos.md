@@ -1,7 +1,7 @@
 ---
 title: "What Does the Bible Say About Tattoos?"
 slug: "what-does-the-bible-say-about-tattoos"
-excerpt: "Curious about tattoos and faith? This post explores what the Bible says about tattoos, looking at key verses, historical context, and whether Christians can (or should) get tattoos today."
+excerpt: "What does the Bible say about tattoos? The key verses, their historical context, and whether tattoos are a sin for Christians."
 metaDescription: "What does the Bible say about tattoos? We break down key verses, the historical context, and whether Christians can get tattoos. Find out what scripture really says!"
 date: "2025-03-02T03:36:00.000Z"
 lastModified: "2025-05-03T22:08:00.000Z"

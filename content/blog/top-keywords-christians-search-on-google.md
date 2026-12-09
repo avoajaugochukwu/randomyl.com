@@ -1,7 +1,7 @@
 ---
 title: "Top Keywords Christians Search on Google"
 slug: "top-keywords-christians-search-on-google"
-excerpt: "Every month, millions of people turn to Google to ask deep spiritual questions. From \"Who is Jesus?\" to \"Why does God allow suffering?\"—these top Christian searches reveal the heart of a generation seeking clarity, comfort, and connection."
+excerpt: "The top keywords Christians search on Google, from \"Who is Jesus?\" to \"Why does God allow suffering?\", and what they reveal."
 metaDescription: "Discover the top keywords Christians search on Google—and what they reveal about our questions, doubts, and spiritual hunger. Explore real answers to faith-based questions like \"Who is Jesus?\" and \"Why does God allow suffering?"
 date: "2025-06-04T07:33:00.000Z"
 lastModified: "2025-06-04T08:10:00.000Z"

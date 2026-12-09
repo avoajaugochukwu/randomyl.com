@@ -16,7 +16,7 @@ export default function BibleVersePage() {
     <>
       <Hero
         title="Random Bible Verse Generator"
-        description="Generate meaningful Bible verses for daily devotionals, study, or inspiration. Specify themes, books, or categories to find verses that resonate."
+        description="This random Bible verse generator finds verses for devotionals, study or a hard day. Ask for a theme, a book or a feeling and get matching verses."
         tag="Generator · Faith & Study"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Bible Verse Generator' }]}
       />

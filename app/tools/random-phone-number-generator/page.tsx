@@ -24,7 +24,7 @@ export default function RandomPhoneNumberGenerator() {
     <>
       <Hero
         title="Random Phone Number Generator"
-        description="Generate valid-format phone numbers for any country or area code. Built for QA, mock data, and development."
+        description="This random phone number generator makes valid-format phone numbers for any country or area code. Built for QA, mock data, and development."
         tag="Generator · Testing & Data"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Phone Number Generator' }]}
       />

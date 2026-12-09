@@ -1,7 +1,7 @@
 ---
 title: "How Many Chapters Are in the Bible? (1,189)"
 slug: "how-many-chapters-in-the-bible"
-excerpt: "The Bible has 1,189 chapters, divided into the Old and New Testaments. This beginner-friendly guide breaks down the structure, longest and shortest chapters, and tips for reading without feeling overwhelmed."
+excerpt: "How many chapters are in the Bible? 1,189: 929 in the Old Testament and 260 in the New. Plus the longest and shortest chapters."
 metaDescription: "How many chapters are in the Bible? The Bible has 1,189 chapters across 66 books. Discover how it's structured, the longest and shortest chapters, and easy reading tips in this beginner-friendly guide."
 date: "2025-03-02T03:44:00.000Z"
 lastModified: "2025-05-03T22:07:00.000Z"

@@ -1,7 +1,7 @@
 ---
 title: "How Many Books Are in the Bible? (66 Books)"
 slug: "how-many-books-are-in-the-bible"
-excerpt: "Did you know that the number of books in the Bible depends on which version you're reading? While the Protestant Bible has 66 books, the Catholic Bible has 73, and the Orthodox Bible has even more! In this guide, we break down the differences and explain why they exist in a simple, easy-to-understand way."
+excerpt: "How many books are in the Bible? The Protestant Bible has 66, the Catholic Bible 73, and Orthodox Bibles more. Here is why."
 metaDescription: "How many books are in the Bible? The answer depends on the version! Discover the differences between Protestant, Catholic, Orthodox, and Jewish Bibles in this beginner-friendly guide."
 date: "2025-03-02T03:24:00.000Z"
 lastModified: "2025-05-03T22:09:00.000Z"

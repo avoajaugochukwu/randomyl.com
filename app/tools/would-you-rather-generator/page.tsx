@@ -26,7 +26,7 @@ export default function WouldYouRatherGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Would You Rather Generator"
-        description="Get random would-you-rather questions by category: funny, hard, deep, food, gross, and kid-friendly. Free, instant, perfect for parties, road trips, and game night."
+        description="This would you rather generator deals random questions by category: funny, hard, deep, food, gross and kid-friendly. For parties and road trips."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Would You Rather Generator' }]}
       />

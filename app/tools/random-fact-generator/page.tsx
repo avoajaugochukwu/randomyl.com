@@ -25,7 +25,7 @@ export default function FactGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Fact Generator"
-        description="Discover fascinating, verified true facts across science, space, animals, history, and more. Free, instant, and family-friendly."
+        description="This random fact generator serves true facts across science, space, animals, history and more. Free, instant and family-friendly."
         tag="Generator · Fun & Learning"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Fact Generator' }]}
       />

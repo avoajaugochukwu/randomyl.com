@@ -25,7 +25,7 @@ export default function UsernameGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Username Generator"
-        description="Generate unique, memorable usernames and handles for gaming, social media, and new accounts. Free, instant, no sign-up."
+        description="This random username generator makes unique, memorable handles for gaming, social media and new accounts. Free, no sign-up."
         tag="Generator · Names & Identity"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Username Generator' }]}
       />

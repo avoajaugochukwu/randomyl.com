@@ -26,7 +26,7 @@ export default function MoodRingGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Mood Ring Generator"
-        description="Tap the ring for a random mood-ring color and what it traditionally means, from calm blue to stressed black. Free, instant, and just for fun."
+        description="This mood ring generator taps out a random mood-ring color and what it traditionally means, from calm blue to stressed black. Just for fun."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Mood Ring Generator' }]}
       />

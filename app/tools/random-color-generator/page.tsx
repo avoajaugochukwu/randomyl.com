@@ -25,7 +25,7 @@ export default function ColorGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Color Generator"
-        description="Generate random colors with hex and RGB codes and live swatches, one color or a whole palette. Free, instant, no sign-up."
+        description="This random color generator gives hex and RGB codes with live swatches, one color or a whole palette. Free, instant, no sign-up."
         tag="Generator · Design & Color"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Color Generator' }]}
       />

@@ -1,7 +1,7 @@
 ---
 title: "HTML Templates to Embed QR Codes (Copy and Paste)"
 slug: "copy-paste-html-templates-embed-qr-codes"
-excerpt: "Easily add QR codes to your website with these beginner-friendly HTML templates. Whether you're embedding a simple link, creating dynamic codes, or adding stylish containers, this guide makes it easy—no coding skills needed."
+excerpt: "Embed QR codes on your website with these copy-and-paste HTML templates, from a simple link to a styled code with a caption."
 metaDescription: "Looking for easy ways to embed QR codes in HTML? This guide shows you how to copy-paste QR code templates, customize them, and avoid beginner mistakes. No experience required—just grab and go."
 date: "2025-06-12T22:14:00.000Z"
 lastModified: "2025-06-12T22:21:00.000Z"

@@ -25,7 +25,7 @@ export default function CountryGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Country Generator"
-        description="Pick random countries from around the world, complete with flags and capital cities. Free, instant, great for geography and travel ideas."
+        description="This random country generator picks countries from around the world, complete with flags and capital cities. Great for geography games and travel ideas."
         tag="Generator · Geography & Travel"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Country Generator' }]}
       />

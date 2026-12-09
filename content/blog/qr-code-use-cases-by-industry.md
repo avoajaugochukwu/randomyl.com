@@ -1,7 +1,7 @@
 ---
 title: "QR Code Use Cases by Industry: What Works"
 slug: "qr-code-use-cases-by-industry"
-excerpt: "QR codes are transforming how industries work—from healthcare and retail to education and logistics. Discover real use cases, beginner tips, and a visual chart."
+excerpt: "QR code use cases by industry: what works in healthcare, retail, education and logistics, with real examples."
 metaDescription: "Explore QR code use cases across industries. Learn what works, why it matters, and how to apply it—plus beginner tips, myths, and a helpful chart."
 date: "2025-05-16T16:05:00.000Z"
 lastModified: "2025-05-16T16:13:00.000Z"

@@ -1,7 +1,7 @@
 ---
 title: "What the Bible Teaches About Online Safety"
 slug: "what-bible-teaches-about-online-safety"
-excerpt: "Discover how timeless biblical principles can guide you in navigating the online world safely. Learn practical tips, family strategies, and faith-aligned tools to protect your heart, mind, and digital presence."
+excerpt: "What the Bible teaches about online safety, and how to turn it into practical habits for you and your family."
 metaDescription: "Explore what the Bible teaches about online safety. Learn beginner-friendly tips, scripture-based guidance, and tools for Christian families to stay safe, wise, and faithful in the digital age."
 date: "2025-08-21T21:25:00.000Z"
 lastModified: "2025-08-22T03:22:00.000Z"

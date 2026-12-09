@@ -67,7 +67,7 @@ export default async function WordsEndingInPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title={`Words That End In ${U}`}
-        description={`${words.length} common English words that end in the letter ${U}${sample ? `, like ${sample}` : ''}. Grouped by length, perfect for word games, Wordle, Scrabble, and rhymes.`}
+        description={`Words that end in ${U}: ${words.length} common English ones${sample ? `, like ${sample}` : ''}. Grouped by length for word games, Wordle, Scrabble, and rhymes.`}
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },

@@ -30,7 +30,7 @@ export default function NumberGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Number Generator"
-        description="Pick a random number in any range: one at a time or in bulk, with no-repeat and sorting options. Free, instant, and no sign-up required."
+        description="This random number generator picks a number in any range, one at a time or in bulk, with no-repeat and sorting options. Free, no sign-up."
         tag="Generator · Numbers & Utility"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Number Generator' }]}
       />

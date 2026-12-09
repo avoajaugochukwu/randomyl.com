@@ -1,7 +1,7 @@
 ---
 title: "QR Code Creator Guide: Make and Use QR Codes"
 slug: "qr-code-creator-guide"
-excerpt: "Learn how to create QR codes easily with free online tools! This beginner-friendly guide explains what QR codes are, how they work, and how you can use them for business, marketing, and personal needs."
+excerpt: "A QR code creator guide for beginners: how QR codes work, how to make one with free tools, and where to use it."
 metaDescription: "Discover the ultimate guide to QR code creators! Learn how to make, customize, and use QR codes for free. Perfect for businesses, marketers, and beginners looking to create scannable links in seconds."
 date: "2025-03-03T03:07:00.000Z"
 lastModified: "2025-05-03T22:01:00.000Z"

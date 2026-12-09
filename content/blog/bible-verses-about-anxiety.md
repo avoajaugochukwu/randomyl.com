@@ -1,7 +1,7 @@
 ---
 title: "Bible Verses About Anxiety and Finding Peace"
 slug: "bible-verses-about-anxiety"
-excerpt: "Feeling overwhelmed by worry and stress? The Bible offers comforting verses to bring peace and reassurance in anxious times. Discover God’s promises and learn how to find lasting peace through faith."
+excerpt: "Bible verses about anxiety for the days worry won't let go, with a plain note on what each verse means and when to read it."
 metaDescription: "Struggling with anxiety? Find comfort and strength in these powerful Bible verses. Learn how God’s Word offers peace, reassurance, and guidance during stressful times."
 date: "2025-03-02T15:35:00.000Z"
 lastModified: "2025-05-03T22:02:00.000Z"

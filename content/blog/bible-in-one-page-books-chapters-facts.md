@@ -1,7 +1,7 @@
 ---
 title: "The Bible in One Page: Books, Chapters and Facts"
 slug: "bible-in-one-page-books-chapters-facts"
-excerpt: "Discover the entire Bible at a glance with our simple, one-page guide. Learn how the 66 books are organized, what chapters and verses mean, and fast facts every beginner should know."
+excerpt: "The Bible in one page: how the 66 books are grouped, what chapters and verses are, and the fast facts a beginner needs."
 metaDescription: "The Bible made simple—books, chapters, and fast facts in one page. A friendly guide for beginners who want the big picture fast."
 date: "2025-05-15T08:58:00.000Z"
 lastModified: "2025-05-15T09:27:00.000Z"

@@ -1,7 +1,7 @@
 ---
 title: "10 Bible Verses for Every Emotion"
 slug: "bible-verses-for-every-emotion-printable-chart"
-excerpt: "Explore 10 comforting Bible verses for emotions like anxiety, sadness, and fear with a short note on when to read each one."
+excerpt: "Bible verses for every emotion: 10 verses for anxiety, sadness, fear, anger and more, with a short note on when to read each one."
 metaDescription: "10 Bible verses for anxiety, fear, sadness, anger, joy and more, grouped by emotion so you can find the right one fast, with a short note on each."
 date: "2025-05-19T12:19:00.000Z"
 lastModified: "2025-05-19T12:51:00.000Z"

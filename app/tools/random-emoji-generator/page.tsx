@@ -25,7 +25,7 @@ export default function EmojiGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Emoji Generator"
-        description="Generate random emojis by category and copy one or a whole set in a tap. Free, instant, and fun for chats and games."
+        description="This random emoji generator picks emojis by category so you can copy one or a whole set in a tap. Fun for chats and games."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Emoji Generator' }]}
       />

@@ -26,7 +26,7 @@ export default function LetterGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Random Letter Generator"
-        description="Pick random letters from A to Z: uppercase or lowercase, the whole alphabet or just vowels or consonants. Free, instant, no sign-up."
+        description="This random letter generator picks letters from A to Z: uppercase or lowercase, the whole alphabet or just vowels or consonants. Free, no sign-up."
         tag="Generator · Words & Language"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Letter Generator' }]}
       />

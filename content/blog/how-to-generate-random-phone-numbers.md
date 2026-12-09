@@ -1,7 +1,7 @@
 ---
 title: "How to Generate Random Phone Numbers for Any Country"
 slug: "how-to-generate-random-phone-numbers"
-excerpt: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate realistic phone numbers for any country using online tools, code, and apps."
+excerpt: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate random phone numbers for any country using online tools, code, and apps."
 metaDescription: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate realistic phone numbers for any country using online tools, code, and apps."
 date: "2025-02-23T06:23:00.000Z"
 lastModified: "2026-12-09T00:00:00.000Z"

@@ -26,7 +26,7 @@ export default function NeverHaveIEverGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Never Have I Ever Generator"
-        description="Get random Never Have I Ever prompts by category: classic, funny, party, couples, and kid-friendly. Free, instant, perfect for parties and game night."
+        description="This Never Have I Ever generator deals random prompts by category: classic, funny, party, couples and kid-friendly. Free, for parties and game night."
         tag="Generator · Fun & Social"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Never Have I Ever Generator' }]}
       />

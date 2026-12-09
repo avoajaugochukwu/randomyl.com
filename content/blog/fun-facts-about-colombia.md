@@ -1,7 +1,7 @@
 ---
 title: "35 Fun and Interesting Facts About Colombia"
 slug: "fun-facts-about-colombia"
-excerpt: "From a rainbow river and the world's tallest palm to gunpowder sports and 1,900 bird species, here are 35 verified, genuinely surprising facts about Colombia."
+excerpt: "35 fun and interesting facts about Colombia: a rainbow river, the world's tallest palm, a gunpowder sport and 1,900 bird species."
 metaDescription: "35 fun facts about Colombia: biodiversity, two oceans, coffee, emeralds, Caño Cristales, salsa, Tejo, and surprising world records, each checked against real sources."
 date: "2026-06-09T12:00:00.000Z"
 lastModified: "2026-06-09T12:00:00.000Z"

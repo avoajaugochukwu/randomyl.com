@@ -1,7 +1,7 @@
 ---
 title: "QR Code Templates for Flyers, Cards and Menus"
 slug: "free-qr-code-templates-flyers-cards-menus"
-excerpt: "Want more people to scan your QR code? Learn how to place them the right way using free templates for flyers, menus, and business cards—no design experience needed."
+excerpt: "QR code templates for flyers, menus and business cards: where to place the code, how big to make it, and how to get more scans."
 metaDescription: "Free QR code placement templates for flyers, menus & business cards. Learn where to put your QR for better scans—plus beginner tips & free downloads."
 date: "2025-06-06T23:37:00.000Z"
 lastModified: "2025-06-06T23:52:00.000Z"

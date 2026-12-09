@@ -1,7 +1,7 @@
 ---
 title: "Why Gen Z Turns to the Bible for Anxiety"
 slug: "gen-z-bible-anxiety-not-tiktok"
-excerpt: "In a world of curated content and rising anxiety, Gen Z is quietly finding comfort in an unexpected place: the Bible. This post explores why scripture is becoming a mental health lifeline for the digital generation."
+excerpt: "Why Gen Z is turning to the Bible for anxiety instead of TikTok, and what that says about faith and mental health."
 metaDescription: "Optimized for search: includes “Gen Z,” “Bible,” “TikTok,” “anxiety,” and emotional triggers like “peace” and “authenticity” while staying within ~155 characters."
 date: "2025-05-26T07:04:00.000Z"
 lastModified: "2025-05-26T07:16:00.000Z"

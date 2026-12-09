@@ -17,7 +17,7 @@ export default function ObjectGeneratorPage() {
     <>
       <Hero
         title="Random Object Generator"
-        description="Generate random JavaScript objects with custom properties and types. Perfect for testing APIs, creating mock data, and development."
+        description="This random object generator builds JavaScript objects with the properties and types you ask for. For API tests, mock data and development."
         tag="Generator · Developers"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Object Generator' }]}
       />

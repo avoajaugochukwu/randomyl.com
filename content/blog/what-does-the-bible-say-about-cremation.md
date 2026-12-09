@@ -1,7 +1,7 @@
 ---
 title: "What Does the Bible Say About Cremation?"
 slug: "what-does-the-bible-say-about-cremation"
-excerpt: "The Bible doesn’t directly forbid or command cremation, leaving many Christians wondering if it’s acceptable. This post explores biblical references, Christian beliefs, and whether cremation aligns with faith."
+excerpt: "What does the Bible say about cremation? It neither forbids nor commands it. Here are the key verses and what they mean."
 metaDescription: "What does the Bible say about cremation? Discover biblical insights, Christian perspectives, and whether cremation aligns with faith in this easy-to-understand guide."
 date: "2025-03-02T03:41:00.000Z"
 lastModified: "2025-05-03T22:08:00.000Z"

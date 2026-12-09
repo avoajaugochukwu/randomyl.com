@@ -16,8 +16,8 @@ export default function QRGeneratorPage() {
   return (
     <>
       <Hero
-        title="QR Code Generator"
-        description="Generate QR codes with custom content and styling: scannable, exportable, and ready to embed anywhere."
+        title="Random QR Code Generator"
+        description="This random QR code generator makes scannable codes for links, text or contact cards, with custom colors. Download as PNG or SVG."
         tag="Generator · Marketing & Web"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'QR Code Generator' }]}
       />

@@ -5,8 +5,8 @@ import { PostRow } from '@/components/PostRow';
 import Hero from '@/components/common/Hero';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Blog',
-  description: 'Guides and articles on random data generation, QR codes, Bible study tools, data privacy, and more from the Randomyl team.',
+  title: 'Randomyl Guides: Games, Word Lists and More',
+  description: 'Randomyl guides: question lists for game night, word lists, QR code how-tos, phone number formats and Bible questions answered plainly.',
   path: '/blog',
 });
 
@@ -16,8 +16,8 @@ export default function BlogIndex() {
   return (
     <>
       <Hero
-        title="The Blog"
-        description="Guides and articles on random data, QR codes, Bible study tools, data privacy, and the craft of building useful generators."
+        title="Randomyl Guides"
+        description="Randomyl guides for game night, word games, QR codes, phone number formats and Bible questions. Lists you can read straight off the screen."
         tag="Writing"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Blog' }]}
       />

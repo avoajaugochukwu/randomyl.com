@@ -26,7 +26,7 @@ export default function ColorMixerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Color Mixer"
-        description="Pick two colors and see what they make, like blue and yellow make green. Based on paint-style mixing, instant and free."
+        description="This color mixer shows what two colors make, like blue and yellow make green. Based on paint-style mixing, instant and free."
         tag="Generator · Color & Design"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Color Mixer' }]}
       />

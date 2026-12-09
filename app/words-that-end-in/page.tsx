@@ -29,7 +29,7 @@ export default function WordsEndingHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Words That End In Every Letter"
-        description="Pick a letter to see common English words that end in it, grouped by length: handy for Wordle, Scrabble, crosswords, and rhymes."
+        description="Words that end in every letter, A to Z. Pick a letter to see common English words grouped by length, handy for Wordle, Scrabble and rhymes."
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },

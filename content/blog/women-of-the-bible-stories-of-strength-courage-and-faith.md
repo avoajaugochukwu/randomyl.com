@@ -1,7 +1,7 @@
 ---
 title: "Women of the Bible: Stories of Strength and Faith"
 slug: "women-of-the-bible-stories-of-strength-courage-and-faith"
-excerpt: "The Bible is filled with stories of remarkable women who demonstrated faith, courage, and resilience. From Eve, the mother of humanity, to Mary, the mother of Jesus, these women shaped history in powerful ways. Discover their inspiring journeys and the lessons they offer for us today."
+excerpt: "Women of the Bible and their stories of strength, courage and faith, from Eve to Mary."
 metaDescription: "Discover the inspiring stories of women in the Bible—leaders, warriors, queens, and mothers—who displayed faith, courage, and wisdom. Learn how their legacy continues to impact us today."
 date: "2025-03-02T03:53:00.000Z"
 lastModified: "2025-05-03T22:05:00.000Z"

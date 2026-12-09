@@ -1,7 +1,7 @@
 ---
 title: "Burial vs Cremation: What the Bible Says"
 slug: "burial-vs-cremation-bible-guide"
-excerpt: "Not sure if burial or cremation aligns more with your faith? This in-depth guide breaks down what the Bible says, clears common myths, and helps you choose a respectful path forward—spiritually and practically."
+excerpt: "Burial vs cremation: what the Bible says, what Christians have practiced, and the common myths, laid out side by side."
 metaDescription: "Explore what the Bible says about burial vs cremation. Learn the meanings, myths, and modern Christian views in this compassionate guide with a comparison chart."
 date: "2025-05-23T09:59:00.000Z"
 lastModified: "2025-05-23T10:19:00.000Z"

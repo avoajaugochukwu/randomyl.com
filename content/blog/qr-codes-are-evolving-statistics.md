@@ -1,7 +1,7 @@
 ---
 title: "QR Code Statistics: Why QR Codes Are Growing"
 slug: "qr-codes-are-evolving-statistics"
-excerpt: "QR codes aren’t outdated—they’re transforming how we shop, market, and connect. Discover real data, beginner tips, and why QR codes are making a major comeback."
+excerpt: "QR code statistics that show QR codes are growing, not dying: how people shop, pay and connect with them now."
 metaDescription: "QR codes are thriving in 2024. Learn how they’re used today in marketing, healthcare, and more—with stats, tips, and real beginner-friendly examples."
 date: "2025-05-28T13:52:00.000Z"
 lastModified: "2025-05-28T18:39:00.000Z"

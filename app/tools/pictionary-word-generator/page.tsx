@@ -30,7 +30,7 @@ export default function PictionaryGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Pictionary Word Generator"
-        description="Random words for Pictionary and charades, by difficulty, easy for kids, hard for adults. Free, instant, and ready for game night."
+        description="This Pictionary word generator gives random words for Pictionary and charades, easy for kids or hard for adults. Free and ready for game night."
         tag="Generator · Games & Fun"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Pictionary Generator' }]}
       />

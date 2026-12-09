@@ -25,7 +25,7 @@ export default function TruthOrDareGeneratorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title="Truth or Dare Generator"
-        description="Random clean truth questions and dare challenges by difficulty: truths only, dares only, or a mix. Free, instant, and ready for game night."
+        description="This truth or dare generator picks clean truth questions and dare challenges by difficulty: truths only, dares only, or a mix. Ready for game night."
         tag="Generator · Games & Fun"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Truth or Dare' }]}
       />

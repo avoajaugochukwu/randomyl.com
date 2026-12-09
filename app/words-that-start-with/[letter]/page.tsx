@@ -66,7 +66,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title={`Words That Start With ${U}`}
-        description={`${words.length} common English words that begin with the letter ${U}${sample ? `, like ${sample}` : ''}. Grouped by length, perfect for word games, Wordle openers, Scrabble, and writing.`}
+        description={`Words that start with ${U}: ${words.length} common English ones${sample ? `, like ${sample}` : ''}. Grouped by length for word games, Wordle openers, Scrabble, and writing.`}
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },

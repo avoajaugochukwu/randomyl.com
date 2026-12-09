@@ -17,7 +17,7 @@ export default function NounGeneratorPage() {
     <>
       <Hero
         title="Random Noun Generator"
-        description="Generate random nouns for your creative writing, educational materials, or testing needs: concrete, abstract, proper, or themed."
+        description="This random noun generator makes nouns for creative writing, lessons or test data: concrete, abstract, proper or themed."
         tag="Generator · Writing & Content"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Noun Generator' }]}
       />

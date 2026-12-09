@@ -1,7 +1,7 @@
 ---
 title: "List of Mythical Animals: 65+ Legendary Creatures"
 slug: "list-of-mythical-animals"
-excerpt: "A big, organized reference of mythical animals from around the world, grouped by culture, with a short and accurate description of what each creature actually is."
+excerpt: "A list of mythical animals from around the world, grouped by culture, with a short, accurate note on each creature."
 metaDescription: "Browse 65+ mythical animals grouped by culture, Greek, Norse, Egyptian, Asian, Celtic, and cryptids, each with a short, accurate description of the legend."
 date: "2026-06-09T12:00:00.000Z"
 lastModified: "2026-06-09T12:00:00.000Z"

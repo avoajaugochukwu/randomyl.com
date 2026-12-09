@@ -1,7 +1,7 @@
 ---
 title: "How to Scan a QR Code on iPhone, Android or PC"
 slug: "how-to-scan-qr-code"
-excerpt: "QR codes are everywhere—from restaurant menus to payment apps. But how do you scan them? Whether you're using an iPhone, Android, or a computer, this guide walks you through the simplest ways to scan a QR code step by step. No tech experience needed!"
+excerpt: "How to scan a QR code on an iPhone, an Android phone or a computer, step by step, plus what to do when a code won't scan."
 metaDescription: "Learn how to scan a QR code effortlessly with your iPhone, Android, or computer. This beginner-friendly guide covers step-by-step instructions, troubleshooting tips, and alternative methods to make scanning QR codes a breeze!"
 date: "2025-03-03T03:50:00.000Z"
 lastModified: "2025-05-03T21:58:00.000Z"
