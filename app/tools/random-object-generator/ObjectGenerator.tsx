@@ -118,7 +118,7 @@ export default function ObjectGenerator() {
 
         <div>
           <p className="text-sm font-medium mb-1">Number of values to generate</p>
-          <Input
+          <Input aria-label="Number of values to generate"
             type="number"
             value={count}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) => setCount(Number(e.target.value))}
@@ -129,7 +129,7 @@ export default function ObjectGenerator() {
 
         <div>
           <p className="text-sm font-medium mb-1">Context or prompt (optional)</p>
-          <Input
+          <Input aria-label="Context or prompt"
             value={prompt}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) => setPrompt(e.target.value)}
             placeholder="e.g., scientific terms, fantasy names, etc."
@@ -152,7 +152,7 @@ export default function ObjectGenerator() {
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <p className="text-sm font-medium mb-1">Starts with</p>
-                    <Input
+                    <Input aria-label="Starts with"
                       value={advancedOptions.startsWith}
                       onChange={(e: React.ChangeEvent<HTMLInputElement>) => 
                         handleAdvancedOptionChange('startsWith', e.target.value)}
@@ -162,7 +162,7 @@ export default function ObjectGenerator() {
 
                   <div>
                     <p className="text-sm font-medium mb-1">Contains</p>
-                    <Input
+                    <Input aria-label="Contains"
                       value={advancedOptions.contains}
                       onChange={(e: React.ChangeEvent<HTMLInputElement>) => 
                         handleAdvancedOptionChange('contains', e.target.value)}
@@ -172,7 +172,7 @@ export default function ObjectGenerator() {
 
                   <div>
                     <p className="text-sm font-medium mb-1">Ends with</p>
-                    <Input
+                    <Input aria-label="Ends with"
                       value={advancedOptions.endsWith}
                       onChange={(e: React.ChangeEvent<HTMLInputElement>) => 
                         handleAdvancedOptionChange('endsWith', e.target.value)}
@@ -182,7 +182,7 @@ export default function ObjectGenerator() {
 
                   <div>
                     <p className="text-sm font-medium mb-1">Pattern (_t_s)</p>
-                    <Input
+                    <Input aria-label="Pattern"
                       value={advancedOptions.pattern}
                       onChange={(e: React.ChangeEvent<HTMLInputElement>) => 
                         handleAdvancedOptionChange('pattern', e.target.value)}
