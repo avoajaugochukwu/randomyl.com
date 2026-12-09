@@ -1,7 +1,9 @@
 import { pageMetadata } from '@/lib/seo';
 import { JsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
 import { Metadata } from 'next';
-import { Mailbox, MapPin, Phone } from 'lucide-react';
+import Link from 'next/link';
+import { EmailLink } from '@/components/email-link';
+import { CopyEmailButton } from '@/components/copy-email-button';
 import ContactForm from './ContactForm';
 
 export const metadata: Metadata = pageMetadata({
@@ -20,72 +22,40 @@ export default function ContactPage() {
           Get in touch
         </h1>
         <p className="lede">
-          Have questions or feedback? We&apos;d love to hear from you.
+          Have a question, a tool idea or a mistake to report? Send us a message.
         </p>
+        <div className="flex flex-wrap items-center gap-3 text-lg">
+          <span>Prefer email?</span>
+          <EmailLink />
+          <CopyEmailButton />
+        </div>
       </div>
 
-      <div className="grid md:grid-cols-5 gap-12">
-        <div className="md:col-span-2 space-y-8">
-          <div>
-            <h2 className="text-2xl font-semibold mb-4">Get In Touch</h2>
-            <p className="text-muted-foreground mb-6">
-              We&apos;re here to help and answer any questions you might have. 
-              We look forward to hearing from you.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <div className="flex items-start gap-4">
-              <div className="bg-primary/10 p-3 rounded-full">
-                <Mailbox className="h-6 w-6 text-primary" />
-              </div>
-              <div>
-                <h3 className="font-medium">Email Us</h3>
-                <a href="mailto:hello@randomyl.com" className="text-muted-foreground hover:text-primary">
-                  hello@randomyl.com
-                </a>
-              </div>
-            </div>
-
-            <div className="flex items-start gap-4">
-              <div className="bg-primary/10 p-3 rounded-full">
-                <Phone className="h-6 w-6 text-primary" />
-              </div>
-              <div>
-                <h3 className="font-medium">Call Us</h3>
-                <p className="text-muted-foreground">+1 (435) 215-8000</p>
-              </div>
-            </div>
-
-            <div className="flex items-start gap-4">
-              <div className="bg-primary/10 p-3 rounded-full">
-                <MapPin className="h-6 w-6 text-primary" />
-              </div>
-              <div>
-                <h3 className="font-medium">Visit Us</h3>
-                <p className="text-muted-foreground">
-                  Randomyl<br />
-                  Toronto, ON, Canada
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="pt-6">
-            <h3 className="text-lg font-medium mb-2">Follow Us</h3>
-            <div className="flex gap-4">
-              <a href="#" className="text-muted-foreground hover:text-primary">Twitter</a>
-              <a href="#" className="text-muted-foreground hover:text-primary">GitHub</a>
-              <a href="#" className="text-muted-foreground hover:text-primary">LinkedIn</a>
-            </div>
-          </div>
-        </div>
-
-        <div className="md:col-span-3">
+      <div className="grid lg:grid-cols-12 gap-12">
+        <div className="lg:col-span-7 min-w-0">
           <div className="border rounded-lg p-6 bg-card">
             <h2 className="text-2xl font-semibold mb-6">Send us a message</h2>
             <ContactForm />
           </div>
+        </div>
+
+        <div className="lg:col-span-5 min-w-0 space-y-8">
+          <section aria-labelledby="write-heading">
+            <h2 id="write-heading" className="text-2xl font-semibold mb-4">Good reasons to write</h2>
+            <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
+              <li>Suggest a new generator for the <Link href="/tools" className="underline underline-offset-4">tools page</Link>.</li>
+              <li>Report a wrong fact or a broken tool.</li>
+              <li>Flag a word that shouldn&apos;t be on a list.</li>
+            </ul>
+          </section>
+          <section aria-labelledby="next-heading">
+            <h2 id="next-heading" className="text-2xl font-semibold mb-4">What happens next</h2>
+            <ol className="list-decimal space-y-2 pl-5 text-muted-foreground">
+              <li>You send the form.</li>
+              <li>We read every message.</li>
+              <li>We reply by email.</li>
+            </ol>
+          </section>
         </div>
       </div>
 

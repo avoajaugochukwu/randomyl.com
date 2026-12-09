@@ -1,122 +1,120 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState, type FormEvent } from 'react';
+import Script from 'next/script';
+import { sendGAEvent } from '@next/third-parties/google';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
-import { toast } from 'sonner';
+import { EmailLink } from '@/components/email-link';
+import { CopyEmailButton } from '@/components/copy-email-button';
+import { CONTACT_FIELDS, contactPayload } from '@/lib/contact';
+import { TURNSTILE_SITEKEY } from '@/lib/site';
+
+type Status = 'idle' | 'pending' | 'success' | 'error';
+
+declare global {
+  interface Window {
+    turnstile?: {
+      render: (
+        container: HTMLElement,
+        options: { sitekey: string; size: 'compact' | 'flexible'; callback: (token: string) => void; 'expired-callback'?: () => void; 'error-callback'?: () => void },
+      ) => string;
+      reset: (widgetId?: string) => void;
+    };
+  }
+}
 
 export default function ContactForm() {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    subject: '',
-    message: ''
-  });
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
+  const widgetRef = useRef<HTMLDivElement>(null);
+  const widgetId = useRef<string | undefined>(undefined);
+  const tokenRef = useRef('');
+  const [status, setStatus] = useState<Status>('idle');
+  const [errorMessage, setErrorMessage] = useState('');
+  const [submittedEmail, setSubmittedEmail] = useState('');
 
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-  ) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({
-      ...prev,
-      [name]: value
-    }));
-  };
+  function renderTurnstile() {
+    if (!widgetRef.current || !window.turnstile || widgetId.current) return;
+    widgetId.current = window.turnstile.render(widgetRef.current, {
+      sitekey: TURNSTILE_SITEKEY,
+      size: widgetRef.current.getBoundingClientRect().width >= 300 ? 'flexible' : 'compact',
+      callback: (token) => { tokenRef.current = token; },
+      'expired-callback': () => { tokenRef.current = ''; },
+      'error-callback': () => { tokenRef.current = ''; },
+    });
+  }
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    
-    // Simulate form submission
-    try {
-      // Here you would normally post to your API
-      await new Promise(resolve => setTimeout(resolve, 1500));
-      
-      toast.success('Message sent successfully! We&apos;ll get back to you soon.');
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        message: ''
-      });
-    } catch (error) {
-      console.error('Error sending message:', error);
-      toast.error('Failed to send message. Please try again.');
-    } finally {
-      setIsSubmitting(false);
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = formRef.current;
+    if (!form || status === 'pending') return;
+    if (!form.reportValidity()) return;
+    if (!tokenRef.current) {
+      setErrorMessage('Please complete the verification check, then try again.');
+      return;
     }
-  };
+    const payload = contactPayload(new FormData(form), tokenRef.current);
+    setStatus('pending');
+    setErrorMessage('');
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const result = await res.json().catch(() => ({ ok: false }));
+      if (!res.ok || !result.ok) throw new Error('Send failed');
+      setSubmittedEmail(payload.email);
+      setStatus('success');
+      sendGAEvent('event', 'generate_lead');
+      form.reset();
+    } catch {
+      setStatus('error');
+      setErrorMessage('Your message was not sent.');
+    } finally {
+      tokenRef.current = '';
+      if (widgetId.current) window.turnstile?.reset(widgetId.current);
+    }
+  }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-4">
-      <div className="grid grid-cols-2 gap-4">
-        <div className="space-y-2">
-          <label htmlFor="name" className="text-sm font-medium">
-            Your Name
-          </label>
-          <Input
-            id="name"
-            name="name"
-            value={formData.name}
-            onChange={handleChange}
-            placeholder="John Doe"
-            required
-          />
-        </div>
-        <div className="space-y-2">
-          <label htmlFor="email" className="text-sm font-medium">
-            Your Email
-          </label>
-          <Input
-            id="email"
-            name="email"
-            type="email"
-            value={formData.email}
-            onChange={handleChange}
-            placeholder="john@example.com"
-            required
-          />
-        </div>
+    <div className="min-w-0">
+      <div role="status" aria-live="polite" aria-atomic="true" className="text-base leading-relaxed">
+        {status === 'success' ? `Thanks, we got it. We'll reply by email to ${submittedEmail}.` : errorMessage}
       </div>
-
-      <div className="space-y-2">
-        <label htmlFor="subject" className="text-sm font-medium">
-          Subject
-        </label>
-        <Input
-          id="subject"
-          name="subject"
-          value={formData.subject}
-          onChange={handleChange}
-          placeholder="How can we help you?"
-          required
-        />
-      </div>
-
-      <div className="space-y-2">
-        <label htmlFor="message" className="text-sm font-medium">
-          Message
-        </label>
-        <Textarea
-          id="message"
-          name="message"
-          value={formData.message}
-          onChange={handleChange}
-          placeholder="Your message here..."
-          rows={5}
-          required
-        />
-      </div>
-
-      <Button 
-        type="submit" 
-        className="w-full" 
-        disabled={isSubmitting}
-      >
-        {isSubmitting ? 'Sending...' : 'Send Message'}
-      </Button>
-    </form>
+      {status !== 'success' && (
+        <form ref={formRef} onSubmit={handleSubmit} className="flex flex-col gap-5" noValidate>
+          <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" strategy="afterInteractive" onReady={renderTurnstile} />
+          <input type="text" name="hp_trap" defaultValue="keep" data-1p-ignore="" data-lpignore="true" data-bwignore="" data-form-type="other" data-protonpass-ignore="true" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute h-0 w-0 opacity-0" />
+          <div className="grid gap-5 sm:grid-cols-2">
+            {CONTACT_FIELDS.map((field) => (
+              <div key={field.name} className="flex min-w-0 flex-col gap-2">
+                <Label htmlFor={field.name}>{field.label} (required)</Label>
+                <Input id={field.name} name={field.name} type={field.type} autoComplete={field.autoComplete} required maxLength={field.maxLength} aria-describedby={`${field.name}-note`} className="min-h-11" />
+                <p id={`${field.name}-note`} className="text-sm text-muted-foreground">{field.note}</p>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-col gap-2">
+            <Label htmlFor="message">Message (required)</Label>
+            <Textarea id="message" name="message" rows={6} required maxLength={4000} aria-describedby="message-note" />
+            <p id="message-note" className="text-sm text-muted-foreground">A tool idea, a mistake you spotted, or a question.</p>
+          </div>
+          <div ref={widgetRef} className="min-w-0 w-full" />
+          {status === 'error' && (
+            <div role="alert" className="space-y-3 text-sm">
+              <p>Something went wrong. Email us at <EmailLink /> instead.</p>
+              <CopyEmailButton />
+            </div>
+          )}
+          <Button type="submit" disabled={status === 'pending'} className="min-h-11 self-start px-6">
+            {status === 'pending' ? 'Sending…' : 'Send message'}
+          </Button>
+        </form>
+      )}
+    </div>
   );
-} 
+}

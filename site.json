@@ -18,5 +18,11 @@
     "releaseHook": true
   },
   "cadence": "off",
-  "cadenceNote": "Revived 2026-12-09; set weekly after the 2026-12-19 review (schedule rows S58-S60)"
+  "cadenceNote": "Revived 2026-12-09; set weekly after the 2026-12-19 review (schedule rows S58-S60)",
+  "formRelay": {
+    "sitekey": "0x4AAAAAAGoHBqucp9sQiQjn",
+    "scriptName": "form-relay-randomyl-com",
+    "route": "randomyl.com/api/contact*",
+    "mode": "managed"
+  }
 }
