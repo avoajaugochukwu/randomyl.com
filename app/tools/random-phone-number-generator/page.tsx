@@ -14,8 +14,8 @@ import OtherTools from '@/components/tools/OtherTools';
 // ask how many numbers they want to generate
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Random Phone Number Generator',
-  description: 'Generate random phone numbers with our AI-powered phone number generator. Perfect for developers, testers, and educators.',
+  title: 'Random Phone Number Generator: Fake Numbers for Testing',
+  description: 'Make fake phone numbers in any country\'s format for QA tests and mock data. Placeholders only, never for sign-ups or calls. Free.',
   path: '/tools/random-phone-number-generator',
 });
 

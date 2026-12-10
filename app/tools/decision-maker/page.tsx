@@ -10,8 +10,8 @@ import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Decision Maker: Easy Random Choice Picker',
-  description: 'Can\'t choose? Type your options and the decision maker picks one at random, or ask a yes-or-no question. Free online choice maker, no sign-up.',
+  title: 'Easy Decision Maker and Random Choice Generator',
+  description: 'Easy decision maker and random choice generator: type your options and it picks one, or ask a yes-or-no question. Free, no sign-up.',
   path: '/tools/decision-maker',
 });
 
@@ -30,8 +30,8 @@ export default function DecisionMakerPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
-        title="Decision Maker"
-        description="Can't decide? Type your options and let the decision maker pick one at random: fair, fast, and unbiased. Free, no sign-up."
+        title="Easy Decision Maker"
+        description="This easy decision maker picks one of your options at random, or answers a yes-or-no question. A random choice generator that is fair, fast and free, with no sign-up."
         tag="Generator · Decisions"
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Decision Maker' }]}
       />
