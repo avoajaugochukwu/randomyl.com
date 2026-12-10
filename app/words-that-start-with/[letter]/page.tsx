@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import Hero from '@/components/common/Hero';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
+import { commonWords } from '@/lib/wordCount';
 import { wordsByLetter } from '../wordsByLetter';
 import RandomWordPicker from '../RandomWordPicker';
 
@@ -36,8 +37,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!words) return {};
   const U = L.toUpperCase();
   return pageMetadata({
-    title: `Words That Start With ${U}: ${words.length} Common Words`,
-    description: `${words.length} common words that start with ${U}, like ${words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 3).join(', ')}. Grouped by length from 3 to 8+ letters for Wordle, Scrabble and word games.`,
+    title: `Words That Start With ${U}: ${words.length} Common ${words.length === 1 ? 'Word' : 'Words'}`,
+    description: `${commonWords(words.length)} starting with ${U}, like ${words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 3).join(', ')}. Grouped by length from 3 to 8+ letters for Wordle, Scrabble and word games.`,
     path: `/words-that-start-with/${L}`,
   });
 }
@@ -57,7 +58,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: `Words That Start With ${U}`,
-    description: `A list of ${words.length} common English words that start with the letter ${U}.`,
+    description: `A list of ${words.length} common English ${words.length === 1 ? 'word' : 'words'} that start with the letter ${U}.`,
     url,
     isPartOf: { '@type': 'WebSite', name: 'Randomyl', url: baseUrl },
   };
@@ -67,7 +68,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero
         title={`Words That Start With ${U}`}
-        description={`Words that start with ${U}: ${words.length} common English ones${sample ? `, like ${sample}` : ''}. Grouped by length for word games, Wordle openers, Scrabble, and writing.`}
+        description={`Words that start with ${U}: ${words.length} common English ${words.length === 1 ? 'one' : 'ones'}${sample ? `, like ${sample}` : ''}. Grouped by length for word games, Wordle openers, Scrabble, and writing.`}
         tag="Word Lists · Words & Language"
         crumb={[
           { label: 'Home', href: '/' },
