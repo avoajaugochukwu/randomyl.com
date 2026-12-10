@@ -39,6 +39,16 @@ export default function WordsHubPage() {
       />
 
       <section className="wrap">
+        <p className="prose-intro">
+          Pick a letter and get common English words that start with it, sorted by length. Each list
+          runs from 3-letter words up to 9 letters and longer, so you can jump straight to the size you
+          need. Wordle players use them to plan an opening guess, like a 5-letter word starting with S.
+          Scattergories and Boggle players use them when a round lands on a hard letter such as K or
+          Z. Teachers hand them out for alphabet and spelling work, and writers use them for
+          alliteration and name ideas. Every letter page also has a button that deals one random word,
+          which makes a quick warm-up for a class or a party game. The lists keep to everyday words, so
+          you will not find obscure Scrabble-only entries. All of them are free and work on phones.
+        </p>
         <div className="letter-grid">
           {LETTERS.map((c) => {
             const count = wordsByLetter[c]?.length ?? 0;

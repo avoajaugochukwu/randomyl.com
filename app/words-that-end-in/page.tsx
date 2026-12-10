@@ -39,6 +39,17 @@ export default function WordsEndingHubPage() {
       />
 
       <section className="wrap">
+        <p className="prose-intro">
+          Stuck on a Wordle where the last letter is green? Pick that letter below and get common
+          English words that finish with it, sorted by length. A 5-letter word ending in E is a very
+          different search from one ending in Y, and each page is built for that. Scrabble players use
+          the same lists to hook a new word onto tiles already on the board. Writers use them to find a
+          line ending that rhymes, and teachers use them for spelling drills like &quot;find three
+          words that end in K.&quot; Every page has a button that picks one word at random, so a class
+          or a game night never runs dry. Some endings are common. Plenty of words end in E, S or D.
+          Others are rare. Q, J and V have only a handful of everyday words, so those pages say so
+          instead of padding the list. All lists are free and work on phones.
+        </p>
         <div className="letter-grid">
           {LETTERS.map((c) => {
             const count = wordsByEnding[c]?.length ?? 0;

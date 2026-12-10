@@ -8,7 +8,7 @@ import { FAQList } from '@/components/common/faq/FAQList';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random Object Generator',
-  description: 'Generate random JavaScript objects with custom properties and types. Perfect for testing APIs, mock data, and development.',
+  description: 'Pick the properties and types, get random JavaScript objects as JSON-ready mock data. Fill API tests and demos without typing fixtures. Free.',
   path: '/tools/random-object-generator',
 });
 

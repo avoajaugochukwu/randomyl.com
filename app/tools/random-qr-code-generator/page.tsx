@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
 import QRGenerator from './QRGenerator';
+import SampleQrCodes from './SampleQrCodes';
 import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 
@@ -24,6 +25,7 @@ export default function QRGeneratorPage() {
       <section className="wrap" id="app">
         <QRGenerator />
       </section>
+      <SampleQrCodes />
       <ToolDescription toolKey="qr" />
       <FAQList type="qr" />
       <OtherTools current="qr" />

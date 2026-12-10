@@ -1,5 +1,6 @@
 import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
+import Link from 'next/link';
 import TruthOrDareGenerator from './TruthOrDareGenerator';
 import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
@@ -31,6 +32,12 @@ export default function TruthOrDareGeneratorPage() {
       />
       <section className="wrap" id="app">
         <TruthOrDareGenerator />
+      </section>
+      <section className="wrap">
+        <p className="prose-intro">
+          Read next: <Link href="/blog/truth-or-dare-questions">150+ truth or dare questions</Link>{' '}
+          for when you want a full list to read from.
+        </p>
       </section>
       <ToolDescription toolKey="truthordare" />
       <FAQList type="truthordare" />

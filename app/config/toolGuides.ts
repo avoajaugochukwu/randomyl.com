@@ -29,7 +29,6 @@ export const toolGuides: Partial<Record<ToolKey, Guide[]>> = {
   color: [{ slug: 'color-mixing-guide', label: 'Color mixing guide' }],
   qr: [
     { slug: 'how-to-scan-qr-code', label: 'How to scan a QR code' },
-    { slug: 'why-qr-codes-fail-how-to-make-them-work', label: 'Why QR codes fail and how to fix them' },
   ],
   bible: [
     { slug: 'how-many-chapters-in-the-bible', label: 'How many chapters are in the Bible?' },
