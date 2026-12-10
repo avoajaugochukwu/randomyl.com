@@ -9,13 +9,14 @@ import { toast } from 'sonner';
 import { PRESETS, parseOptions, pickWinners, removeOptions } from './decisions';
 
 export interface DecisionPreset {
-  mode?: 'options' | 'yesno';
+  mode?: 'options' | 'yesno' | 'names';
 }
 
 const YES_NO = ['Yes', 'No'];
 
 export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = {}) {
   const mode = preset?.mode ?? 'options';
+  const names = mode === 'names';
   const [input, setInput] = useState('');
   const [result, setResult] = useState<string[]>([]);
   const [count, setCount] = useState(1);
@@ -63,9 +64,9 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
 
   return (
     <div className="panel flex flex-col gap-5 max-w-2xl mx-auto w-full p-6 md:p-8">
-      {mode === 'options' && (
+      {mode !== 'yesno' && (
         <div className="flex flex-col gap-1.5">
-          <Label htmlFor="options">Enter your options (one per line)</Label>
+          <Label htmlFor="options">{names ? 'Paste your names (one per line)' : 'Enter your options (one per line)'}</Label>
           <Textarea
             id="options"
             rows={6}
@@ -74,7 +75,7 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
             placeholder={'Pizza\nSushi\nTacos\nBurgers'}
           />
           <div className="flex flex-wrap gap-2">
-            {PRESETS.map((p) => (
+            {!names && PRESETS.map((p) => (
               <Button
                 key={p.label}
                 variant="outline"
@@ -86,7 +87,7 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
             ))}
           </div>
           <div className="flex items-center gap-2 mt-2">
-            <Label htmlFor="winners">How many picks?</Label>
+            <Label htmlFor="winners">{names ? 'How many names?' : 'How many picks?'}</Label>
             <input
               id="winners"
               type="number"
@@ -100,7 +101,7 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
       )}
 
       <Button onClick={decide} className="w-full">
-        <Scale className="mr-2 h-4 w-4" /> Decide
+        <Scale className="mr-2 h-4 w-4" /> {names ? 'Pick a name' : 'Decide'}
       </Button>
 
       {error && <p className="text-sm text-red-600">{error}</p>}
@@ -108,7 +109,7 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
       {result.length > 0 && (
         <div className="mt-1">
           <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">{result.length > 1 ? 'The picks are' : 'The decision is'}</p>
+            <p className="text-sm font-medium">{result.length > 1 ? 'The picks are' : names ? 'The name is' : 'The decision is'}</p>
             <Button variant="outline" size="sm" onClick={copy}>
               {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
               {copied ? 'Copied!' : 'Copy'}
@@ -125,7 +126,7 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
               </ol>
             )}
           </div>
-          {mode === 'options' && (
+          {mode !== 'yesno' && (
             <Button variant="outline" size="sm" className="mt-2" onClick={removeAndRepick}>
               Remove {result.length > 1 ? 'these' : 'this'} and pick again
             </Button>

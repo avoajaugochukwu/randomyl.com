@@ -341,6 +341,25 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
       "Beating decision paralysis"
     ]
   },
+  namepicker: {
+    about: {
+      title: "Random Name Picker",
+      description: "Paste a list of names and the picker pulls one at random. It runs in your browser, so the list stays on your device."
+    },
+    features: [
+      "One name or several per click",
+      "Remove the winner and pick again",
+      "Works with any list length",
+      "Copy the result in one tap",
+      "Free, instant, no sign-up"
+    ],
+    useCases: [
+      "Calling on students",
+      "Giveaway winners",
+      "Choosing who goes first",
+      "Assigning chores or presenters"
+    ]
+  },
   sentence: {
     about: {
       title: "Random Sentence Generator",

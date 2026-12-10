@@ -1,12 +1,12 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { Phone, Type, Book, Box, QrCode, Hash, WholeWord, Palette, SpellCheck,
   ALargeSmall, Droplet, PawPrint, Users, Flag, Scale, Quote, HelpCircle,
-  Lightbulb, Smile, Flame, AtSign, Drama, Split, Gem, Brain, Hand, Blend } from 'lucide-react';
+  Lightbulb, Smile, Flame, AtSign, Drama, Split, Gem, Brain, Hand, Blend, UserCheck } from 'lucide-react';
 
 export type ToolKey = 'phone' | 'noun' | 'bible' | 'object' | 'qr' | 'number' | 'word' | 'pictionary' | 'pos'
   | 'letter' | 'color' | 'animal' | 'team' | 'country' | 'decision' | 'sentence' | 'question'
   | 'fact' | 'emoji' | 'truthordare' | 'username' | 'charname' | 'wouldyourather' | 'moodring'
-  | 'trivia' | 'neverhaveiever' | 'colormixer';
+  | 'trivia' | 'neverhaveiever' | 'colormixer' | 'namepicker';
 
 export interface Tool {
   key: ToolKey;
@@ -152,6 +152,15 @@ export const tools: Tool[] = [
     iconColor: '#ca8a04',
     route: 'decision-maker',
     description: 'Decision Maker: type your options and it picks one. Yes-or-no mode for when dinner is the hard part.',
+    comingSoon: false
+  },
+  {
+    key: 'namepicker',
+    label: 'Random Name Picker',
+    icon: UserCheck,
+    iconColor: '#e11d48',
+    route: 'random-name-picker',
+    description: 'Random Name Picker: paste a list of names and pull one at random. For teachers, giveaways and teams.',
     comingSoon: false
   },
   {
