@@ -7,7 +7,7 @@ import { variantHubs } from './config/toolVariants';
 // Last real content change for pages that are not blog posts. Bump when their copy or data changes.
 const PAGES_UPDATED = '2026-12-09';
 
-const staticRoutes = ['', '/blog', '/about', '/contact', '/tools', '/words-that-start-with', '/words-that-end-in'];
+const staticRoutes = ['', '/blog', '/about', '/tools', '/words-that-start-with', '/words-that-end-in'];
 const letters = 'abcdefghijklmnopqrstuvwxyz'.split('');
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -9,6 +9,7 @@ export const metadata: Metadata = pageMetadata({
   title: 'Contact Us',
   description: "Get in touch with the team behind Randomyl. We'd love to hear from you!",
   path: '/contact',
+  noindex: true,
 });
 
 export default function ContactPage() {
