@@ -12,7 +12,7 @@ tags: ["animals","facts"]
 
 > The funniest animal facts are the ones you don't have to make up. Wombats really do poop cubes, sea otters keep a favorite rock in an armpit pocket, and crows hold grudges for years. Every fact below is grouped by theme and checked against a reputable source, so you can share them without getting fact-checked back.
 
-The internet is full of "fun animal facts" lists that are half-myth and half-nonsense. This one is different: each fact here has been verified against places like the Smithsonian, National Geographic, and university research. They're still weird. They're still funny. They just happen to be true.
+The internet is full of "fun animal facts" lists that are half-myth and half-nonsense. This one is different: each fact here has been verified against places like the Smithsonian, National Geographic, and university research. They're still weird. They're still funny. They just happen to be true. Color-changing is a classic animal trick. The human gadget version is the [mood ring](/blog/mood-ring-color-meanings).
 
 Use them to win a trivia night, fill an awkward silence, impress a seven-year-old, or restock your group chat. They're sorted into themes so you can grab the kind you need.
 

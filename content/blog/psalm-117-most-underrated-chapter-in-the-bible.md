@@ -167,6 +167,8 @@ You don’t need hours of reading to start. Just two minutes and an open heart c
 
 Sometimes the smallest chapters echo the loudest in our lives.
 
+Psalm 117 is two verses. For another short read, pull one from the [random Bible verse generator](/tools/random-bible-verse-generator). To see where it sits, see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible). Another story-driven read: [women of the Bible](/blog/women-of-the-bible-stories-of-strength-courage-and-faith).
+
 Enjoyed this post? Check out [Free Sunday School Verse Cards to Print and Share](/blog/free-sunday-school-verse-cards-printable)
 
 ---

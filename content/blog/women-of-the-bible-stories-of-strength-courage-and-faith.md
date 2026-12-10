@@ -75,3 +75,5 @@ Each of these women faced unique challenges, yet they all displayed faith, coura
 The women of the Bible were far from ordinary. They were leaders, warriors, mothers, and queens who played vital roles in shaping history. Their stories continue to inspire us today, showing that faith, courage, and resilience can lead to incredible outcomes.
 
 Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
+
+To see where these women sit in the book, see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).

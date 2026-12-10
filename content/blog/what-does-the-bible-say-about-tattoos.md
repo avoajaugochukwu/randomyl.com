@@ -92,3 +92,5 @@ If you’re thinking about getting a tattoo, ask yourself:
 Ultimately, your relationship with God is personal. If getting a tattoo strengthens your faith and helps you express your beliefs, there’s no biblical reason to say it’s wrong. But if you have doubts, it’s always okay to wait and pray about it.
 
 Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
+
+Looking up what the Bible says on other topics? See [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).

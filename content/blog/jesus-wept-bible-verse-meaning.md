@@ -1,8 +1,8 @@
 ---
 title: "Jesus Wept: Meaning of the Shortest Bible Verse"
 slug: "jesus-wept-bible-verse-meaning"
-excerpt: "Jesus wept\" (John 11:35) is the shortest verse in the Bible, yet it holds profound meaning. This post explores why Jesus cried, what it reveals about His compassion, and how this simple verse still brings comfort and hope today."
-metaDescription: "Discover the deep meaning behind \"Jesus wept\" (John 11:35), the shortest verse in the Bible. Learn why Jesus cried, what it reveals about His love and compassion, and how it can bring comfort in times of sorrow."
+excerpt: "\"Jesus wept\" (John 11:35) is the shortest verse in the Bible. Here is why Jesus cried, what it shows about His compassion, and why it still comforts."
+metaDescription: "Jesus wept (John 11:35) is the shortest Bible verse. See why Jesus cried and what it says about His compassion."
 primaryKeyword: "jesus wept"
 date: "2025-03-02T15:22:00.000Z"
 lastModified: "2025-05-03T22:03:00.000Z"
@@ -106,8 +106,6 @@ People say it when something goes wrong or to show disbelief. It is a mild curse
 
 In Great Britain, Ireland and Australia, people sometimes say it when something goes wrong. Many devout Christians find it offensive. It is the same two words as the verse, used as an exclamation. See [Wikipedia](https://en.wikipedia.org/wiki/Jesus_wept).
 
-Want a verse to read next? Try the [random Bible verse generator](/tools/random-bible-verse-generator).
-
 ---
 
 ## **Final Thoughts: A Verse That Speaks to Everyone**
@@ -121,3 +119,5 @@ If you’re going through a difficult time, take comfort in knowing that Jesus c
 If this post encouraged you, share it with a friend who might need some hope today. And if you want to explore more about Jesus’ love and compassion, check out our other posts on faith, hope, and God's promises!
 
 Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
+
+Jesus wept at a grave, and He also taught about forgiveness. Read [forgiveness in the Bible](/blog/forgiveness-in-the-bible). For the whole book, see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).

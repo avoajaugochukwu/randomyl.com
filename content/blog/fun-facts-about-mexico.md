@@ -10,7 +10,7 @@ author: "Ugo Charles"
 tags: ["countries","facts"]
 ---
 
-> Mexico is the world's largest Spanish-speaking country, the birthplace of chocolate, corn, and chili peppers, and home to the biggest pyramid ever built. It ranks among the five most biodiverse nations on Earth and sits on the volcanic Ring of Fire, blending ancient Maya and Aztec roots with vibrant modern culture.
+> Fun facts about Mexico, in short: it is the world's largest Spanish-speaking country, the birthplace of chocolate, corn, and chili peppers, and home to the biggest pyramid ever built. It ranks among the five most biodiverse nations on Earth and sits on the volcanic Ring of Fire, blending ancient Maya and Aztec roots with vibrant modern culture.
 
 Mexico is one of those countries that surprises you no matter how much you think you already know. It gave the world chocolate. It built a pyramid bigger than anything in Egypt. And it sits on top of so much biodiversity that scientists call it "megadiverse."
 

@@ -100,3 +100,5 @@ Forgiveness is one of the most powerful gifts you can give, to others and to you
 If this post resonated with you, take a moment to reflect: Is there someone you need to forgive today? You don’t have to do it alone. Ask God for help, and take it one step at a time.
 
 Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
+
+Forgiveness shows up in family and marriage too. See [Bible verses about relationships](/blog/bible-verses-about-relationships). For a quick map of the book, see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).

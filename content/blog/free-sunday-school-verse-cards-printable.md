@@ -245,6 +245,8 @@ Print one card today. Place it where you'll see it. Share it with someone who ne
 
 Your printed verse might be the reminder someone needs today. Why not be that spark?
 
-Enjoyed this post? Check out [Burial vs. Cremation in the Bible](/blog/burial-vs-cremation-bible-guide)
+No verse picked yet? Try the [random Bible verse generator](/tools/random-bible-verse-generator). Making your own card colors? The [color mixing guide](/blog/color-mixing-guide) shows what each pair makes. Teaching the books of the Bible? Start with [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).
+
+Enjoyed this post? Check out [10 Bible Verses for Every Emotion](/blog/bible-verses-for-every-emotion-printable-chart)
 
 ---

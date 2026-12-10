@@ -95,6 +95,8 @@ Anxiety is a tough battle, but you don’t have to fight it alone. God’s Word 
 
 Remember: God’s peace is available to you, no matter what you're facing. You are never alone in your struggles.
 
-Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
+
 
 Feeling overwhelmed by worry and stress? The Bible offers comforting verses to bring peace and reassurance in anxious times. Discover God’s promises and learn how to find lasting peace through faith.
+
+New to the Bible? See [how many books are in the Bible](/blog/how-many-books-are-in-the-bible) to find your way around. If you want to know what people search for when they open it, read the [top keywords Christians search on Google](/blog/top-keywords-christians-search-on-google).

@@ -272,6 +272,8 @@ So take your next small step. Read one verse. Visit one church. Say one honest p
 
   You’re not alone.
 
+Many of these searches are for a verse or a count. Try the [random Bible verse generator](/tools/random-bible-verse-generator), or read [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).
+
 Enjoyed this post? Check out [10 Bible Verses for Every Emotion ](/blog/bible-verses-for-every-emotion-printable-chart)
 
 ---

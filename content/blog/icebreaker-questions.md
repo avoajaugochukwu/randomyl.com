@@ -10,9 +10,9 @@ author: "Ugo Charles"
 tags: ["questions","icebreakers"]
 ---
 
-> An icebreaker question is a short, low-pressure prompt that helps a group start talking and feel comfortable. The best ones are quick to answer, hard to get wrong, and a little fun. Below you'll find 200+ of them sorted by where you'll use them, work meetings, virtual calls, classrooms, new groups, and friends.
+> Icebreaker questions are short, low-pressure prompts that help a group start talking and feel comfortable. The best ones are quick to answer, hard to get wrong, and a little fun. Below you'll find 200+ of them sorted by where you'll use them, work meetings, virtual calls, classrooms, new groups, and friends.
 
-You don't need a fancy script to warm up a room. You need one good question that everyone can answer without overthinking it. This page is a question bank you can scroll, scan, and steal from. Each section is built for a specific situation, so you can jump straight to what you need.
+You don't need a fancy script to warm up a room. You need one good question that everyone can answer without overthinking it. This page is a question bank you can scroll, scan, and steal from. Each section is built for a specific situation, so you can jump straight to what you need. Stuck between two questions? Let the [easy decision maker](/tools/decision-maker) pick one.
 
 A quick note on *why* these work: when people share a small personal detail, even a silly one, they tend to feel closer than they would after plain small talk. Psychologists Arthur Aron and colleagues showed this in a [well-known 1997 study](https://journals.sagepub.com/doi/10.1177/0146167297234003), where strangers who answered escalating personal questions felt noticeably closer than strangers who only made surface chit-chat. Researchers call the pattern "sustained, escalating, reciprocal self-disclosure." In plain terms: take turns, start light, and let it build.
 

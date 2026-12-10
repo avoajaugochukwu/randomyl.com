@@ -10,7 +10,7 @@ author: "Ugo Charles"
 tags: ["color"]
 ---
 
-> In paint mixing, blue and yellow make green, red and yellow make orange, and red and blue make purple. These are the three secondary colors, each made by combining two of the primary colors: red, yellow, and blue. Add white to lighten a color and black to darken it.
+> Color mixing guide in one line: in paint, blue and yellow make green, red and yellow make orange, and red and blue make purple. These are the three secondary colors, each made by combining two of the primary colors: red, yellow, and blue. Add white to lighten a color and black to darken it.
 
 If you've ever stood in front of a paint set wondering what two colors make when you combine them, this guide has you covered. Below you'll find the primary and secondary colors, how to mix browns and grays, how to make any color lighter or darker, and a full chart of common combinations, all based on **paint and pigment mixing**, the kind you do with paints, markers, dyes, and icing.
 

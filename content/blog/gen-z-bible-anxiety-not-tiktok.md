@@ -185,6 +185,8 @@ Because maybe what you're searching for isn’t in the next video. But in the ne
 
 **Peace is possible. And you don’t have to do it alone.**
 
+Not sure where to start reading? Pull a verse from the [random Bible verse generator](/tools/random-bible-verse-generator) and see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible). For what else people look up, read the [top keywords Christians search on Google](/blog/top-keywords-christians-search-on-google).
+
 Enjoyed this post? Check out [10 Bible Verses for Every Emotion ](/blog/bible-verses-for-every-emotion-printable-chart)
 
 ---

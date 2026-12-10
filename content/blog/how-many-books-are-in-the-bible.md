@@ -1,11 +1,11 @@
 ---
-title: "How Many Books Are in the Bible? (66 Books)"
+title: "How Many Books Are in the Bible? 66, 73 or More"
 slug: "how-many-books-are-in-the-bible"
 excerpt: "How many books are in the Bible? The Protestant Bible has 66, the Catholic Bible 73, and Orthodox Bibles more. Here is why."
-metaDescription: "How many books are in the Bible? The answer depends on the version! Discover the differences between Protestant, Catholic, Orthodox, and Jewish Bibles in this beginner-friendly guide."
+metaDescription: "How many books are in the Bible? 66 in the Protestant Bible, 73 in the Catholic Bible, and about 76 to 81 in Orthodox Bibles. Here is why they differ."
 primaryKeyword: "how many books are in the bible"
 date: "2025-03-02T03:24:00.000Z"
-lastModified: "2025-05-03T22:09:00.000Z"
+lastModified: "2026-12-10T00:00:00.000Z"
 author: "Ugo Charles"
 tags: ["bible"]
 featuredImage: "/blog/how-many-books-are-in-the-bible.webp"
@@ -13,7 +13,34 @@ featuredImage: "/blog/how-many-books-are-in-the-bible.webp"
 
 ![How Many Books Are in the Bible? A Beginner's Guide](/blog/how-many-books-are-in-the-bible.webp)
 
-The Bible is one of the most widely read and influential books in human history. Whether you're exploring faith for the first time or just curious about this sacred text, you may have wondered: *How many books are in the Bible?* The answer isn't as straightforward as you might think! In this guide, we'll break it down in a simple, engaging way.
+There are 66 books in the Protestant Bible, 73 in the Catholic Bible, and roughly 76 to 81 in Eastern Orthodox Bibles. The answer depends on which Bible you pick up.
+
+## The Short Answer
+
+| Tradition | Books | Old Testament | New Testament |
+|---|---|---|---|
+| Protestant | 66 | 39 | 27 |
+| Catholic | 73 | 46 | 27 |
+| Eastern Orthodox | about 76 to 81 | varies by church | 27 |
+| Jewish (Tanakh) | 24 | 24 | none |
+
+All Christian Bibles share the same 27 New Testament books. The gap is in the Old Testament.
+
+## Why Catholic Bibles Have 73
+
+The Catholic Old Testament has seven more books than the Protestant one: Tobit, Judith, Wisdom, Sirach, Baruch, and 1 and 2 Maccabees. These are called the deuterocanonical books. Protestants left them out after the Reformation, which is how 66 became the Protestant number.
+
+## Why the Orthodox Count Varies
+
+There is no single Orthodox number. Orthodox churches use a larger Old Testament, and each church has its own list. The Greek, Russian and other national churches do not all include the same extra books.
+
+On top of the seven books Catholics have, many Orthodox lists add titles such as 1 Esdras, 3 Maccabees and the Prayer of Manasseh. Some also include 4 Maccabees, often in an appendix, and Psalm 151, which is usually printed as part of Psalms. Whether you reach 76 or 81 depends on which of these a church counts as books, and how it splits or joins them. That is why you will see "76 to 81" and not one exact figure.
+
+If you need a precise Orthodox number, check the canon list of the specific church or Bible edition you are using.
+
+## Want a Verse From Any of Them?
+
+Pull one at random with the [random Bible verse generator](/tools/random-bible-verse-generator). For chapter counts, see [how many chapters are in the Bible](/blog/how-many-chapters-in-the-bible).
 
 ## What is the Bible?
 
@@ -48,7 +75,7 @@ The Catholic Bible includes everything found in the Protestant Bible **plus seve
 - Baruch
 - 1 and 2 Maccabees
 
-### 3. The Eastern Orthodox Bible – 75-81 Books
+### 3. The Eastern Orthodox Bible – About 76-81 Books
 
 Eastern Orthodox Christians have an even larger collection, sometimes including books like **3 Maccabees, 4 Maccabees, and Psalm 151**.
 
@@ -74,7 +101,7 @@ So, how many books are in the Bible? The answer depends on **which Bible you’r
 
 - Protestant Bible: **66 books**
 - Catholic Bible: **73 books**
-- Eastern Orthodox Bible: **75-81 books**
+- Eastern Orthodox Bible: **about 76-81 books**, depending on the church
 - Jewish Bible (Tanakh): **24 books**
 
 No matter which version you explore, the Bible is full of wisdom, history, and inspiration. If you're interested in learning more, consider picking up a version that aligns with your faith or curiosity!
