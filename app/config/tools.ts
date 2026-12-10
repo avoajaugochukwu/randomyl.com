@@ -52,7 +52,7 @@ export const tools: Tool[] = [
     icon: Box,
     iconColor: '#9333ea',
     route: 'random-object-generator',
-    description: 'Random Object Generator that spits out JavaScript objects with the properties and types you pick. Mock API data without typing it by hand.',
+    description: 'Random Object Generator: pick everyday things from 200+, by category. Prompts for drawing, Pictionary and charades.',
     comingSoon: false
   },
   {

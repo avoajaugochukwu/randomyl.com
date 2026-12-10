@@ -50,7 +50,7 @@ export default function AboutPage() {
             </li>
             <li>
               <strong>Developers and testers.</strong> <Link href="/tools/random-phone-number-generator">Fake phone numbers</Link>{' '}
-              in the right format and <Link href="/tools/random-object-generator">sample JSON objects</Link> for mock data.
+              in the right format for mock data.
             </li>
           </ul>
 
@@ -63,7 +63,7 @@ export default function AboutPage() {
             their sources, such as Britannica and Smithsonian.
           </p>
           <p className="text-lg">
-            Five tools use AI: the phone number, noun, object, Bible verse and QR
+            Four tools use AI: the phone number, noun, Bible verse and QR
             code generators. They send your prompt to OpenAI&apos;s gpt-4o-mini
             model and show what comes back. AI can get things wrong, so check Bible
             references and anything else that matters.

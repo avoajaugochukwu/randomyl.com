@@ -3,62 +3,32 @@ import { FAQItemType } from '../types';
 export const objectFaqs: FAQItemType[] = [
   {
     id: 1,
-    question: "What types of values can I generate?",
-    answer: [
-      "Our generator supports multiple data types:",
-      "• Strings - Random text values",
-      "• Numbers - Random numerical values",
-      "• Names - Random person names",
-      "• Sentences - Random complete sentences",
-      "• Words - Random single words",
-      "• Emails - Random email addresses",
-      "• Dates - Random date values"
-    ]
+    question: "What is a random object generator?",
+    answer: "It picks everyday things at random: a stapler, a kettle, a kite. Use it for drawing prompts, Pictionary, charades and writing games."
   },
   {
     id: 2,
-    question: "What are the advanced options for word generation?",
-    answer: [
-      "When generating words or strings, you can use these constraints:",
-      "• Starts with - Specify the beginning characters",
-      "• Contains - Include specific characters anywhere",
-      "• Ends with - Specify the ending characters",
-      "• Pattern - Use a pattern like '_t_s' where _ represents any character",
-      "• Number of letters - Set an exact word length",
-      "• Number of syllables - Specify the number of syllables"
-    ]
+    question: "Which categories are there?",
+    answer: "Kitchen, Office, Outdoors, Toys, Bathroom, Bedroom, Tools and Everyday. Pick one, or leave it on All to draw from every list."
   },
   {
     id: 3,
-    question: "How many values can I generate at once?",
-    answer: "You can generate up to 10 values at once. This limit helps ensure quick response times and high-quality results."
+    question: "How many objects are in the list?",
+    answer: "More than 200 objects. Each category has 26, and a few appear in more than one. They are all things you can hold or find in a house, so they are easy to draw or act out."
   },
   {
     id: 4,
-    question: "Can I use context or prompts to guide the generation?",
-    answer: "Yes! You can provide optional context or prompts to guide the AI. For example, you could specify 'scientific terms' or 'fantasy names' to get more relevant results."
+    question: "Can I get several objects at once?",
+    answer: "Yes. Pick 1, 3, 5, 10, 15 or 20. You never get the same object twice in one batch."
   },
   {
     id: 5,
-    question: "How do I copy the generated values?",
-    answer: "There's a 'Copy' button next to the generated values. Clicking it will copy all values to your clipboard, with each value on a new line."
+    question: "Is it good for drawing practice?",
+    answer: "Yes. Pull 5 objects and draw them together in one scene. For single words with difficulty levels, try the Pictionary generator."
   },
   {
     id: 6,
-    question: "Are the generated values unique?",
-    answer: "Our AI-powered generator strives to provide unique values within each generation set. However, across multiple generations, values might occasionally repeat."
-  },
-  {
-    id: 7,
-    question: "What can I use this generator for?",
-    answer: [
-      "The generator has many use cases:",
-      "• Testing and development",
-      "• Content creation",
-      "• Data generation",
-      "• Educational materials",
-      "• Creative writing",
-      "• Mock data for applications"
-    ]
+    question: "I wanted random JavaScript objects. Where did that tool go?",
+    answer: "This page now picks physical objects. It no longer builds JavaScript objects. For fake test data, use the random phone number generator."
   }
-]; 
+];

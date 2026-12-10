@@ -32,26 +32,24 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   },
   object: {
     about: {
-      title: "Random Value Generator",
-      description: "Our AI-powered random value generator creates various types of data with customizable constraints. Whether you need random words, numbers, names, or other types of values, our tool provides intelligent and contextually relevant results."
+      title: "Random Object Generator",
+      description: "This random object generator picks everyday things from a list of more than 200: a whisk, a hammer, a yo-yo. Narrow it to kitchen, office, outdoors, toys and more, or draw from all of them. The objects are simple enough to sketch in a minute or act out without props."
     },
     features: [
-      "Multiple data type support (strings, numbers, names, etc.)",
-      "Advanced word generation options",
-      "Context-aware generation with prompts",
-      "Batch generation up to 10 values",
-      "Copy results in one click",
-      "AI-powered for natural results",
-      "Real-time generation"
+      "200+ everyday objects",
+      "Eight categories, or all at once",
+      "Get 1 to 20 objects per click",
+      "No repeats in a batch",
+      "Copy the list in one tap",
+      "Free, instant, no sign-up"
     ],
     useCases: [
-      "Software testing and development",
-      "Content creation and writing",
-      "Educational resource creation",
-      "Data population and mocking",
-      "Creative writing assistance",
-      "Learning and practice exercises",
-      "API and form testing"
+      "Drawing prompts and sketch challenges",
+      "Pictionary rounds",
+      "Charades and acting games",
+      "Story and writing prompts",
+      "Scavenger hunt lists",
+      "Classroom warm-ups"
     ]
   },
   phone: {
