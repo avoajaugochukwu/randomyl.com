@@ -1,9 +1,9 @@
 ---
-title: "How to Generate Random Phone Numbers for Any Country"
+title: "Fake Phone Number Generator: How to Make Test Numbers"
 slug: "how-to-generate-random-phone-numbers"
-excerpt: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate random phone numbers for any country using online tools, code, and apps."
-metaDescription: "Need a random phone number for testing, privacy, or avoiding spam? Learn how to generate realistic phone numbers for any country using online tools, code, and apps."
-primaryKeyword: "generate random phone numbers"
+excerpt: "A fake phone number generator makes test numbers in the right format for any country. Here is how to make them with a tool, a spreadsheet or code."
+metaDescription: "Use a fake phone number generator to make test numbers for any country. Learn the tools, code and formats. For testing and mock data, never for calling."
+primaryKeyword: "fake phone number generator"
 date: "2025-02-23T06:23:00.000Z"
 lastModified: "2026-12-09T00:00:00.000Z"
 author: "Ugo Charles"
@@ -11,11 +11,11 @@ tags: ["generating"]
 featuredImage: "/blog/how-to-generate-random-phone-numbers.webp"
 ---
 
-![How to Generate Random Phone Numbers for Any Country](/blog/how-to-generate-random-phone-numbers.webp)
+![Fake Phone Number Generator: How to Make Test Numbers](/blog/how-to-generate-random-phone-numbers.webp)
 
-Have you ever needed a phone number for testing a new app, filling out a demo form, or writing a story? You’re not alone! Many people look for ways to generate random phone numbers, whether for testing, mock data, or fiction. But how does it actually work? And how can you make sure the number looks real for any country?
+A fake phone number generator makes test numbers in the right format for any country. Try the free [random phone number generator](/tools/random-phone-number-generator) to get one in a click.
 
-In this guide, we’ll walk through everything you need to know about generating random phone numbers, ensuring they match country formats, and how to use them responsibly.
+This guide covers the other ways too: a spreadsheet, a few lines of code, and country formats. The numbers are for testing apps, filling demo forms, mock data and fiction. They are not for calling anyone.
 
 ---
 
