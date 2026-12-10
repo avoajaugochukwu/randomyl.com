@@ -10,9 +10,9 @@ author: "Ugo Charles"
 tags: ["games","questions"]
 ---
 
-> Would you rather is a forced-choice game: someone reads a two-option dilemma and everyone has to pick one, because [answering "neither" or "both" is against the rules](https://en.wikipedia.org/wiki/Would_you_rather). The fun is in the debate that follows. Below are 200+ questions sorted by mood, so you can grab the right kind fast.
+> Would you rather questions are a forced-choice game: someone reads a two-option dilemma and everyone has to pick one, because [answering "neither" or "both" is against the rules](https://en.wikipedia.org/wiki/Would_you_rather). The fun is in the debate that follows. Below are 200+ questions sorted by mood, so you can grab the right kind fast.
 
-The whole game lives or dies on the quality of the questions. A flat one gets a shrug. A good one gets an argument, a laugh, or a "wait, I need to think about that." This page is built to be read out loud, so it is split into clear categories. Jump to the vibe you want, pick a few, and make people commit.
+The whole game lives or dies on the quality of the questions. A flat one gets a shrug. A good one gets an argument, a laugh, or a "wait, I need to think about that." This page is built to be read out loud, so it is split into clear categories. Jump to the vibe you want, pick a few, and make people commit. Can't pick a side? Flip it to the [easy decision maker](/tools/decision-maker) and let it choose for you.
 
 One rule keeps it fun: no "neither," no "both," no weaseling. As Wikipedia puts it for the classic version of the game, the dilemma can be between [two good options, two attractive choices, or two bad ones](https://en.wikipedia.org/wiki/Would_you_rather) and the player has to land somewhere. That forced choice is the point. The moment someone has to defend a ridiculous answer, you have a game.
 

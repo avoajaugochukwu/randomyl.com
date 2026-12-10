@@ -10,7 +10,7 @@ author: "Ugo Charles"
 tags: ["animals", "mythology"]
 ---
 
-> Mythical animals are legendary beasts that appear in the stories, religions, and folklore of human cultures, but have never been shown to exist in real life. This list collects 65+ of them, grouped by where they come from, so you can find any creature and learn what it is in one short read.
+> Mythical animals are legendary beasts that appear in the stories, religions, and folklore of human cultures, but have never been shown to exist in real life. This list of mythical animals collects 65+ of them, grouped by where they come from, so you can find any creature and learn what it is in one short read.
 
 People have always imagined animals that were bigger, stranger, or more powerful than the ones around them. Some were guardians, some were warnings, and some explained things the world could not. Below you will find a categorized bank of mythical creatures from Greek, Norse, Egyptian, Asian, Celtic, and global traditions, with a plain description of each.
 

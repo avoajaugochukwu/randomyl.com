@@ -10,9 +10,9 @@ author: "Ugo Charles"
 tags: ["games","questions"]
 ---
 
-> Truth or dare works best when the questions fit the crowd. Pick "truth" to answer a question honestly, or "dare" to do a silly challenge. Below are 150+ ideas sorted by who's playing, friends, couples, teens, kids, party groups, and over text, so you can read them right off the screen.
+> Truth or dare questions work best when they fit the crowd. Pick "truth" to answer a question honestly, or "dare" to do a silly challenge. Below are 150+ ideas sorted by who's playing, friends, couples, teens, kids, party groups, and over text, so you can read them right off the screen.
 
-Truth or dare is one of those games that never really goes out of style. It breaks the ice at a party, fills the quiet stretch of a sleepover, and turns a long video call into something you'll actually remember. The trick is matching the questions to the people in the room. A dare that's perfect for a group of teens at a sleepover is all wrong for a table of eight-year-olds, and a get-to-know-you truth that's great for new coworkers would feel flat between two people who've been dating for years.
+Truth or dare is one of those games that never really goes out of style. It breaks the ice at a party, fills the quiet stretch of a sleepover, and turns a long video call into something you'll actually remember. The trick is matching the questions to the people in the room. A dare that's perfect for a group of teens at a sleepover is all wrong for a table of eight-year-olds, and a get-to-know-you truth that's great for new coworkers would feel flat between two people who've been dating for years. Can't decide between truth and dare? The [easy decision maker](/tools/decision-maker) will call it.
 
 So this isn't one giant pile. It's sorted by crowd and by mood, with separate banks for friends, couples, teens, kids, party groups, and texting. Skim to the section that fits your night and start reading.
 

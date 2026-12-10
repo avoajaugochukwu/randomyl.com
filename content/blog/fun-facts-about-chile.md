@@ -10,7 +10,7 @@ author: "Ugo Charles"
 tags: ["countries","facts"]
 ---
 
-> Chile is a long, skinny country on South America's Pacific coast that stretches about 4,300 km (2,670 mi) north to south while averaging only around 175 km wide. It holds the world's driest non-polar desert, the oldest known mummies, Easter Island's moai, and a record-setting pool. Here are 35 facts worth sharing.
+> Fun facts about Chile, in short: it is a long, skinny country on South America's Pacific coast that stretches about 4,300 km (2,670 mi) north to south while averaging only around 175 km wide. It holds the world's driest non-polar desert, the oldest known mummies, Easter Island's moai, and a record-setting pool. Here are 35 facts worth sharing.
 
 Chile looks like someone took a country and stretched it. It runs down nearly the entire western edge of South America, from the bone-dry north all the way to the icy fjords near Antarctica. That shape alone gives Chile a wild range of landscapes, and the facts below cover its geography, food, history, and a few records that are genuinely hard to believe.
 

@@ -203,3 +203,5 @@ Psalm 117. It is chapter 595 of 1,189, with 594 chapters on each side. It is als
 ### Why is Matthew 17:21 missing from some Bibles?
 
 The oldest Greek manuscripts of Matthew don't have that verse, so newer translations like the NIV and ESV move it to a footnote. The verse number is skipped, not renumbered. That is why verse totals differ slightly between translations while the chapter count stays at 1,189.
+
+Chapters are only half the count. For the books, see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).

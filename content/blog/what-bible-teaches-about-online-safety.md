@@ -113,6 +113,8 @@ So next time you’re online, remember: **guard your heart, use discernment, and
 
 ✨ *As Christians, we are not only called to be safe online. We are called to be a light in the digital world.*
 
+Want a verse to start with? Try the [random Bible verse generator](/tools/random-bible-verse-generator). See [how many books are in the Bible](/blog/how-many-books-are-in-the-bible) if you are new to it. For the privacy side, read [online privacy is a faith issue](/blog/online-privacy-faith-issue).
+
 Enjoyed this post? Check out [Free Sunday School Verse Cards to Print and Share](/blog/free-sunday-school-verse-cards-printable)
 
 ---

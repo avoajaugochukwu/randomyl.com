@@ -71,4 +71,6 @@ If you’re struggling in a relationship or looking for wisdom, take some time t
 
 What’s your favorite Bible verse about relationships? Let me know in the comments!
 
-Looking for a verse to sit with today? [Pull one from the random Bible verse generator](/tools/random-bible-verse-generator).
+
+
+For a closer look at one hard part of any relationship, read [forgiveness in the Bible](/blog/forgiveness-in-the-bible). New to the book itself? See [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).

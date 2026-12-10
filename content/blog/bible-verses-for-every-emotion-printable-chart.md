@@ -199,6 +199,8 @@ God’s Word doesn’t ignore our emotions. It meets us in them. Through these 1
 
 Take the first step: choose one verse and carry it with you today.
 
+Need a verse for a day that fits none of these? Pull one from the [random Bible verse generator](/tools/random-bible-verse-generator). For the verses behind love and marriage, see [Bible verses about relationships](/blog/bible-verses-about-relationships). New to the Bible? See [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).
+
 Enjoyed this post? Check out [The Bible in One Page](/blog/bible-in-one-page-books-chapters-facts)
 
 ---

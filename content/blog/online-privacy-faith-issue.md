@@ -183,6 +183,8 @@ You don't need to be an expert. Just be intentional.
 
 **Your faith is powerful. Let it shape your digital life, too.**
 
+Want a verse to start with? Try the [random Bible verse generator](/tools/random-bible-verse-generator). See [how many books are in the Bible](/blog/how-many-books-are-in-the-bible) if you are new to the book. For safety tips, read [what the Bible teaches about online safety](/blog/what-bible-teaches-about-online-safety).
+
 Enjoyed this post? Check out [Why Gen Z is Turning to the Bible for Anxiety](/blog/gen-z-bible-anxiety-not-tiktok)
 
 ---

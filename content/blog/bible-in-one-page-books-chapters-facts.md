@@ -196,7 +196,9 @@ You don’t need to be an expert to get started. You just need to start.
 
 ---
 
-**Enjoyed this post?** Check out [Bible Verses About Anxiety](/blog/bible-verses-about-anxiety)
+**Want a verse to start with? Try the [random Bible verse generator](/tools/random-bible-verse-generator). For the story side, read about the [women of the Bible](/blog/women-of-the-bible-stories-of-strength-courage-and-faith), or what the Bible says about [tattoos](/blog/what-does-the-bible-say-about-tattoos).
+
+Enjoyed this post?** Check out [Bible Verses About Anxiety](/blog/bible-verses-about-anxiety)
 
 ---
 

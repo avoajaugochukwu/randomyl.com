@@ -10,9 +10,9 @@ author: "Ugo Charles"
 tags: ["color","mood ring"]
 ---
 
-> A mood ring changes color because it holds heat-sensitive liquid crystals that respond to your skin temperature. Warmer skin usually shows green, blue, and violet, while cool, tense fingers turn the ring amber, gray, or black. The "mood" labels are fun, but the ring is really reading temperature, not emotions.
+> Mood ring color meanings come down to heat: a mood ring changes color because it holds heat-sensitive liquid crystals that respond to your skin temperature. Warmer skin usually shows green, blue, and violet, while cool, tense fingers turn the ring amber, gray, or black. The "mood" labels are fun, but the ring is really reading temperature, not emotions.
 
-Mood rings are one of those things almost everyone has worn at least once. You slip one on, watch it shift colors, and wonder what it's trying to tell you. Below is a full color chart with the common meaning for each shade and the rough temperature behind it, followed by an honest look at how mood rings actually work.
+Mood rings are one of those things almost everyone has worn at least once. You slip one on, watch it shift colors, and wonder what it's trying to tell you. Below is a full color chart with the common meaning for each shade and the rough temperature behind it, followed by an honest look at how mood rings actually work. Making your own color-changing craft? The [color mixing guide](/blog/color-mixing-guide) shows what each pair of colors makes.
 
 ## Mood ring color chart
 
