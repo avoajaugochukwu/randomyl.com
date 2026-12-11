@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticRoutes.map(page),
     ...getAllPosts().map((post) => ({ url: `${baseUrl}/blog/${post.slug}`, lastModified: new Date(post.lastModified) })),
     ...tools.filter((t) => !t.comingSoon).map((t) => page(`/tools/${t.route}`)),
-    ...variantHubs.flatMap((hub) => hub.variants.map((v) => page(`/tools/${hub.hubRoute}/${v.slug}`))),
+    ...variantHubs.flatMap((hub) => hub.variants.filter((v) => !v.noindex).map((v) => page(`/tools/${hub.hubRoute}/${v.slug}`))),
     ...letters.map((c) => page(`/words-that-start-with/${c}`)),
     ...letters.map((c) => page(`/words-that-end-in/${c}`)),
   ];

@@ -6,6 +6,7 @@ import Hero from '@/components/common/Hero';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 import { commonWords } from '@/lib/wordCount';
+import { letterUses } from '@/lib/letterUses';
 import { wordsByEnding } from '../wordsByEnding';
 import RandomWordPicker from '../../words-that-start-with/RandomWordPicker';
 
@@ -51,6 +52,7 @@ export default async function WordsEndingInPage({ params }: Props) {
   const U = L.toUpperCase();
   const url = `${baseUrl}/words-that-end-in/${L}`;
   const groups = lengthGroups(words);
+  const { intent, uses } = letterUses(words, U, 'end in');
   const sample = words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 6).join(', ');
   const rare = words.length < 10;
 
@@ -108,6 +110,16 @@ export default async function WordsEndingInPage({ params }: Props) {
             <Link href="/tools/random-word-generator">random word generator</Link>.
           </p>
         )}
+
+        <section className="word-group">
+          <h2 className="h2">What these {U} words are good for</h2>
+          <p>{intent}</p>
+          <ul>
+            {uses.map((u) => (
+              <li key={u}>{u}</li>
+            ))}
+          </ul>
+        </section>
 
         {groups.map((g) => (
           <section key={g.label} className="word-group">

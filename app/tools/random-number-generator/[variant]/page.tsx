@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ variant: 
     title: v.metaTitle,
     description: v.description,
     path: `/tools/${HUB}/${v.slug}`,
+    noindex: v.noindex,
   });
 }
 
