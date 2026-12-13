@@ -1,5 +1,6 @@
 {
   "domain": "randomyl.com",
+  "aiTraining": "allow",
   "subdomains": [
     "@",
     "www"

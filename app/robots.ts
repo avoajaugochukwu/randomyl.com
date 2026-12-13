@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next'
+import { AI_TRAINING } from '@/lib/site'
 import { baseUrl } from './metadata'
 
 const TRAINING_BOTS = ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended', 'Applebot-Extended'];
@@ -9,7 +10,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       { userAgent: '*', allow: '/', disallow: ['/api/'] },
       ...SEARCH_BOTS.map((userAgent) => ({ userAgent, allow: '/', disallow: ['/api/'] })),
-      ...TRAINING_BOTS.map((userAgent) => ({ userAgent, disallow: '/' })),
+      ...TRAINING_BOTS.map((userAgent) => (AI_TRAINING === "allow" ? { userAgent, allow: '/' } : { userAgent, disallow: '/' })),
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
   }
