@@ -100,7 +100,9 @@ export default async function WordsStartingWithPage({ params }: Props) {
           have so you can quickly find the right fit, a short 3-letter answer, a 5-letter Wordle
           opener, or a longer word for Scrabble and crosswords. Want a single pick at random? Use the
           button above, or the{' '}
-          <Link href="/tools/random-word-generator">random word generator</Link>.
+          <Link href="/tools/random-word-generator">random word generator</Link>. Need the
+          letter at the other end? See{' '}
+          <Link href={`/words-that-end-in/${L}`}>words that end in {U}</Link>.
         </p>
 
         <section className="word-group">

@@ -99,7 +99,7 @@ export default async function WordsEndingInPage({ params }: Props) {
             Very few English words end in the letter <strong>{U}</strong>: here are the most common
             ones. If you need more options for a word game, browse{' '}
             <Link href="/words-that-end-in">other ending letters</Link> or the{' '}
-            <Link href="/words-that-start-with">words that start with each letter</Link>.
+            <Link href={`/words-that-start-with/${L}`}>words that start with {U}</Link>.
           </p>
         ) : (
           <p className="prose-intro">
@@ -107,7 +107,9 @@ export default async function WordsEndingInPage({ params }: Props) {
             common ones, sorted by length so you can quickly find the right fit, a short 3-letter
             answer, a 5-letter Wordle solution, or a longer word for Scrabble and crosswords. Want a
             single pick at random? Use the button above, or the{' '}
-            <Link href="/tools/random-word-generator">random word generator</Link>.
+            <Link href="/tools/random-word-generator">random word generator</Link>. For the
+            other end of the word, see{' '}
+            <Link href={`/words-that-start-with/${L}`}>words that start with {U}</Link>.
           </p>
         )}
 

@@ -26,6 +26,10 @@ const POPULAR_LINKS = [
   { href: '/tools/random-word-generator/5-letter', label: 'Random 5-letter word generator' },
   { href: '/blog/how-to-scan-qr-code', label: 'How to scan a QR code' },
   { href: '/blog/fun-facts-about-chile', label: 'Fun facts about Chile' },
+  { href: '/tools/random-number-generator', label: 'Random number generator' },
+  { href: '/tools/random-word-generator', label: 'Random word generator' },
+  { href: '/words-that-end-in', label: 'Words that end in any letter' },
+  { href: '/blog/icebreaker-questions', label: '200+ icebreaker questions' },
 ];
 
 const liveCount =tools.filter((t) => !t.comingSoon).length;
