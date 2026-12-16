@@ -74,7 +74,8 @@ export default function AboutPage() {
             Randomyl is a small independent site made by Steady Wins Technologies
             Corporation (Toronto, Canada).
             Guides on the blog carry the author&apos;s name and the date they were
-            published. There are no ads and no accounts, and every generator is free.
+            published. There are no accounts, and every generator is free. The site
+            shows ads from Google AdSense to pay for itself.
           </p>
 
           <h2 className="text-2xl font-semibold mt-8">Found a mistake?</h2>

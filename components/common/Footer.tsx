@@ -19,6 +19,7 @@ const footerLinks = {
   legal: [
     { href: '/privacy-policy', label: 'Privacy Policy' },
     { href: '/terms-of-service', label: 'Terms of Service' },
+    { href: '/privacy-policy#us-states', label: 'Do Not Sell or Share My Personal Information' },
   ],
 } as const;
 
