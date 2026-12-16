@@ -71,8 +71,8 @@ export default function AboutPage() {
 
           <h2 className="text-2xl font-semibold mt-8">Who runs it</h2>
           <p className="text-lg">
-            Randomyl is a small independent site from{' '}
-            <a href="https://bottta.com/" target="_blank" rel="noopener">bottta</a>.
+            Randomyl is a small independent site made by Steady Wins Technologies
+            Corporation (Toronto, Canada).
             Guides on the blog carry the author&apos;s name and the date they were
             published. There are no ads and no accounts, and every generator is free.
           </p>
