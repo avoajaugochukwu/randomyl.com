@@ -6,7 +6,7 @@ import { tools } from './config/tools';
 import { variantHubs } from './config/toolVariants';
 
 // Last real content change for pages that are not blog posts. Bump when their copy or data changes.
-const PAGES_UPDATED = '2026-12-09';
+const PAGES_UPDATED = '2026-12-19';
 
 const staticRoutes = ['', '/blog', '/about', '/tools', '/words-that-start-with'];
 
