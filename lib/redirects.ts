@@ -22,6 +22,20 @@ const REMOVED_POSTS: Record<string, string> = {
   "christian-cremation-views": BIBLE,
 };
 
+const REMOVED_VARIANTS: Record<string, string[]> = {
+  "random-number-generator": ["1-5", "1-3", "1-50", "1-20", "1-6", "1-2"],
+  "random-word-generator": ["3-letter", "4-letter", "6-letter", "7-letter"],
+  "pictionary-word-generator": ["for-kids", "for-adults", "charades", "charades-for-adults"],
+  "random-team-generator": ["groups"],
+  "decision-maker": ["yes-or-no"],
+  "random-adjective-generator": ["verbs", "adverbs"],
+};
+
+function removedVariant(path: string): string | null {
+  const m = path.match(/^\/tools\/([^/]+)\/([^/]+)$/);
+  return m && REMOVED_VARIANTS[m[1]]?.includes(m[2]) ? `/tools/${m[1]}` : null;
+}
+
 const START_HUB = "/words-that-start-with";
 
 function removedWordList(path: string): string | null {
@@ -32,8 +46,8 @@ function removedWordList(path: string): string | null {
 
 export function redirectTarget(pathname: string): string | null {
   const path = pathname.replace(/\/$/, "");
-  const list = removedWordList(path);
-  if (list) return list;
+  const moved = removedWordList(path) ?? removedVariant(path);
+  if (moved) return moved;
   const m = path.match(/^\/blog\/([^/]+)$/);
   return (m && REMOVED_POSTS[m[1]]) || null;
 }

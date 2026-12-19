@@ -6,7 +6,6 @@ import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
 import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
-import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
@@ -38,7 +37,6 @@ export default function DecisionMakerPage() {
       <section className="wrap" id="app">
         <DecisionMaker />
       </section>
-      <ToolVariants hubRoute="decision-maker" />
       <DecisionGuide />
       <ToolDescription toolKey="decision" />
       <FAQList type="decision" />

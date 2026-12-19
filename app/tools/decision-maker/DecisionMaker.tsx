@@ -8,14 +8,7 @@ import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
 import { PRESETS, parseOptions, pickWinners, removeOptions } from './decisions';
 
-export interface DecisionPreset {
-  mode?: 'options' | 'yesno';
-}
-
-const YES_NO = ['Yes', 'No'];
-
-export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = {}) {
-  const mode = preset?.mode ?? 'options';
+export default function DecisionMaker() {
   const [input, setInput] = useState('');
   const [result, setResult] = useState<string[]>([]);
   const [count, setCount] = useState(1);
@@ -25,11 +18,6 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
   const decide = () => {
     setError('');
     setCopied(false);
-
-    if (mode === 'yesno') {
-      setResult(pickWinners(YES_NO, 1));
-      return;
-    }
 
     const options = parseOptions(input);
     if (options.length < 2) {
@@ -63,41 +51,39 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
 
   return (
     <div className="panel flex flex-col gap-5 max-w-2xl mx-auto w-full p-6 md:p-8">
-      {mode === 'options' && (
-        <div className="flex flex-col gap-1.5">
-          <Label htmlFor="options">Enter your options (one per line)</Label>
-          <Textarea
-            id="options"
-            rows={6}
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            placeholder={'Pizza\nSushi\nTacos\nBurgers'}
-          />
-          <div className="flex flex-wrap gap-2">
-            {PRESETS.map((p) => (
-              <Button
-                key={p.label}
-                variant="outline"
-                size="sm"
-                onClick={() => setInput(p.options.join('\n'))}
-              >
-                {p.label}
-              </Button>
-            ))}
-          </div>
-          <div className="flex items-center gap-2 mt-2">
-            <Label htmlFor="winners">How many picks?</Label>
-            <input
-              id="winners"
-              type="number"
-              min={1}
-              value={count}
-              onChange={(e) => setCount(Math.max(1, Number(e.target.value) || 1))}
-              className="w-20 rounded border px-2 py-1 text-sm bg-background"
-            />
-          </div>
+      <div className="flex flex-col gap-1.5">
+        <Label htmlFor="options">Enter your options (one per line)</Label>
+        <Textarea
+          id="options"
+          rows={6}
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          placeholder={'Pizza\nSushi\nTacos\nBurgers'}
+        />
+        <div className="flex flex-wrap gap-2">
+          {PRESETS.map((p) => (
+            <Button
+              key={p.label}
+              variant="outline"
+              size="sm"
+              onClick={() => setInput(p.options.join('\n'))}
+            >
+              {p.label}
+            </Button>
+          ))}
         </div>
-      )}
+        <div className="flex items-center gap-2 mt-2">
+          <Label htmlFor="winners">How many picks?</Label>
+          <input
+            id="winners"
+            type="number"
+            min={1}
+            value={count}
+            onChange={(e) => setCount(Math.max(1, Number(e.target.value) || 1))}
+            className="w-20 rounded border px-2 py-1 text-sm bg-background"
+          />
+        </div>
+      </div>
 
       <Button onClick={decide} className="w-full">
         <Scale className="mr-2 h-4 w-4" /> Decide
@@ -125,11 +111,9 @@ export default function DecisionMaker({ preset }: { preset?: DecisionPreset } = 
               </ol>
             )}
           </div>
-          {mode === 'options' && (
-            <Button variant="outline" size="sm" className="mt-2" onClick={removeAndRepick}>
-              Remove {result.length > 1 ? 'these' : 'this'} and pick again
-            </Button>
-          )}
+          <Button variant="outline" size="sm" className="mt-2" onClick={removeAndRepick}>
+            Remove {result.length > 1 ? 'these' : 'this'} and pick again
+          </Button>
           <p className="mt-2 text-sm text-muted-foreground text-center">
             Not happy? Click Decide again.
           </p>

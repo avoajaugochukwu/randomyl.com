@@ -17,21 +17,13 @@ import {
   type Team,
 } from './teams';
 
-export interface TeamPreset {
-  unitLabel?: 'Team' | 'Group';
-  units?: number;
-}
-
 type SplitMode = 'count' | 'size';
 
-export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) {
-  const unit = preset?.unitLabel ?? 'Team';
-  const unitLower = unit.toLowerCase();
-  const unitPlural = `${unitLower}s`;
+export default function TeamGenerator() {
 
   const [names, setNames] = useState('');
   const [mode, setMode] = useState<SplitMode>('count');
-  const [units, setUnits] = useState(preset?.units ?? 2);
+  const [units, setUnits] = useState(2);
   const [size, setSize] = useState(3);
   const [balance, setBalance] = useState(false);
   const [results, setResults] = useState<Team[]>([]);
@@ -69,7 +61,7 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
   const copy = () => {
     if (!results.length) return;
     const text = results
-      .map((t, i) => `${unit} ${i + 1}${shownBalanced ? ` (skill ${t.total})` : ''}: ${t.members.join(', ')}`)
+      .map((t, i) => `Team ${i + 1}${shownBalanced ? ` (skill ${t.total})` : ''}: ${t.members.join(', ')}`)
       .join('\n');
     navigator.clipboard.writeText(text).then(() => {
       setCopied(true);
@@ -97,19 +89,19 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
           <select id="mode" value={mode}
             onChange={(e) => setMode(e.target.value as SplitMode)}
             className="h-9 rounded-md border border-input bg-transparent px-3 text-sm">
-            <option value="count">Number of {unitPlural}</option>
-            <option value="size">People per {unitLower}</option>
+            <option value="count">Number of teams</option>
+            <option value="size">People per team</option>
           </select>
         </div>
         {mode === 'count' ? (
           <div className="flex flex-col gap-1.5">
-            <Label htmlFor="units">Number of {unitPlural}</Label>
+            <Label htmlFor="units">Number of teams</Label>
             <Input id="units" type="number" min={2} value={units}
               onChange={(e) => setUnits(parseInt(e.target.value, 10) || 2)} />
           </div>
         ) : (
           <div className="flex flex-col gap-1.5">
-            <Label htmlFor="size">People per {unitLower}</Label>
+            <Label htmlFor="size">People per team</Label>
             <Input id="size" type="number" min={1} value={size}
               onChange={(e) => setSize(parseInt(e.target.value, 10) || 1)} />
           </div>
@@ -125,7 +117,7 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
       </label>
 
       <Button onClick={generate} className="w-full">
-        <Users className="mr-2 h-4 w-4" /> Generate {unitPlural}
+        <Users className="mr-2 h-4 w-4" /> Generate teams
       </Button>
 
       {error && <p className="text-sm text-red-600">{error}</p>}
@@ -134,7 +126,7 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
         <div className="mt-1">
           <div className="flex justify-between items-center mb-2">
             <p className="text-sm font-medium">
-              {results.length} {results.length === 1 ? unitLower : unitPlural}
+              {results.length} {results.length === 1 ? 'team' : 'teams'}
             </p>
             <Button variant="outline" size="sm" onClick={copy}>
               {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
@@ -145,7 +137,7 @@ export default function TeamGenerator({ preset }: { preset?: TeamPreset } = {}) 
             {results.map((t, i) => (
               <div key={i} className="p-4 border rounded bg-card text-card-foreground">
                 <h3 className="font-semibold mb-2">
-                  {unit} {i + 1}
+                  Team {i + 1}
                   {shownBalanced && <span className="ml-2 text-sm font-normal text-muted-foreground">skill {t.total}</span>}
                 </h3>
                 <ul className="flex flex-col gap-1 text-sm">

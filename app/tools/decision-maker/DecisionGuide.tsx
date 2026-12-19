@@ -23,8 +23,7 @@ export default function DecisionGuide() {
             <Link href="/tools/random-team-generator">random team generator</Link>.
           </li>
           <li>
-            <strong>Left or right.</strong> Use the Left / Right preset when you need a direction. Use{' '}
-            <Link href="/tools/decision-maker/yes-or-no">yes or no</Link> for a quick answer.
+            <strong>Left or right.</strong> Use the Left / Right preset when you need a direction. Use Yes / No / Maybe for a quick answer.
           </li>
           <li>
             <strong>Take turns.</strong> Pick, remove, pick again until every option has had a go.

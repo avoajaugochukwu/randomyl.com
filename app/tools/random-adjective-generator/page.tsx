@@ -5,7 +5,6 @@ import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
 import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
-import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
@@ -35,9 +34,8 @@ export default function PartOfSpeechGeneratorPage() {
         crumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }, { label: 'Adjective Generator' }]}
       />
       <section className="wrap" id="app">
-        <PartOfSpeechGenerator initial="adjective" />
+        <PartOfSpeechGenerator />
       </section>
-      <ToolVariants hubRoute="random-adjective-generator" />
       <ToolDescription toolKey="pos" />
       <FAQList type="pos" />
       <OtherTools current="pos" />

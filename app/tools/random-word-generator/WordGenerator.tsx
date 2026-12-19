@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Copy, CopyCheck, Shuffle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -21,20 +21,21 @@ function sample<T>(arr: T[], n: number): T[] {
 export interface WordPreset {
   count?: number;
   letters?: number;
-  startsWith?: string;
+  extraWords?: string[];
 }
 
 export default function WordGenerator({ preset }: { preset?: WordPreset } = {}) {
+  const allWords = useMemo(() => [...new Set([...words, ...(preset?.extraWords ?? [])])], [preset?.extraWords]);
   const [count, setCount] = useState(preset?.count ?? 5);
   const [letters, setLetters] = useState(preset?.letters ?? 0); // 0 = any length
-  const [startsWith, setStartsWith] = useState(preset?.startsWith ?? '');
+  const [startsWith, setStartsWith] = useState('');
   const [results, setResults] = useState<string[]>([]);
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
 
   const generate = () => {
     setError('');
-    let pool = words;
+    let pool = allWords;
     if (letters > 0) pool = pool.filter((w) => w.length === letters);
     if (startsWith.trim()) {
       const p = startsWith.trim().toLowerCase();

@@ -18,8 +18,8 @@ function sample<T>(arr: T[], n: number): T[] {
   return out;
 }
 
-export default function PartOfSpeechGenerator({ initial = 'adjective' }: { initial?: PartOfSpeech }) {
-  const [pos, setPos] = useState<PartOfSpeech>(initial);
+export default function PartOfSpeechGenerator() {
+  const [pos, setPos] = useState<PartOfSpeech>('adjective');
   const [count, setCount] = useState(5);
   const [results, setResults] = useState<string[]>([]);
   const [copied, setCopied] = useState(false);

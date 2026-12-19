@@ -41,7 +41,7 @@ export default function NounGuide() {
         <h3 style={{ marginTop: 28, fontWeight: 600, fontSize: 18 }}>Need other word types?</h3>
         <p style={{ marginTop: 12, maxWidth: '70ch' }}>
           For plain words of any kind, use the <Link href="/tools/random-word-generator">random word generator</Link>.
-          For action words, try the <Link href="/tools/random-adjective-generator/verbs">random verb generator</Link>.
+          For action words, open the <Link href="/tools/random-adjective-generator">random adjective generator</Link> and switch it to verbs.
         </p>
       </div>
     </section>

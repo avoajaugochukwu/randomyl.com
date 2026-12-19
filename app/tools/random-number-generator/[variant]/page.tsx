@@ -3,12 +3,12 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import NumberGenerator from '../NumberGenerator';
 import Hero from '@/components/common/Hero';
-import { FAQList } from '@/components/common/faq/FAQList';
-import ToolDescription from '../../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
+import VariantGuide from '@/components/tools/VariantGuide';
 import { baseUrl } from '@/app/metadata';
-import { getHub, getVariant, type NumberPreset } from '@/app/config/toolVariants';
+import { getHub, getVariant } from '@/app/config/toolVariants';
+import type { NumberPreset } from '../NumberGenerator';
 
 const HUB = 'random-number-generator';
 
@@ -24,7 +24,6 @@ export async function generateMetadata({ params }: { params: Promise<{ variant: 
     title: v.metaTitle,
     description: v.description,
     path: `/tools/${HUB}/${v.slug}`,
-    noindex: v.noindex,
   });
 }
 
@@ -63,8 +62,7 @@ export default async function NumberVariantPage({ params }: { params: Promise<{ 
         <NumberGenerator preset={v.preset as NumberPreset} />
       </section>
       <ToolVariants hubRoute={HUB} currentSlug={v.slug} />
-      <ToolDescription toolKey="number" />
-      <FAQList type="number" />
+      <VariantGuide guide={v.guide} />
       <OtherTools current="number" />
     </>
   );

@@ -3,13 +3,12 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import WordGenerator from '../WordGenerator';
 import Hero from '@/components/common/Hero';
-import { FAQList } from '@/components/common/faq/FAQList';
-import ToolDescription from '../../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
 import ToolVariants from '@/components/tools/ToolVariants';
-import FiveLetterGuide from './FiveLetterGuide';
+import VariantGuide from '@/components/tools/VariantGuide';
 import { baseUrl } from '@/app/metadata';
-import { getHub, getVariant, type WordPreset } from '@/app/config/toolVariants';
+import { getHub, getVariant } from '@/app/config/toolVariants';
+import type { WordPreset } from '../WordGenerator';
 
 const HUB = 'random-word-generator';
 
@@ -25,7 +24,6 @@ export async function generateMetadata({ params }: { params: Promise<{ variant: 
     title: v.metaTitle,
     description: v.description,
     path: `/tools/${HUB}/${v.slug}`,
-    noindex: v.noindex,
   });
 }
 
@@ -64,9 +62,7 @@ export default async function WordVariantPage({ params }: { params: Promise<{ va
         <WordGenerator preset={v.preset as WordPreset} />
       </section>
       <ToolVariants hubRoute={HUB} currentSlug={v.slug} />
-      {v.slug === '5-letter' && <FiveLetterGuide />}
-      <ToolDescription toolKey="word" />
-      <FAQList type="word" />
+      <VariantGuide guide={v.guide} />
       <OtherTools current="word" />
     </>
   );

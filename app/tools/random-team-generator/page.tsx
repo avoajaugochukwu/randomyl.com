@@ -5,7 +5,6 @@ import Hero from '@/components/common/Hero';
 import { FAQList } from '@/components/common/faq/FAQList';
 import ToolDescription from '../components/descriptions/Description';
 import OtherTools from '@/components/tools/OtherTools';
-import ToolVariants from '@/components/tools/ToolVariants';
 import { baseUrl } from '@/app/metadata';
 
 export const metadata: Metadata = pageMetadata({
@@ -67,7 +66,6 @@ export default function TeamGeneratorPage() {
           </ul>
         </div>
       </section>
-      <ToolVariants hubRoute="random-team-generator" />
       <ToolDescription toolKey="team" />
       <FAQList type="team" />
       <OtherTools current="team" />
