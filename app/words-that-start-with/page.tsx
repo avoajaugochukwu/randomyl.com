@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Hero from '@/components/common/Hero';
 import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
-import { INDEXED_START_LETTERS } from '@/lib/wordListIndex';
+import { START_LETTERS } from '@/lib/wordListIndex';
 import { wordsByLetter } from './wordsByLetter';
 
 export const metadata: Metadata = pageMetadata({
@@ -49,7 +49,7 @@ export default function WordsHubPage() {
           you will not find obscure Scrabble-only entries. All of them are free and work on phones.
         </p>
         <div className="letter-grid">
-          {INDEXED_START_LETTERS.map((c) => {
+          {START_LETTERS.map((c) => {
             const count = wordsByLetter[c]?.length ?? 0;
             return (
               <Link key={c} href={`/words-that-start-with/${c}`} className="letter-card">

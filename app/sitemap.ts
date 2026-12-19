@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/posts'
-import { INDEXED_START_LETTERS } from '@/lib/wordListIndex';
+import { START_LETTERS } from '@/lib/wordListIndex';
 import { baseUrl } from './metadata';
 import { tools } from './config/tools';
 import { variantHubs } from './config/toolVariants';
@@ -17,6 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getAllPosts().map((post) => ({ url: `${baseUrl}/blog/${post.slug}`, lastModified: new Date(post.lastModified) })),
     ...tools.filter((t) => !t.comingSoon).map((t) => page(`/tools/${t.route}`)),
     ...variantHubs.flatMap((hub) => hub.variants.filter((v) => !v.noindex).map((v) => page(`/tools/${hub.hubRoute}/${v.slug}`))),
-    ...INDEXED_START_LETTERS.map((c) => page(`/words-that-start-with/${c}`)),
+    ...START_LETTERS.map((c) => page(`/words-that-start-with/${c}`)),
   ];
 }

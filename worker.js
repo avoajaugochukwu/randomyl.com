@@ -1,5 +1,5 @@
 // Cloudflare Worker entry: one 301 from any non-canonical host (www, *.workers.dev)
-// to DOMAIN, 301s for removed blog posts (lib/redirects.ts), then hand off to the OpenNext handler (.open-next/ is made by `npm run cf:build`).
+// to DOMAIN, 301s for removed pages (lib/redirects.ts), then hand off to the OpenNext handler (.open-next/ is made by `npm run cf:build`).
 // Security headers and draft-mode noindex are set here, so one place covers every route.
 // Not in proxy.ts: Node middleware is experimental on OpenNext and next.config host redirects misfire.
 import handler from "./.open-next/worker.js";

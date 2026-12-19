@@ -1,3 +1,5 @@
+import { START_LETTERS } from "./wordListIndex";
+
 const PHONE = "/tools/random-phone-number-generator";
 const QR = "/tools/random-qr-code-generator";
 const BIBLE = "/tools/random-bible-verse-generator";
@@ -20,13 +22,18 @@ const REMOVED_POSTS: Record<string, string> = {
   "christian-cremation-views": BIBLE,
 };
 
-const REMOVED_PAGES: Record<string, string> = {
-  "/words-that-end-in/q": "/words-that-end-in",
-};
+const START_HUB = "/words-that-start-with";
+
+function removedWordList(path: string): string | null {
+  if (path === "/words-that-end-in" || /^\/words-that-end-in\/[a-z]$/.test(path)) return START_HUB;
+  const m = path.match(/^\/words-that-start-with\/([a-z])$/);
+  return m && !START_LETTERS.includes(m[1]) ? START_HUB : null;
+}
 
 export function redirectTarget(pathname: string): string | null {
   const path = pathname.replace(/\/$/, "");
-  if (REMOVED_PAGES[path]) return REMOVED_PAGES[path];
+  const list = removedWordList(path);
+  if (list) return list;
   const m = path.match(/^\/blog\/([^/]+)$/);
   return (m && REMOVED_POSTS[m[1]]) || null;
 }

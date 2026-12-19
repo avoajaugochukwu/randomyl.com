@@ -7,14 +7,12 @@ import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 import { commonWords } from '@/lib/wordCount';
 import { letterUses } from '@/lib/letterUses';
-import { INDEXED_START_LETTERS, isIndexedStartLetter } from '@/lib/wordListIndex';
+import { START_LETTERS } from '@/lib/wordListIndex';
 import { wordsByLetter } from '../wordsByLetter';
 import RandomWordPicker from '../RandomWordPicker';
 
-const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
-
 export function generateStaticParams() {
-  return LETTERS.map((letter) => ({ letter }));
+  return START_LETTERS.map((letter) => ({ letter }));
 }
 
 export const dynamicParams = false;
@@ -42,7 +40,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `Words That Start With ${U}: ${words.length} Common ${words.length === 1 ? 'Word' : 'Words'}`,
     description: `${commonWords(words.length)} starting with ${U}, like ${words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 3).join(', ')}. Grouped by length from 3 to 8+ letters for Wordle, Scrabble and word games.`,
     path: `/words-that-start-with/${L}`,
-    noindex: !isIndexedStartLetter(L),
   });
 }
 
@@ -54,7 +51,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
   const U = L.toUpperCase();
   const url = `${baseUrl}/words-that-start-with/${L}`;
   const groups = lengthGroups(words);
-  const { intent, uses } = letterUses(words, U, 'start with');
+  const { intent, uses } = letterUses(words, U);
   const five = words.filter((w) => w.length === 5);
   const sample = words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 6).join(', ');
 
@@ -83,7 +80,7 @@ export default async function WordsStartingWithPage({ params }: Props) {
 
       <section className="wrap">
         <nav className="az-nav" aria-label="Browse words by starting letter">
-          {INDEXED_START_LETTERS.map((c) => (
+          {START_LETTERS.map((c) => (
             <Link
               key={c}
               href={`/words-that-start-with/${c}`}
