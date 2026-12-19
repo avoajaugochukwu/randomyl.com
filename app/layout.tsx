@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 import { Header } from "@/components/common/Header";
 import { Footer } from "@/components/common/Footer";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import AdsenseLoader from "@/components/common/AdsenseLoader";
 import { metadata } from "./metadata";
 import { buildSearchIndex } from "@/lib/search";
 
@@ -51,6 +52,7 @@ export default function RootLayout({
         <main className="flex-grow">{children}</main>
         <Footer />
         <GoogleAnalytics gaId="G-6M5JV3JERT" />
+        <AdsenseLoader />
       </body>
     </html>
   );
