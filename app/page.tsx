@@ -15,7 +15,7 @@ const QUICK_TILES = [
   { href: '/tools/would-you-rather-generator', name: 'Would you rather', out: 'Fly, or turn invisible?' },
   { href: '/tools/random-team-generator', name: 'Team generator', out: 'Team 2: Ana, Bo, Cy, Dee' },
   { href: '/tools/random-letter-generator', name: 'Letter picker', out: 'S · M · Q' },
-  { href: '/words-that-start-with', name: 'Word lists', out: '5 letters, starts with Z' },
+  { href: '/words-that-start-with', name: 'Word lists', out: '5 letters, starts with M' },
   { href: '/tools/random-phone-number-generator', name: 'Fake phone numbers', out: '+1 (212) 555-0147' },
 ];
 
@@ -28,7 +28,6 @@ const POPULAR_LINKS = [
   { href: '/blog/fun-facts-about-chile', label: 'Fun facts about Chile' },
   { href: '/tools/random-number-generator', label: 'Random number generator' },
   { href: '/tools/random-word-generator', label: 'Random word generator' },
-  { href: '/words-that-end-in', label: 'Words that end in any letter' },
   { href: '/blog/icebreaker-questions', label: '200+ icebreaker questions' },
 ];
 

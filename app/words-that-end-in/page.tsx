@@ -6,12 +6,13 @@ import OtherTools from '@/components/tools/OtherTools';
 import { baseUrl } from '@/app/metadata';
 import { wordsByEnding } from './wordsByEnding';
 
-const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
+const LETTERS = 'abcdefghijklmnoprstuvwxyz'.split(''); // no q: one word, 301s to the hub (lib/redirects.ts)
 
 export const metadata: Metadata = pageMetadata({
   title: 'Words That End In Every Letter (A–Z Word Lists)',
   description: 'Browse common English words that end in each letter A to Z, grouped by length. Perfect for Wordle, Scrabble, crosswords, rhymes, and word games.',
   path: '/words-that-end-in',
+  noindex: true,
 });
 
 const jsonLd = {

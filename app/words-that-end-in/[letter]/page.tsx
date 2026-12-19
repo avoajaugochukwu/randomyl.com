@@ -10,7 +10,7 @@ import { letterUses } from '@/lib/letterUses';
 import { wordsByEnding } from '../wordsByEnding';
 import RandomWordPicker from '../../words-that-start-with/RandomWordPicker';
 
-const LETTERS = 'abcdefghijklmnopqrstuvwxyz'.split('');
+const LETTERS = 'abcdefghijklmnoprstuvwxyz'.split(''); // no q: one word, 301s to the hub (lib/redirects.ts)
 
 export function generateStaticParams() {
   return LETTERS.map((letter) => ({ letter }));
@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `Words That End In ${U}: ${words.length} Common ${words.length === 1 ? 'Word' : 'Words'}`,
     description: `${commonWords(words.length)} ending in ${U}, like ${words.filter((w) => w.length >= 4 && w.length <= 6).slice(0, 3).join(', ')}. Grouped by length from 3 to 8+ letters for Wordle, Scrabble and rhymes.`,
     path: `/words-that-end-in/${L}`,
+    noindex: true,
   });
 }
 

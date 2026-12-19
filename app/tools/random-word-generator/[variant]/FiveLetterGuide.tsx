@@ -25,9 +25,8 @@ export default function FiveLetterGuide() {
         <h3 style={{ marginTop: 28, fontWeight: 600, fontSize: 18 }}>Browse 5 letter words by first letter</h3>
         <p style={{ marginTop: 12, maxWidth: '70ch' }}>
           Need a five-letter word that starts with a certain letter? Open a word list, like{' '}
-          <Link href="/words-that-start-with/s">words that start with S</Link>,{' '}
           <Link href="/words-that-start-with/m">words that start with M</Link> or{' '}
-          <Link href="/words-that-start-with/c">words that start with C</Link>. Each list has a 5-letter group.
+          <Link href="/words-that-start-with/l">words that start with L</Link>. Each list has a 5-letter group.
           For other lengths, try the <Link href="/tools/random-word-generator/4-letter">4-letter word generator</Link>.
         </p>
 

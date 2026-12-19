@@ -64,7 +64,7 @@ export default function LetterGeneratorPage() {
         </div>
         <p className="prose-intro">
           Looking for words instead of single letters? Browse{' '}
-          <Link href="/words-that-start-with">words that start with every letter (A–Z)</Link>,
+          <Link href="/words-that-start-with">word lists by first letter</Link>,
           grouped by length for Wordle, Scrabble, and word games.
         </p>
       </section>

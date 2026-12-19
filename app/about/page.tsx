@@ -44,9 +44,8 @@ export default function AboutPage() {
               <Link href="/tools/random-number-generator">draw a number</Link> without anyone crying foul.
             </li>
             <li>
-              <strong>Word-game players.</strong> Lists of{' '}
-              <Link href="/words-that-start-with">words that start with</Link> and{' '}
-              <Link href="/words-that-end-in">end in</Link> every letter, grouped by length for Wordle and Scrabble.
+              <strong>Word-game players.</strong> <Link href="/words-that-start-with">Word lists</Link>{' '}
+              grouped by length for Wordle and Scrabble.
             </li>
             <li>
               <strong>Developers and testers.</strong> <Link href="/tools/random-phone-number-generator">Fake phone numbers</Link>{' '}

@@ -20,7 +20,13 @@ const REMOVED_POSTS: Record<string, string> = {
   "christian-cremation-views": BIBLE,
 };
 
+const REMOVED_PAGES: Record<string, string> = {
+  "/words-that-end-in/q": "/words-that-end-in",
+};
+
 export function redirectTarget(pathname: string): string | null {
-  const m = pathname.match(/^\/blog\/([^/]+?)\/?$/);
+  const path = pathname.replace(/\/$/, "");
+  if (REMOVED_PAGES[path]) return REMOVED_PAGES[path];
+  const m = path.match(/^\/blog\/([^/]+)$/);
   return (m && REMOVED_POSTS[m[1]]) || null;
 }
