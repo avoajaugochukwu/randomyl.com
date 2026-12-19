@@ -40,6 +40,11 @@ export default function RootLayout({
   const searchIndex = buildSearchIndex();
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT && (
+          <meta name="google-adsense-account" content={process.env.NEXT_PUBLIC_ADSENSE_CLIENT} />
+        )}
+      </head>
       <body
         className={cn(
           "min-h-screen flex flex-col",
