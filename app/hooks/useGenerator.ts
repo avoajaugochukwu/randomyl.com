@@ -42,7 +42,8 @@ export const useGenerator = <T>(
       });
 
       if (!res.ok) {
-        throw new Error('Failed to generate');
+        const body = await res.json().catch(() => null);
+        throw new Error(body?.error ?? 'Failed to generate');
       }
 
       const data = await res.json();

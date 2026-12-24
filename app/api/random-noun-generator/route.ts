@@ -1,9 +1,14 @@
 import { NextResponse } from 'next/server';
 import { getOpenAI, CHAT_MODEL } from '@/lib/openai';
+import { admit, promptText } from '@/lib/aiGuard';
 
 export async function POST(req: Request) {
   try {
-    const { prompt } = await req.json();
+    const input = await admit(req, (body) => {
+      const prompt = promptText(body.prompt);
+      return prompt ? { prompt } : null;
+    });
+    if (input instanceof NextResponse) return input;
 
     const completion = await getOpenAI().chat.completions.create({
       messages: [
@@ -15,12 +20,13 @@ export async function POST(req: Request) {
         },
         {
           role: "user",
-          content: prompt
+          content: input.prompt
         }
       ],
       model: CHAT_MODEL,
       response_format: { type: "json_object" },
       temperature: 0.7,
+      max_tokens: 2000,
     });
 
     const data = completion.choices[0].message.content;

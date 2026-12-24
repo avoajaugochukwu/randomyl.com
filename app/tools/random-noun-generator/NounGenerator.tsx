@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Copy, CopyCheck, HelpCircle } from 'lucide-react';
 
 import { useGenerator } from '@/app/hooks/useGenerator';
+import { PROMPT_MAX } from '@/lib/aiLimits';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import {
@@ -99,6 +100,7 @@ export default function NounGenerator() {
           </TooltipProvider>
         </div>
         <Textarea
+          maxLength={PROMPT_MAX}
           value={prompt}
           onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) => setPrompt(e.currentTarget.value)}
           onKeyDown={(e: React.KeyboardEvent<HTMLTextAreaElement>) => {

@@ -6,6 +6,8 @@ import handler from "./.open-next/worker.js";
 import { DOMAIN } from "./lib/site";
 import { redirectTarget } from "./lib/redirects";
 
+export { AiCounter } from "./lib/aiCounter";
+
 const LOCAL = new Set(["localhost", "127.0.0.1"]);
 
 const SECURITY_HEADERS = {

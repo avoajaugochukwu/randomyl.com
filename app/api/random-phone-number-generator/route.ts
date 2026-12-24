@@ -1,4 +1,5 @@
 import { getOpenAI, CHAT_MODEL } from '@/lib/openai';
+import { admit, promptText } from '@/lib/aiGuard';
 import { NextResponse } from 'next/server';
 
 const SYSTEM_PROMPT = `You are a phone number generation assistant. Generate phone numbers based on user requests following these rules:
@@ -30,23 +31,21 @@ Only respond with the JSON object, no additional text or explanations.`;
 
 export async function POST(req: Request) {
   try {
-    const { prompt } = await req.json();
-
-    if (!prompt) {
-      return NextResponse.json(
-        { error: 'Prompt is required' },
-        { status: 400 }
-      );
-    }
+    const input = await admit(req, (body) => {
+      const prompt = promptText(body.prompt);
+      return prompt ? { prompt } : null;
+    });
+    if (input instanceof NextResponse) return input;
 
     const completion = await getOpenAI().chat.completions.create({
       model: CHAT_MODEL,
       messages: [
         { role: "system", content: SYSTEM_PROMPT },
-        { role: "user", content: prompt }
+        { role: "user", content: input.prompt }
       ],
       response_format: { type: "json_object" },
       temperature: 0.7,
+      max_tokens: 1500,
     });
 
     const response = completion.choices[0].message.content;

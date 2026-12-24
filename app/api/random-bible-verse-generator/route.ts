@@ -1,9 +1,18 @@
 import { NextResponse } from 'next/server';
 import { getOpenAI, CHAT_MODEL } from '@/lib/openai';
+import { admit, oneOf, promptText } from '@/lib/aiGuard';
+
+const TRANSLATIONS = ['KJV', 'NIV', 'ESV', 'NLT'] as const;
 
 export async function POST(req: Request) {
   try {
-    const { prompt, translation } = await req.json();
+    const input = await admit(req, (body) => {
+      const prompt = promptText(body.prompt);
+      const translation = oneOf(body.translation, TRANSLATIONS);
+      return prompt && translation ? { prompt, translation } : null;
+    });
+    if (input instanceof NextResponse) return input;
+    const { prompt, translation } = input;
 
     const completion = await getOpenAI().chat.completions.create({
       messages: [
@@ -43,6 +52,7 @@ export async function POST(req: Request) {
       model: CHAT_MODEL,
       response_format: { type: "json_object" },
       temperature: 0.7,
+      max_tokens: 1200,
     });
 
     const data = completion.choices[0].message.content;

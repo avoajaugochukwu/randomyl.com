@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Download, RefreshCw } from 'lucide-react';
 
 import { useGenerator } from '@/app/hooks/useGenerator';
+import { PROMPT_MAX } from '@/lib/aiLimits';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -482,6 +483,7 @@ export default function QRGenerator() {
           <p className="text-sm font-medium mb-1">Content prompt (optional)</p>
           <Input
             value={prompt}
+            maxLength={PROMPT_MAX}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) => setPrompt(e.target.value)}
             placeholder="e.g., tech blog, restaurant menu, business card"
           />

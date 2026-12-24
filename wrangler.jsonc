@@ -6,5 +6,7 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "randomyl-com" }],
+  "durable_objects": { "bindings": [{ "name": "AI_COUNTER", "class_name": "AiCounter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["AiCounter"] }],
   "observability": { "enabled": true }
 }
