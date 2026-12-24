@@ -8,7 +8,8 @@ type UseGeneratorReturn<T> = [
     loading: boolean;
     error: string;
   },
-  (e: FormEvent) => Promise<void>
+  // Resolves to the result, or null when it failed. `override` replaces a prompt that state has not caught up with.
+  (e: FormEvent, override?: string) => Promise<T | null>
 ];
 
 export const useGenerator = <T>(
@@ -20,7 +21,7 @@ export const useGenerator = <T>(
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent, override?: string) => {
     e.preventDefault();
     setLoading(true);
     setError('');
@@ -36,7 +37,7 @@ export const useGenerator = <T>(
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          prompt,
+          prompt: override ?? prompt,
           ...additionalParams
         }),
       });
@@ -48,8 +49,10 @@ export const useGenerator = <T>(
 
       const data = await res.json();
       setResponse(data);
+      return data as T;
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong');
+      return null;
     } finally {
       setLoading(false);
     }

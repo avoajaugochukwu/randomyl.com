@@ -22,9 +22,9 @@ export interface NumberPreset {
 }
 
 export default function NumberGenerator({ preset }: { preset?: NumberPreset } = {}) {
-  const [min, setMin] = useState(preset?.min ?? 1);
-  const [max, setMax] = useState(preset?.max ?? 100);
-  const [count, setCount] = useState(preset?.count ?? 1);
+  const [minText, setMin] = useState(String(preset?.min ?? 1));
+  const [maxText, setMax] = useState(String(preset?.max ?? 100));
+  const [countText, setCount] = useState(String(preset?.count ?? 1));
   const [unique, setUnique] = useState(preset?.unique ?? false);
   const [sort, setSort] = useState<SortMode>(preset?.sort ?? 'none');
   const [results, setResults] = useState<number[]>([]);
@@ -33,6 +33,9 @@ export default function NumberGenerator({ preset }: { preset?: NumberPreset } = 
 
   const generate = () => {
     setError('');
+    const min = parseInt(minText, 10);
+    const max = parseInt(maxText, 10);
+    const count = parseInt(countText, 10) || 1;
     const lo = Math.min(min, max);
     const hi = Math.max(min, max);
     const n = Math.max(1, Math.min(count, 10000));
@@ -76,18 +79,18 @@ export default function NumberGenerator({ preset }: { preset?: NumberPreset } = 
       <div className="grid grid-cols-2 gap-4">
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="min">Minimum</Label>
-          <Input id="min" type="number" value={min}
-            onChange={(e) => setMin(parseInt(e.target.value, 10) || 0)} />
+          <Input id="min" type="number" value={minText}
+            onChange={(e) => setMin(e.target.value)} />
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="max">Maximum</Label>
-          <Input id="max" type="number" value={max}
-            onChange={(e) => setMax(parseInt(e.target.value, 10) || 0)} />
+          <Input id="max" type="number" value={maxText}
+            onChange={(e) => setMax(e.target.value)} />
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="count">How many numbers</Label>
-          <Input id="count" type="number" min={1} max={10000} value={count}
-            onChange={(e) => setCount(parseInt(e.target.value, 10) || 1)} />
+          <Input id="count" type="number" min={1} max={10000} value={countText}
+            onChange={(e) => setCount(e.target.value)} />
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="sort">Order</Label>

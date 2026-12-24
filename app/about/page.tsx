@@ -63,7 +63,7 @@ export default function AboutPage() {
           </p>
           <p className="text-lg">
             Four tools use AI: the phone number, noun, Bible verse and QR
-            code generators. They send your prompt to OpenAI&apos;s gpt-4o-mini
+            code generators (QR only when you ask for made-up sample content). They send your prompt to OpenAI&apos;s gpt-4o-mini
             model and show what comes back. AI can get things wrong, so check Bible
             references and anything else that matters.
           </p>

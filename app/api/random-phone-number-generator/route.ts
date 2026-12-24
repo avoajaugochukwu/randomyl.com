@@ -1,5 +1,5 @@
 import { getOpenAI, CHAT_MODEL } from '@/lib/openai';
-import { admit, promptText } from '@/lib/aiGuard';
+import { admit, promptText, replyList } from '@/lib/aiGuard';
 import { NextResponse } from 'next/server';
 
 const SYSTEM_PROMPT = `You are a phone number generation assistant. Generate phone numbers based on user requests following these rules:
@@ -48,16 +48,9 @@ export async function POST(req: Request) {
       max_tokens: 1500,
     });
 
-    const response = completion.choices[0].message.content;
-    
-    // Parse and validate the response
-    const parsedResponse = JSON.parse(response || '{}');
-    
-    if (!parsedResponse.numbers || !Array.isArray(parsedResponse.numbers)) {
-      throw new Error('Invalid response format');
-    }
-
-    return NextResponse.json(parsedResponse);
+    const reply = replyList(completion.choices[0].message.content, 'numbers', ['fullNumber', 'country']);
+    if (!reply) throw new Error('Invalid response format');
+    return NextResponse.json(reply);
 
   } catch (error) {
     console.error('Error generating phone numbers:', error);

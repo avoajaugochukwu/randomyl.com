@@ -70,9 +70,10 @@ export default function BibleVerseGenerator() {
     : bibleThemes.slice(0, initialThemesCount);
 
   const handleThemeClick = (theme: string) => {
-    setPrompt(`Give me verses about ${theme.toLowerCase()}`);
+    const text = `Give me verses about ${theme.toLowerCase()}`;
+    setPrompt(text);
     const syntheticEvent = { preventDefault: () => {} } as React.FormEvent;
-    handleSubmit(syntheticEvent);
+    handleSubmit(syntheticEvent, text);
   };
 
   const getVerseWithReference = (verse: BibleVerse) => {
@@ -101,6 +102,7 @@ export default function BibleVerseGenerator() {
             <button
               key={theme}
               onClick={() => handleThemeClick(theme)}
+              disabled={loading}
               className="px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200 transition-colors text-sm text-gray-700"
             >
               {theme}

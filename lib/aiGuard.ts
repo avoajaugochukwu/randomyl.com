@@ -3,8 +3,7 @@ import { getCloudflareContext } from '@opennextjs/cloudflare';
 import { NextResponse } from 'next/server';
 import { PROMPT_MAX } from './aiLimits';
 
-// The QR page also posts its form fields, which the server ignores.
-const BODY_MAX = 20_000;
+const BODY_MAX = 4_000;
 
 declare global {
   interface CloudflareEnv {
@@ -62,6 +61,21 @@ async function overLimit(req: Request): Promise<NextResponse | null> {
     console.error('AI counter failed:', error);
     return refuse(503, 'The AI tools are unavailable right now. Please try again later.');
   }
+}
+
+/** The list the model was asked for, or null when its reply has the wrong shape. Pages render these values as text. */
+export function replyList(raw: string | null, key: string, required: string[]): Body | null {
+  const reply = JSON.parse(raw || 'null') as Body | null;
+  const items = reply?.[key];
+  const ok =
+    Array.isArray(items) &&
+    items.every(
+      (item: Body | null) =>
+        !!item &&
+        required.every((field) => typeof item[field] === 'string') &&
+        Object.values(item).every((value) => value === null || typeof value === 'string'),
+    );
+  return ok ? reply : null;
 }
 
 /** The checked input, or the response that refuses the request. `parse` returns null for bad input. */

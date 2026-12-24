@@ -124,12 +124,12 @@ Add an `email` section to the site config:
 
 ```json
 "email": {
-  "forward": { "hello": "you@your-inbox.com" },
-  "catchAll": "you@your-inbox.com"
+  "forward": ["hello"],
+  "catchAll": true
 }
 ```
 
-Then:
+Put the inbox it all goes to in `.env` as `FORWARD_EMAIL`. Then:
 
 ```bash
 node setup-email.mjs sites/mycoolsite.com.json

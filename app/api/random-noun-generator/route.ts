@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getOpenAI, CHAT_MODEL } from '@/lib/openai';
-import { admit, promptText } from '@/lib/aiGuard';
+import { admit, promptText, replyList } from '@/lib/aiGuard';
 
 export async function POST(req: Request) {
   try {
@@ -29,14 +29,9 @@ export async function POST(req: Request) {
       max_tokens: 2000,
     });
 
-    const data = completion.choices[0].message.content;
-    if (!data) {
-      return NextResponse.json(
-        { error: 'No response from OpenAI' },
-        { status: 500 }
-      );
-    }
-    return NextResponse.json(JSON.parse(data));
+    const reply = replyList(completion.choices[0].message.content, 'nouns', ['word', 'type']);
+    if (!reply) throw new Error('Invalid response format');
+    return NextResponse.json(reply);
 
   } catch (error) {
     console.error('Error:', error);

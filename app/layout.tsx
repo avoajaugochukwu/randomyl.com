@@ -5,6 +5,8 @@ import { Header } from "@/components/common/Header";
 import { Footer } from "@/components/common/Footer";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import AdsenseLoader from "@/components/common/AdsenseLoader";
+import { ConsentDefaults } from "@/components/common/ConsentDefaults";
+import { Toaster } from "sonner";
 import { metadata } from "./metadata";
 import { buildSearchIndex } from "@/lib/search";
 
@@ -41,6 +43,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <ConsentDefaults />
         {process.env.NEXT_PUBLIC_ADSENSE_CLIENT && (
           <meta name="google-adsense-account" content={process.env.NEXT_PUBLIC_ADSENSE_CLIENT} />
         )}
@@ -56,6 +59,7 @@ export default function RootLayout({
         <Header searchIndex={searchIndex} />
         <main className="flex-grow">{children}</main>
         <Footer />
+        <Toaster />
         <GoogleAnalytics gaId="G-6M5JV3JERT" />
         <AdsenseLoader />
       </body>

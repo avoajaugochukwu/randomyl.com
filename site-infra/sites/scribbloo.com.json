@@ -8,9 +8,7 @@
     "targetPort": null
   },
   "email": {
-    "forward": {
-      "hello": "karlthegoo@hotmail.com"
-    }
+    "forward": ["hello"]
   },
   "analytics": {
     "timeZone": "Etc/UTC",

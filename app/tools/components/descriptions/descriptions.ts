@@ -95,16 +95,15 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   qr: {
     about: {
       title: "QR Code Generator",
-      description: "Our AI-powered QR code generator creates custom QR codes with intelligent content generation. Perfect for marketing, business, or personal use."
+      description: "Type a link, text or contact details and get a QR code that holds exactly that, made in your browser. Or let AI make up sample content for testing."
     },
     features: [
       "Multiple content type support",
-      "AI-powered content generation",
+      "Optional AI sample content",
       "Custom size and colors",
       "Error correction options",
       "Multiple download formats",
-      "Context-aware generation",
-      "Real-time preview"
+      "Your details stay in your browser"
     ],
     useCases: [
       "Marketing materials",

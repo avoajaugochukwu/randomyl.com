@@ -34,7 +34,7 @@ export const qrFaqs: FAQItemType[] = [
   {
     id: 4,
     question: "Can I use prompts to guide the content generation?",
-    answer: "Yes! You can provide optional prompts to guide the AI in generating relevant content. For example, specify 'tech blog' for URLs or 'restaurant' for contact information."
+    answer: "Yes. Pick 'Make up sample content with AI' and add a prompt such as 'tech blog' or 'restaurant'. The content is invented, so use it for testing only. To encode your own link or details, pick 'Use my details'."
   },
   {
     id: 5,

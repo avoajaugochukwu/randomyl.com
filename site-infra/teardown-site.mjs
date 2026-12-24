@@ -15,11 +15,16 @@ const dropZone = process.argv.includes("--zone");
 const subs = site.subdomains?.length ? site.subdomains : ["@", "www"];
 const hostnames = subs.map((s) => hostname(site.domain, s));
 
+// Only what setup-site.mjs made for Railway: mail records and the live site's record stay.
+const targets = new Set();
+const verifyNames = hostnames.map((h) => `_railway-verify.${h}`);
+
 info(bold(`\nTearing down ${site.domain}\n`));
 
 for (const host of hostnames) {
   const dom = await railway.getStatus(rwToken, { ...site.railway, domain: host });
   if (dom?.id) {
+    for (const rec of dom.status?.dnsRecords || []) targets.add(rec.requiredValue);
     await railway.deleteCustomDomain(rwToken, dom.id);
     ok(`Railway: removed ${host}`);
   } else warn(`Railway: ${host} not found`);
@@ -28,7 +33,10 @@ for (const host of hostnames) {
 const zone = await cf.findZone(cfToken, site.domain);
 if (zone) {
   const records = await cf.listRecords(cfToken, zone.id);
-  for (const r of records.filter((r) => hostnames.includes(r.name))) {
+  const railwayRecord = (r) =>
+    (r.type === "CNAME" && hostnames.includes(r.name) && targets.has(r.content)) ||
+    (r.type === "TXT" && verifyNames.includes(r.name));
+  for (const r of records.filter(railwayRecord)) {
     await cf.deleteRecord(cfToken, zone.id, r.id);
     ok(`Cloudflare: removed ${r.type} ${r.name}`);
   }

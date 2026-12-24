@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getOpenAI, CHAT_MODEL } from '@/lib/openai';
-import { admit, oneOf, promptText } from '@/lib/aiGuard';
+import { admit, oneOf, promptText, replyList } from '@/lib/aiGuard';
 
 const TRANSLATIONS = ['KJV', 'NIV', 'ESV', 'NLT'] as const;
 
@@ -55,14 +55,9 @@ export async function POST(req: Request) {
       max_tokens: 1200,
     });
 
-    const data = completion.choices[0].message.content;
-    if (!data) {
-      return NextResponse.json(
-        { error: 'No response from OpenAI' },
-        { status: 500 }
-      );
-    }
-    return NextResponse.json(JSON.parse(data));
+    const reply = replyList(completion.choices[0].message.content, 'verses', ['verse', 'reference']);
+    if (!reply) throw new Error('Invalid response format');
+    return NextResponse.json(reply);
 
   } catch (error) {
     console.error('Error:', error);

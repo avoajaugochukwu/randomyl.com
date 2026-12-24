@@ -4,9 +4,11 @@
 // rules. Reads the optional "email" section of the site config:
 //
 //   "email": {
-//     "forward": { "hello": "you@inbox.com", "support": "you@inbox.com" },
-//     "catchAll": "you@inbox.com"   // optional: forward everything else
+//     "forward": ["hello", "support"],
+//     "catchAll": true   // optional: forward everything else
 //   }
+//
+// The inbox they forward to is FORWARD_EMAIL in .env, never in the repo.
 import { loadEnv, requireEnv, loadSite, bold, ok, warn, step, info, dim, fail, green, yellow } from "./lib/util.mjs";
 import * as cf from "./lib/cloudflare.mjs";
 
@@ -17,12 +19,13 @@ const site = loadSite(process.argv[2]);
 const email = site.email;
 if (!email || (!email.forward && !email.catchAll)) {
   warn(`No "email" section in ${process.argv[2]} — nothing to do.`);
-  info(dim('Add e.g.  "email": { "forward": { "hello": "you@inbox.com" } }'));
+  info(dim('Add e.g.  "email": { "forward": ["hello"] }'));
   process.exit(0);
 }
 
 info(bold(`\nEmail routing for ${site.domain}\n`));
 
+const inbox = requireEnv("FORWARD_EMAIL");
 const accountId = await cf.resolveAccountId(cfToken, process.env.CLOUDFLARE_ACCOUNT_ID);
 const zone = await cf.findZone(cfToken, site.domain);
 if (!zone) fail(`Cloudflare zone for ${site.domain} not found — run setup-site.mjs first.`);
@@ -37,41 +40,32 @@ try {
   warn(`enable returned: ${e.message}`);
 }
 
-// 2. Ensure all destination (forward-to) addresses exist + note verification.
-const forward = email.forward || {};
-const destinations = [...new Set([...Object.values(forward), ...(email.catchAll ? [email.catchAll] : [])])];
-const unverified = [];
-step("Ensuring forward-to addresses");
-for (const dest of destinations) {
-  const r = await cf.ensureDestination(cfToken, accountId, dest);
-  if (r.verified) ok(`${dest} (verified)`);
-  else {
-    warn(`${dest} — ${r.created ? "verification email sent" : "NOT verified yet"}`);
-    unverified.push(dest);
-  }
-}
+// 2. Ensure the destination (forward-to) address exists + note verification.
+step("Ensuring the forward-to address");
+const destination = await cf.ensureDestination(cfToken, accountId, inbox);
+if (destination.verified) ok("FORWARD_EMAIL (verified)");
+else warn(`FORWARD_EMAIL — ${destination.created ? "verification email sent" : "NOT verified yet"}`);
 
 // 3. Create forwarding rules.
 step("Creating forwarding rules");
-for (const [local, dest] of Object.entries(forward)) {
+for (const local of email.forward || []) {
   const source = `${local}@${site.domain}`;
-  const r = await cf.ensureEmailRule(cfToken, zone.id, { source, destination: dest });
-  info(`    ${source}  →  ${dest}  ${dim(`(${r.created ? "created" : "already existed"})`)}`);
+  const r = await cf.ensureEmailRule(cfToken, zone.id, { source, destination: inbox });
+  info(`    ${source}  →  FORWARD_EMAIL  ${dim(`(${r.created ? "created" : "already existed"})`)}`);
 }
 if (email.catchAll) {
   // Catch-all is its own special rule type; expose it as a literal "*"-style note.
   const r = await cf.ensureEmailRule(cfToken, zone.id, {
     source: `*@${site.domain}`,
-    destination: email.catchAll,
+    destination: inbox,
     name: "catch-all",
   }).catch((e) => ({ created: false, err: e.message }));
-  info(`    *@${site.domain}  →  ${email.catchAll}  ${dim(r.err ? `(skipped: ${r.err})` : `(${r.created ? "created" : "already existed"})`)}`);
+  info(`    *@${site.domain}  →  FORWARD_EMAIL  ${dim(r.err ? `(skipped: ${r.err})` : `(${r.created ? "created" : "already existed"})`)}`);
 }
 
 info(bold("\n" + green("Email routing configured.")));
-if (unverified.length) {
-  info(yellow(bold("\n⚑ Action required: verify the forward-to address(es):")));
-  for (const d of unverified) info("    " + bold(d) + dim("  — click the link in the email Cloudflare just sent"));
-  info(dim("   Forwarding won't deliver until verified. Re-run this script anytime to recheck status."));
+if (!destination.verified) {
+  info(yellow(bold("\n⚑ Action required: verify the forward-to address:")));
+  info(dim("   Click the link in the email Cloudflare just sent. Re-run this script anytime to recheck status."));
 }
 info("");

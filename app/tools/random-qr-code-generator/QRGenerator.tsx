@@ -2,9 +2,11 @@
 
 import { useState } from 'react';
 import { Download, RefreshCw } from 'lucide-react';
+import QRCode from 'qrcode';
 
 import { useGenerator } from '@/app/hooks/useGenerator';
 import { PROMPT_MAX } from '@/lib/aiLimits';
+import { EMPTY_FIELDS, qrContent, type QrFields, type QrType } from '@/lib/qrContent';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -19,55 +21,24 @@ import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
 
 interface GeneratorResponse {
-  qrCode: string; // base64 encoded image
   content: string;
-  error?: string;
 }
 
 interface QROptions {
-  type: string;
   size: number;
   errorCorrection: 'L' | 'M' | 'Q' | 'H';
   foregroundColor: string;
   backgroundColor: string;
-  content?: ContentValues;
 }
 
-interface ContentValues {
-  // URL
-  url?: string;
-  
-  // Text
-  text?: string;
-  
-  // Contact
-  contactName?: string;
-  contactPhone?: string;
-  contactEmail?: string;
-  contactAddress?: string;
-  
-  // Email
-  emailAddress?: string;
-  emailSubject?: string;
-  emailBody?: string;
-  
-  // Phone
-  phoneNumber?: string;
-  
-  // WiFi
-  wifiSsid?: string;
-  wifiPassword?: string;
-  wifiEncryption?: 'WPA' | 'WEP' | 'None';
-  
-  // Calendar
-  calendarTitle?: string;
-  calendarStart?: string;
-  calendarEnd?: string;
-  calendarLocation?: string;
-  calendarDescription?: string;
+interface QRImage {
+  content: string;
+  png: string;
+  jpeg: string;
+  svg: string;
 }
 
-const contentTypes = [
+const contentTypes: { value: QrType; label: string }[] = [
   { value: 'url', label: 'URL' },
   { value: 'text', label: 'Text' },
   { value: 'contact', label: 'Contact Info' },
@@ -76,6 +47,27 @@ const contentTypes = [
   { value: 'wifi', label: 'WiFi Credentials' },
   { value: 'calendar', label: 'Calendar Event' },
 ];
+
+const sources = [
+  { value: 'own', label: 'Use my details' },
+  { value: 'ai', label: 'Make up sample content with AI' },
+] as const;
+
+async function drawQr(content: string, { size, errorCorrection, foregroundColor, backgroundColor }: QROptions): Promise<QRImage> {
+  const settings = {
+    width: Math.min(1000, Math.max(100, size || 300)),
+    margin: 1,
+    errorCorrectionLevel: errorCorrection,
+    color: { dark: foregroundColor, light: backgroundColor },
+  };
+  const svg = await QRCode.toString(content, { ...settings, type: 'svg' });
+  return {
+    content,
+    png: await QRCode.toDataURL(content, settings),
+    jpeg: await QRCode.toDataURL(content, { ...settings, type: 'image/jpeg' }),
+    svg: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`,
+  };
+}
 
 const errorCorrectionLevels = [
   { value: 'L', label: 'Low (7%)' },
@@ -91,43 +83,20 @@ const wifiEncryptionTypes = [
 ];
 
 export default function QRGenerator() {
-  const [type, setType] = useState<string>('url');
+  const [source, setSource] = useState<'own' | 'ai'>('own');
+  const [type, setType] = useState<QrType>('url');
   const [prompt, setPrompt] = useState('');
-  const [contentValues, setContentValues] = useState<ContentValues>({
-    url: 'https://',
-    text: '',
-    contactName: '',
-    contactPhone: '',
-    contactEmail: '',
-    contactAddress: '',
-    emailAddress: '',
-    emailSubject: '',
-    emailBody: '',
-    phoneNumber: '',
-    wifiSsid: '',
-    wifiPassword: '',
-    wifiEncryption: 'WPA',
-    calendarTitle: '',
-    calendarStart: '',
-    calendarEnd: '',
-    calendarLocation: '',
-    calendarDescription: '',
-  });
-  
+  const [contentValues, setContentValues] = useState<QrFields>(EMPTY_FIELDS);
   const [options, setOptions] = useState<QROptions>({
-    type: 'url',
     size: 300,
     errorCorrection: 'M',
     foregroundColor: '#000000',
     backgroundColor: '#FFFFFF',
-    content: contentValues,
   });
+  const [image, setImage] = useState<QRImage | null>(null);
 
-  const [{ response, loading, error }, handleSubmit] = useGenerator<GeneratorResponse>(
-    prompt,
-    'qr',
-    options
-  );
+  // Only the type and the prompt are sent. The form fields stay in the browser.
+  const [{ loading, error }, askAi] = useGenerator<GeneratorResponse>(prompt, 'qr', { type });
 
   const handleOptionChange = (key: keyof QROptions, value: string | number) => {
     setOptions(prev => ({
@@ -136,88 +105,44 @@ export default function QRGenerator() {
     }));
   };
 
-  const handleContentChange = (key: keyof ContentValues, value: string) => {
-    const newContentValues = {
-      ...contentValues,
-      [key]: value
-    };
-    
-    setContentValues(newContentValues);
-    setOptions(prev => ({
-      ...prev,
-      content: newContentValues
-    }));
+  const handleContentChange = (key: keyof QrFields, value: string) => {
+    setContentValues(prev => ({ ...prev, [key]: value }));
   };
 
   const handleDownload = (format: 'png' | 'svg' | 'jpeg') => {
-    if (!response?.qrCode) return;
-    
+    if (!image) return;
+
     const link = document.createElement('a');
-    link.href = response.qrCode;
+    link.href = image[format];
     link.download = `qr-code.${format}`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
   };
-  
-  const validateForm = (e: React.FormEvent) => {
+
+  const generate = async (e: React.FormEvent) => {
     e.preventDefault();
-    
-    // Basic validation for required fields based on type
-    let isValid = true;
-    let errorMessage = '';
-    
-    switch(type) {
-      case 'url':
-        if (!contentValues.url) {
-          isValid = false;
-          errorMessage = 'URL is required';
-        }
-        break;
-      case 'text':
-        if (!contentValues.text) {
-          isValid = false;
-          errorMessage = 'Text is required';
-        }
-        break;
-      case 'contact':
-        if (!contentValues.contactName) {
-          isValid = false;
-          errorMessage = 'Contact name is required';
-        }
-        break;
-      case 'email':
-        if (!contentValues.emailAddress) {
-          isValid = false;
-          errorMessage = 'Email address is required';
-        }
-        break;
-      case 'phone':
-        if (!contentValues.phoneNumber) {
-          isValid = false;
-          errorMessage = 'Phone number is required';
-        }
-        break;
-      case 'wifi':
-        if (!contentValues.wifiSsid) {
-          isValid = false;
-          errorMessage = 'Network name (SSID) is required';
-        }
-        break;
-      case 'calendar':
-        if (!contentValues.calendarTitle || !contentValues.calendarStart) {
-          isValid = false;
-          errorMessage = 'Event title and start date are required';
-        }
-        break;
+    setImage(null);
+
+    let content: string;
+    if (source === 'ai') {
+      const reply = await askAi(e);
+      if (!reply) return;
+      content = reply.content;
+    } else {
+      const built = qrContent(type, contentValues);
+      if ('error' in built) {
+        toast.error(built.error);
+        return;
+      }
+      content = built.content;
     }
-    
-    if (!isValid) {
-      toast.error(errorMessage);
-      return;
+
+    try {
+      setImage(await drawQr(content, options));
+    } catch {
+      toast.error('That is too much for one QR code. Make it shorter.');
     }
-    
-    handleSubmit(e);
   };
 
   // Render content-specific input fields based on selected type
@@ -450,17 +375,29 @@ export default function QRGenerator() {
 
   return (
     <div className="panel flex flex-col gap-4 max-w-2xl mx-auto w-full p-6 md:p-8">
-      <form 
-        onSubmit={validateForm}
-        className="space-y-4"
-      >
+      <form onSubmit={generate} className="space-y-4">
+        <div className="flex flex-wrap gap-2">
+          {sources.map(item => (
+            <Button
+              key={item.value}
+              type="button"
+              variant={source === item.value ? 'default' : 'outline'}
+              size="sm"
+              aria-pressed={source === item.value}
+              onClick={() => { setSource(item.value); setImage(null); }}
+            >
+              {item.label}
+            </Button>
+          ))}
+        </div>
+
         <div>
           <p className="text-sm font-medium mb-1">Type of content</p>
           <Select
             value={type}
             onValueChange={(value: string) => {
-              setType(value || 'url');
-              handleOptionChange('type', value || 'url');
+              setType((value || 'url') as QrType);
+              setImage(null);
             }}
           >
             <SelectTrigger className="w-full" aria-label="Content type">
@@ -476,21 +413,22 @@ export default function QRGenerator() {
           </Select>
         </div>
 
-        {/* Content-specific fields */}
-        {renderContentFields()}
-        
-        <div className="border-t pt-4">
-          <p className="text-sm font-medium mb-1">Content prompt (optional)</p>
-          <Input
-            value={prompt}
-            maxLength={PROMPT_MAX}
-            onChange={(e: React.ChangeEvent<HTMLInputElement>) => setPrompt(e.target.value)}
-            placeholder="e.g., tech blog, restaurant menu, business card"
-          />
-          <p className="text-xs text-muted-foreground mt-1">
-            Add context or details about the content you want to generate
-          </p>
-        </div>
+        {source === 'own' ? (
+          renderContentFields()
+        ) : (
+          <div>
+            <p className="text-sm font-medium mb-1">Content prompt (optional)</p>
+            <Input
+              value={prompt}
+              maxLength={PROMPT_MAX}
+              onChange={(e: React.ChangeEvent<HTMLInputElement>) => setPrompt(e.target.value)}
+              placeholder="e.g., tech blog, restaurant menu, business card"
+            />
+            <p className="text-xs text-muted-foreground mt-1">
+              The AI invents the content. Do not print it as your own link or details.
+            </p>
+          </div>
+        )}
 
         <div className="border-t pt-4">
           <p className="text-sm font-medium mb-3">QR Code Options</p>
@@ -578,13 +516,13 @@ export default function QRGenerator() {
         </div>
       )}
 
-      {error && (
+      {source === 'ai' && error && (
         <div className="text-red-500 text-center p-4">
           {error}
         </div>
       )}
 
-      {response?.qrCode && (
+      {image && (
         <div className="mt-4">
           <div className="flex justify-between items-center mb-2">
             <p className="text-sm font-medium">Generated QR Code:</p>
@@ -613,10 +551,10 @@ export default function QRGenerator() {
             </div>
           </div>
           <div className="bg-muted/50 p-4 rounded-md flex justify-center">
-            <img src={response.qrCode} alt="Generated QR Code" />
+            <img src={image.png} alt="Generated QR Code" />
           </div>
           <div className="mt-2">
-            <p className="text-sm text-muted-foreground">Content: {response.content}</p>
+            <p className="text-sm text-muted-foreground break-all whitespace-pre-wrap">Content: {image.content}</p>
           </div>
         </div>
       )}
