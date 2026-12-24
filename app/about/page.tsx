@@ -83,7 +83,7 @@ export default function AboutPage() {
             we&apos;ll fix it.
           </p>
 
-          <div className="mt-12 flex gap-4">
+          <div className="mt-12 flex flex-wrap gap-4">
             <Button asChild size="lg">
               <Link href="/tools">Open a generator</Link>
             </Button>

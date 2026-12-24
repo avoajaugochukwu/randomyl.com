@@ -327,7 +327,7 @@ export default function QRGenerator() {
                 placeholder="Team Meeting"
               />
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <Label htmlFor="calendarStart">Start Date & Time</Label>
                 <Input
@@ -435,7 +435,7 @@ export default function QRGenerator() {
 
         <div className="border-t pt-4">
           <p className="text-sm font-medium mb-3">QR Code Options</p>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <Label htmlFor="qrSize">QR Code size (px)</Label>
               <Input

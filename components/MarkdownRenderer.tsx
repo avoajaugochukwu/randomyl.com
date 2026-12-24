@@ -22,6 +22,13 @@ export function MarkdownRenderer({
           pre({ children }) {
             return <pre tabIndex={0}>{children}</pre>;
           },
+          table({ children }) {
+            return (
+              <div className="table-scroll" tabIndex={0}>
+                <table>{children}</table>
+              </div>
+            );
+          },
           img({ src, alt }) {
             if (!src || typeof src !== 'string') return null;
             return (

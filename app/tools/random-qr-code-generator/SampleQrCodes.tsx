@@ -31,7 +31,7 @@ export default function SampleQrCodes() {
               // eslint-disable-next-line @next/next/no-img-element
               <img src={images[i]} alt={`Sample QR code: ${s.label.toLowerCase()}`} width={200} height={200} className="mx-auto" />
             ) : (
-              <div className="mx-auto h-[200px] w-[200px]" />
+              <div className="mx-auto aspect-square w-full max-w-[200px]" />
             )}
             <figcaption className="mt-2 text-sm text-muted-foreground">{s.label}</figcaption>
           </figure>
