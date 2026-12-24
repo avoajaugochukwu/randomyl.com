@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Copy, CopyCheck, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
 import { pickWinners } from '../decision-maker/decisions';
@@ -54,13 +55,12 @@ export default function ObjectGenerator() {
 
       {results.length > 0 && (
         <div className="mt-1">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">{category}</p>
+          <ResultHeader label={category}>
             <Button variant="outline" size="sm" onClick={copy}>
               {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
               {copied ? 'Copied!' : 'Copy'}
             </Button>
-          </div>
+          </ResultHeader>
           {results.length === 1 ? (
             <div className="p-6 border rounded bg-card text-card-foreground text-center">
               <span className="text-3xl font-bold capitalize">{results[0]}</span>

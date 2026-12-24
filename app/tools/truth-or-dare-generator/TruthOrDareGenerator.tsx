@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Copy, CopyCheck, Flame } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
 import { truths, dares, type Difficulty } from './prompts';
@@ -78,13 +79,12 @@ export default function TruthOrDareGenerator() {
 
       {result && (
         <div className="mt-1">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium capitalize">{difficulty}</p>
+          <ResultHeader label={<span className="capitalize">{difficulty}</span>}>
             <Button variant="outline" size="sm" onClick={copy}>
               {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
               {copied ? 'Copied!' : 'Copy'}
             </Button>
-          </div>
+          </ResultHeader>
           <div className="p-8 border rounded bg-card text-card-foreground text-center flex flex-col gap-3">
             <span className="text-xs font-bold tracking-widest text-muted-foreground">
               {result.kind === 'truth' ? 'TRUTH' : 'DARE'}

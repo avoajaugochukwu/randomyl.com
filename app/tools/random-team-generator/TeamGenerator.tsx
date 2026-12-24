@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Copy, CopyCheck, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
@@ -124,15 +125,12 @@ export default function TeamGenerator() {
 
       {results.length > 0 && (
         <div className="mt-1">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">
-              {results.length} {results.length === 1 ? 'team' : 'teams'}
-            </p>
+          <ResultHeader label={`${results.length} ${results.length === 1 ? 'team' : 'teams'}`}>
             <Button variant="outline" size="sm" onClick={copy}>
               {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
               {copied ? 'Copied!' : 'Copy'}
             </Button>
-          </div>
+          </ResultHeader>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {results.map((t, i) => (
               <div key={i} className="p-4 border rounded bg-card text-card-foreground">

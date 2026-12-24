@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Copy, CopyCheck, Shuffle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
@@ -70,13 +71,12 @@ export default function NeverHaveIEverGenerator() {
 
       {results.length > 0 && (
         <div className="mt-1">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">{results.length} prompt{results.length > 1 ? 's' : ''}</p>
+          <ResultHeader label={`${results.length} prompt${results.length > 1 ? 's' : ''}`}>
             <Button variant="outline" size="sm" onClick={() => copy(results.join('\n'))}>
               {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
               Copy
             </Button>
-          </div>
+          </ResultHeader>
           {results.length === 1 ? (
             <div className="p-6 border rounded bg-card text-card-foreground text-center text-lg md:text-xl font-medium">
               {results[0]}

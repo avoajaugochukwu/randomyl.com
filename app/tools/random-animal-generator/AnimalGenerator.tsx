@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Copy, CopyCheck, PawPrint } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
@@ -69,18 +70,15 @@ export default function AnimalGenerator() {
 
       {results.length > 0 && (
         <div className="mt-1">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">{results.length} animal{results.length > 1 ? 's' : ''}</p>
-            <div className="flex gap-2">
-              <Button variant="outline" size="sm" onClick={() => copy(results.join(', '))}>
-                {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
-                Copy with commas
-              </Button>
-              <Button variant="outline" size="sm" onClick={() => copy(results.join('\n'))}>
-                <Copy className="mr-2 h-4 w-4" /> Copy line by line
-              </Button>
-            </div>
-          </div>
+          <ResultHeader label={`${results.length} animal${results.length > 1 ? 's' : ''}`}>
+            <Button variant="outline" size="sm" onClick={() => copy(results.join(', '))}>
+              {copied ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
+              Copy with commas
+            </Button>
+            <Button variant="outline" size="sm" onClick={() => copy(results.join('\n'))}>
+              <Copy className="mr-2 h-4 w-4" /> Copy line by line
+            </Button>
+          </ResultHeader>
           {results.length === 1 ? (
             <div className="p-6 border rounded bg-card text-card-foreground text-center">
               <span className="text-3xl font-bold capitalize">{results[0]}</span>

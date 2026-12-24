@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Copy, CopyCheck, Palette } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
@@ -66,15 +67,12 @@ export default function ColorGenerator() {
 
       {results.length > 0 && (
         <div className="mt-1">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">
-              {results.length === 1 ? 'Your color' : `${results.length} colors`}
-            </p>
+          <ResultHeader label={results.length === 1 ? 'Your color' : `${results.length} colors`}>
             <Button variant="outline" size="sm" onClick={copyAllHex}>
               {copiedAll ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
               {copiedAll ? 'Copied!' : 'Copy all hex'}
             </Button>
-          </div>
+          </ResultHeader>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {results.map((color, i) => (
               <div key={i} className="flex items-center gap-3 p-3 border rounded bg-card text-card-foreground">

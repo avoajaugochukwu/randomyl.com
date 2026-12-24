@@ -8,6 +8,7 @@ import { useGenerator } from '@/app/hooks/useGenerator';
 import { PROMPT_MAX } from '@/lib/aiLimits';
 import { EMPTY_FIELDS, qrContent, type QrFields, type QrType } from '@/lib/qrContent';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import {
@@ -526,32 +527,29 @@ export default function QRGenerator() {
 
       {image && (
         <div className="mt-4">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">Generated QR Code:</p>
-            <div className="flex gap-2">
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleDownload('png')}
-              >
-                <Download className="mr-2 h-4 w-4" /> PNG
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleDownload('svg')}
-              >
-                <Download className="mr-2 h-4 w-4" /> SVG
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleDownload('jpeg')}
-              >
-                <Download className="mr-2 h-4 w-4" /> JPEG
-              </Button>
-            </div>
-          </div>
+          <ResultHeader label="Generated QR Code:">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => handleDownload('png')}
+            >
+              <Download className="mr-2 h-4 w-4" /> PNG
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => handleDownload('svg')}
+            >
+              <Download className="mr-2 h-4 w-4" /> SVG
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => handleDownload('jpeg')}
+            >
+              <Download className="mr-2 h-4 w-4" /> JPEG
+            </Button>
+          </ResultHeader>
           <div className="bg-muted/50 p-4 rounded-md flex justify-center">
             <img src={image.png} alt="Generated QR Code" />
           </div>

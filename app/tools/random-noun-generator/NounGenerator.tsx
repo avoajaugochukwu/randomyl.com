@@ -6,6 +6,7 @@ import { Copy, CopyCheck, HelpCircle } from 'lucide-react';
 import { useGenerator } from '@/app/hooks/useGenerator';
 import { PROMPT_MAX } from '@/lib/aiLimits';
 import { Button } from '@/components/ui/button';
+import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Textarea } from '@/components/ui/textarea';
 import {
   Tooltip,
@@ -132,35 +133,32 @@ export default function NounGenerator() {
 
       {response && response.nouns.length > 0 && (
         <div className="mt-4">
-          <div className="flex justify-between items-center mb-2">
-            <p className="text-sm font-medium">Generated Nouns:</p>
-            <div className="flex gap-2">
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleCopy(getNounsWithComma(), 'comma')}
-              >
-                {copiedComma ? (
-                  <CopyCheck className="mr-2 h-4 w-4" />
-                ) : (
-                  <Copy className="mr-2 h-4 w-4" />
-                )}
-                {copiedComma ? 'Copied!' : 'Copy with Commas'}
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleCopy(getAllNouns(), 'nouns')}
-              >
-                {copiedNouns ? (
-                  <CopyCheck className="mr-2 h-4 w-4" />
-                ) : (
-                  <Copy className="mr-2 h-4 w-4" />
-                )}
-                {copiedNouns ? 'Copied!' : 'Copy Line by Line'}
-              </Button>
-            </div>
-          </div>
+          <ResultHeader label="Generated Nouns:">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => handleCopy(getNounsWithComma(), 'comma')}
+            >
+              {copiedComma ? (
+                <CopyCheck className="mr-2 h-4 w-4" />
+              ) : (
+                <Copy className="mr-2 h-4 w-4" />
+              )}
+              {copiedComma ? 'Copied!' : 'Copy with Commas'}
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => handleCopy(getAllNouns(), 'nouns')}
+            >
+              {copiedNouns ? (
+                <CopyCheck className="mr-2 h-4 w-4" />
+              ) : (
+                <Copy className="mr-2 h-4 w-4" />
+              )}
+              {copiedNouns ? 'Copied!' : 'Copy Line by Line'}
+            </Button>
+          </ResultHeader>
           {response.nouns.map((noun, index) => (
             <div key={index} className="p-3 border rounded mb-2 bg-card text-card-foreground">
               <p className="font-semibold">{noun.word}</p>
