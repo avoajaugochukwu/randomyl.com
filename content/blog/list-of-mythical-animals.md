@@ -279,7 +279,7 @@ A gaunt, hungry spirit-creature from the folklore of Algonquian-speaking peoples
 | Celtic and European | Banshee, Kelpie, Selkie, Unicorn, Basilisk, Kraken |
 | Cryptids | Bigfoot, Yeti, Nessie, Chupacabra, Mothman, Thunderbird |
 
-If you enjoy this kind of animal lore, you might also like our roundup of [funny animal facts](/blog/funny-animal-facts) about the real creatures we share the planet with. And for more party-ready prompts, see our [team-building icebreaker games](/blog/team-building-icebreaker-games) and [would you rather questions](/blog/would-you-rather-questions).
+If you enjoy this kind of animal lore, you might also like our roundup of [funny animal facts](/blog/funny-animal-facts) about the real creatures we share the planet with. Want to sketch one? Start with these [random things to draw](/blog/random-things-to-draw). And for more party-ready prompts, see our [team-building icebreaker games](/blog/team-building-icebreaker-games) and [would you rather questions](/blog/would-you-rather-questions).
 
 ## Conclusion
 

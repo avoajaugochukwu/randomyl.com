@@ -117,7 +117,7 @@ A lightning round to round out your fifty.
 | Honeybee | Dances to give turn-by-turn directions to food |
 | Elephant | Says hi with rumbles and ear flaps |
 
-If you want to keep the fun going past the facts themselves, look into [mythical animals people once believed were real](/blog/list-of-mythical-animals), or turn any of these into a game with [would you rather questions](/blog/would-you-rather-questions) and [truth or dare prompts](/blog/truth-or-dare-questions). And when you need a fresh creature to research on the spot, the [random animal generator](/tools/random-animal-generator) is your shortcut.
+If you want to keep the fun going past the facts themselves, look into [mythical animals people once believed were real](/blog/list-of-mythical-animals), or turn any of these into a game with [would you rather questions](/blog/would-you-rather-questions) and [truth or dare prompts](/blog/truth-or-dare-questions). If you would rather draw them than read about them, here are 100 [random things to draw](/blog/random-things-to-draw), 20 of them animals. And when you need a fresh creature to research on the spot, the [random animal generator](/tools/random-animal-generator) is your shortcut.
 
 ## Conclusion
 

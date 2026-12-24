@@ -1,18 +1,25 @@
 ---
 title: "Random Things to Draw: 100 Ideas When You're Stuck"
 slug: "random-things-to-draw"
-excerpt: "100 random things to draw, grouped by type: objects, animals, food, places and silly mashups. Pick one, set a timer, and start sketching."
-metaDescription: "Random things to draw: 100 easy drawing ideas grouped by objects, animals, food, places and silly mashups. Or let a free generator pick for you."
+excerpt: "Random things to draw, numbered 1 to 100 so a number can pick for you. Plus a mixer table that turns any three digits into a scene."
+metaDescription: "Random things to draw: 100 numbered ideas, from a kettle to a cat driving a bus, plus a mixer table that makes 1,000 silly scenes. Free, no sign-up."
 primaryKeyword: "random things to draw"
-date: "2026-12-10T12:00:00.000Z"
-lastModified: "2026-12-10T12:00:00.000Z"
+date: "2026-12-24T00:00:00.000Z"
+lastModified: "2026-12-24T00:00:00.000Z"
 author: "Ugo Charles"
-tags: ["drawing","games"]
+tags: ["drawing", "games"]
+featuredImage: "/blog/random-things-to-draw.webp"
+type: "templated"
+gain: "100 numbered prompts you can pick by random number, plus a subject, action and place table that turns any three digits into one of 1,000 scenes, with worked examples"
 ---
 
-Here are 100 random things to draw, sorted by type, so you can stop staring at a blank page and start sketching.
+![Random things to draw: a sketchbook page of doodles, including a kettle, a cat, a lighthouse and a fish on a bike](/blog/random-things-to-draw.webp)
 
-Pick one at random, set a timer for five minutes, and draw it badly on purpose. The point is to move your pencil, not to make art.
+Random things to draw, 100 of them, numbered and sorted by type. Pick a number, find it on the list, and start sketching.
+
+Can't even pick a number? Let the [1 to 100 number generator](/tools/random-number-generator/1-100) do it. If you don't draw much, start with the easy ones: a coffee mug (20), a snail (30), a cheese wedge (55) or a donut (53).
+
+Set a timer for five minutes and draw it badly on purpose. All you need is a moving pencil.
 
 ## Everyday objects
 
@@ -129,14 +136,50 @@ Pick one at random, set a timer for five minutes, and draw it badly on purpose. 
 99. A whale in the sky
 100. Your own hand, holding any of the above
 
-## Want the computer to pick?
+## Mix 1,000 more random drawing ideas
 
-Scroll fatigue is real, and a list of 100 can feel like a menu. Let a tool decide. The [random object generator](/tools/random-object-generator) gives you everyday things by category, like kitchen, office or toys. It works well as a sketching warm-up: pull five objects and draw them all in one scene.
+This table builds a whole scene from three digits. The first digit picks who, the second picks what they are doing, and the third picks where.
 
-Playing with friends? The [Pictionary word generator](/tools/pictionary-word-generator) hands out easy, medium and hard words, plus charades prompts. One person draws, everyone else guesses.
+| # | 1st: who | 2nd: doing | 3rd: where |
+|---|---|---|---|
+| 0 | A grumpy owl | riding a scooter | on the moon |
+| 1 | A tiny robot | baking a cake | in a library |
+| 2 | An astronaut | walking a dog | at the bottom of the sea |
+| 3 | A very long cat | playing the drums | on a rooftop |
+| 4 | A knight | losing at chess | in a supermarket |
+| 5 | A crab in a tie | reading a map | at a bus stop |
+| 6 | Your best friend | hanging out laundry | inside a snow globe |
+| 7 | A snowman | flying a kite | in a desert |
+| 8 | A potato with legs | waiting for a bus | at a birthday party |
+| 9 | A sleepy dragon | painting a fence | in a tiny garden |
 
-## Make it a habit
+Get your digits from the [1 to 1000 number generator](/tools/random-number-generator/1-1000) and use the last three. Add zeros in front of short numbers, so 42 becomes 042. For 42 the digits are 0, 4, 2. Count 1000 as 000.
 
-- Draw one prompt a day for a week. Keep each one under five minutes.
-- Use your non-dominant hand for a laugh.
-- Roll two prompts and combine them. A toaster plus a penguin is a good time.
+Three examples:
+
+- **314:** a very long cat baking a cake in a supermarket.
+- **042:** a grumpy owl losing at chess at the bottom of the sea.
+- **869:** a potato with legs hanging out laundry in a tiny garden.
+
+## Draw with friends or a class
+
+- **Pass it on.** One person draws the who, the next adds the doing, the last adds the where. Fold the paper so nobody sees the full scene early.
+- **Same number, five minutes.** Everyone draws the same prompt, then you compare. No two haunted houses (71) match.
+- **Guess it.** The [Pictionary word generator](/tools/pictionary-word-generator) hands out easy, medium and hard words. One person draws, everyone else guesses.
+- **Still life from nothing.** Ask the [random object generator](/tools/random-object-generator) for five things, from the kitchen, the office or the toy box, and fit them all on one table.
+
+Need a warm-up before the pencils come out? Try one of these [icebreaker games](/blog/team-building-icebreaker-games). For stranger animals than the ones above, borrow from the [list of mythical animals](/blog/list-of-mythical-animals).
+
+## Questions people ask
+
+### What should an 11-year-old draw when bored?
+
+Start with the silly mashups, 81 to 100. A shark in a bathtub or a house with legs has no right answer, so it is hard to get wrong. Then roll a scene from the mixer table and turn it into a three-panel comic.
+
+### How do you draw something for every letter, A to Z?
+
+Take one letter at a time and draw the first thing it brings to mind: A for ant, B for bus, C for cactus. To mix up the order, use the [random letter generator](/tools/random-letter-generator) with No repeats on, so each letter comes up once.
+
+### What can I draw in five minutes?
+
+One object with a simple outline. Try a rubber duck (14), a goldfish (38), a donut (53) or a lighthouse (61). Leave out the background and stop when the timer rings.
