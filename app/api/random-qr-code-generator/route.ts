@@ -35,7 +35,8 @@ export async function POST(req: Request) {
       max_tokens: 150,
     });
 
-    const content = completion.choices[0].message.content || '';
+    const content = completion.choices[0].message.content;
+    if (!content) throw new Error('No response from OpenAI');
 
     return NextResponse.json({ content });
   } catch (error) {

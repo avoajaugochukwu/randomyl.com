@@ -26,7 +26,7 @@ The GitHub repo is public.
 - A request is counted before the AI call: 50 a day per network (IPv4 address or IPv6 /64), 1000 a day for the whole site, UTC days. (`overLimit`, `lib/aiGuard.ts`; `AiCounter`, `lib/aiCounter.ts`)
 - If the counter fails, OpenAI is not called. (`overLimit`, `lib/aiGuard.ts`) `next dev` skips the counter.
 - Old days are deleted by a timer. (`alarm`, `lib/aiCounter.ts`)
-- In the EEA, UK and Switzerland, Google tags start with consent denied. Google's own message, from the AdSense script, asks. We show no banner. With Global Privacy Control, ad personalisation is off. (`ConsentDefaults`, `components/common/ConsentDefaults.tsx`)
+- In the EEA, UK and Switzerland, Google tags start with consent denied. Google's own message, from the AdSense script, asks. We show no banner. With Global Privacy Control, ad personalisation and Google Analytics are off. (`ConsentDefaults`, `components/common/ConsentDefaults.tsx`)
 - Requests to another host, such as `www` or `workers.dev`, get a 301 to the main domain, when they reach the Worker. (`fetch`, `worker.js`)
 - Pages served through the Worker get the security headers. Redirects and static files do not. (`SECURITY_HEADERS` and `fetch`, `worker.js`)
 - `<` is escaped in data passed to `JsonLd`. (`JsonLd`, `lib/jsonld.tsx`)

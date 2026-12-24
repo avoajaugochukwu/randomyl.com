@@ -7,6 +7,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import AdsenseLoader from "@/components/common/AdsenseLoader";
 import { ConsentDefaults } from "@/components/common/ConsentDefaults";
 import { Toaster } from "sonner";
+import { GA_ID } from "@/lib/site";
 import { metadata } from "./metadata";
 import { buildSearchIndex } from "@/lib/search";
 
@@ -60,7 +61,7 @@ export default function RootLayout({
         <main className="flex-grow">{children}</main>
         <Footer />
         <Toaster />
-        <GoogleAnalytics gaId="G-6M5JV3JERT" />
+        <GoogleAnalytics gaId={GA_ID} />
         <AdsenseLoader />
       </body>
     </html>

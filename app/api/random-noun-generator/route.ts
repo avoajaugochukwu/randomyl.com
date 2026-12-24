@@ -16,7 +16,7 @@ export async function POST(req: Request) {
           role: "system",
           content: `You are a noun generator. Generate nouns based on the user's request. 
           Return a JSON array of noun objects with properties: word, type (e.g., concrete, abstract, proper, collective), 
-          and optionally a brief definition. Format should match: {"nouns": [{"word": "example", "type": "concrete", "definition": "optional explanation"}]}`
+          and optionally a brief definition. Return at most 50 nouns. Format should match: {"nouns": [{"word": "example", "type": "concrete", "definition": "optional explanation"}]}`
         },
         {
           role: "user",

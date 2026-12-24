@@ -381,6 +381,7 @@ export default function QRGenerator() {
             <Button
               key={item.value}
               type="button"
+              disabled={loading}
               variant={source === item.value ? 'default' : 'outline'}
               size="sm"
               aria-pressed={source === item.value}
@@ -394,6 +395,7 @@ export default function QRGenerator() {
         <div>
           <p className="text-sm font-medium mb-1">Type of content</p>
           <Select
+            disabled={loading}
             value={type}
             onValueChange={(value: string) => {
               setType((value || 'url') as QrType);

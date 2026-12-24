@@ -24,7 +24,7 @@ const SYSTEM_PROMPT = `You are a phone number generation assistant. Generate pho
 3. Use realistic area codes and number patterns for each country
 4. Include appropriate regions based on area codes
 5. Generate random but valid-looking numbers following each country's format
-6. Respond to quantity requests (e.g., "3 numbers")
+6. Respond to quantity requests (e.g., "3 numbers"), up to 25 numbers
 7. Handle specific format requests (e.g., "starting with 212")
 
 Only respond with the JSON object, no additional text or explanations.`;
