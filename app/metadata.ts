@@ -8,4 +8,6 @@ export const metadata: Metadata = {
     template: '%s | Randomyl',
     default: 'Randomyl',
   },
+  // The ad loader waits for a robots tag, so every page needs one (lib/ads-allowed.mjs).
+  robots: { index: true, follow: true },
 };
