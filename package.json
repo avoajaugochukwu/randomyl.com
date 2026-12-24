@@ -7,7 +7,7 @@
     "build": "next build",
     "postbuild": "node scripts/check-links.mjs",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint",
     "cf:build": "opennextjs-cloudflare build",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "node scripts/ci-only.mjs && opennextjs-cloudflare deploy"
@@ -35,7 +35,7 @@
     "tailwind-merge": "^3.2.0"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
+    "@opennextjs/cloudflare": "^1.20.17",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/qrcode": "^1.5.5",
@@ -46,7 +46,6 @@
     "tailwindcss": "^4",
     "tw-animate-css": "^1.2.8",
     "typescript": "^5",
-    "@opennextjs/cloudflare": "^1.20.17",
     "wrangler": "^4.165.0"
   }
 }
