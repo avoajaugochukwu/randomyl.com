@@ -615,9 +615,7 @@
 .art-body ul, .art-body ol { margin: 0 0 26px; padding: 0; list-style: none; }
 .art-body ul li, .art-body ol li { position: relative; padding-left: 30px; margin-bottom: 14px; }
 .art-body ul li::before { content: "→"; position: absolute; left: 0; color: var(--brand); font-weight: 700; }
-.art-body ol { counter-reset: li; }
-.art-body ol li { counter-increment: li; }
-.art-body ol li::before { content: counter(li); position: absolute; left: 0; color: var(--brand); font-family: var(--mono); font-weight: 700; font-size: 15px; }
+.art-body ol li::before { content: counter(list-item); position: absolute; left: 0; color: var(--brand); font-family: var(--mono); font-weight: 700; font-size: 15px; }
 .art-body blockquote {
   font-family: var(--serif); font-size: clamp(26px,3.2vw,38px); line-height: 1.16;
   letter-spacing: -0.01em; color: var(--ink); margin: 44px 0; padding-left: 26px;
