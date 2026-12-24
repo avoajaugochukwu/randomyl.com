@@ -41,8 +41,8 @@ export default function NumberGenerator({ preset }: { preset?: NumberPreset } = 
     const n = Math.max(1, Math.min(count, 10000));
     const range = hi - lo + 1;
 
-    if (!Number.isInteger(lo) || !Number.isInteger(hi) || !Number.isInteger(count)) {
-      setError('Please enter whole numbers.');
+    if (![lo, hi, count, range].every(Number.isSafeInteger)) {
+      setError('Please enter whole numbers that are not too large.');
       return;
     }
     if (unique && n > range) {
