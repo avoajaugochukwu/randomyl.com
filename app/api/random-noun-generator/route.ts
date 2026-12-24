@@ -26,7 +26,7 @@ export async function POST(req: Request) {
       model: CHAT_MODEL,
       response_format: { type: "json_object" },
       temperature: 0.7,
-      max_tokens: 2000,
+      max_tokens: 3000,
     });
 
     const reply = replyList(completion.choices[0].message.content, 'nouns', ['word', 'type']);

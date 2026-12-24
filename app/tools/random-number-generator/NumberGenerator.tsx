@@ -33,16 +33,16 @@ export default function NumberGenerator({ preset }: { preset?: NumberPreset } = 
 
   const generate = () => {
     setError('');
-    const min = parseInt(minText, 10);
-    const max = parseInt(maxText, 10);
-    const count = parseInt(countText, 10) || 1;
+    const min = minText.trim() ? Number(minText) : NaN;
+    const max = maxText.trim() ? Number(maxText) : NaN;
+    const count = Number(countText) || 1;
     const lo = Math.min(min, max);
     const hi = Math.max(min, max);
     const n = Math.max(1, Math.min(count, 10000));
     const range = hi - lo + 1;
 
-    if (!Number.isFinite(lo) || !Number.isFinite(hi)) {
-      setError('Please enter valid numbers.');
+    if (!Number.isInteger(lo) || !Number.isInteger(hi) || !Number.isInteger(count)) {
+      setError('Please enter whole numbers.');
       return;
     }
     if (unique && n > range) {
