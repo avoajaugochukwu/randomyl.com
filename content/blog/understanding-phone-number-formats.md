@@ -5,7 +5,7 @@ excerpt: "Phone number formats explained: country codes, area codes and how to w
 metaDescription: "Learn how phone numbers are structured, why formats vary across countries, and how to dial correctly. A beginner-friendly guide to understanding phone number formats and country codes."
 primaryKeyword: "phone number formats"
 date: "2025-02-23T06:31:00.000Z"
-lastModified: "2025-05-05T01:57:00.000Z"
+lastModified: "2026-12-27T00:00:00.000Z"
 author: "Ugo Charles"
 tags: ["generating"]
 featuredImage: "/blog/understanding-phone-number-formats.webp"
@@ -100,6 +100,26 @@ Understanding these number types can help you avoid unnecessary charges and conn
 | Mexico | +52 | 10 | +52 55 1234 5678 |
 | India | +91 | 10 | +91 98765 43210 |
 | Germany | +49 | 10 to 11 | +49 151 23456789 |
+
+### What Is a Valid Phone Number Format?
+
+A valid phone number format has three things right: the country code, the number of digits, and the first digits. For the US and Canada, that means:
+
+- 10 digits after +1: a 3-digit area code, a 3-digit exchange and a 4-digit line number.
+- The area code starts with 2 to 9, and its middle digit is never 9.
+- The exchange starts with 2 to 9 and never ends in 11, because codes like 911 are for special services.
+
+| Number | Valid format? | Why |
+|---|---|---|
+| (212) 555-0147 | Yes | 10 digits, and both codes start with 2 to 9 |
+| +1 212 555 0147 | Yes | The same number with its country code |
+| (123) 234-5678 | No | The area code starts with 1 |
+| (314) 159-2653 | No | The exchange starts with 1 |
+| (234) 911-5678 | No | The exchange ends in 11 |
+
+For any other country, write a plus sign, the country code and the number, with at most 15 digits in total. Sources: [North American Numbering Plan](https://en.wikipedia.org/wiki/North_American_Numbering_Plan) and [E.164](https://en.wikipedia.org/wiki/E.164).
+
+Need valid numbers to test a form? The [random phone number generator](/tools/random-phone-number-generator) makes them, and [how to generate a fake phone number](/blog/how-to-generate-random-phone-numbers) shows how to build one by hand.
 
 ### How Many Digits Are in a Phone Number?
 

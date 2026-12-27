@@ -5,7 +5,7 @@ excerpt: "\"Jesus wept\" (John 11:35) is the shortest verse in the Bible. Here i
 metaDescription: "Jesus wept (John 11:35) is the shortest Bible verse. See why Jesus cried and what it says about His compassion."
 primaryKeyword: "jesus wept"
 date: "2025-03-02T15:22:00.000Z"
-lastModified: "2025-05-03T22:03:00.000Z"
+lastModified: "2026-12-27T00:00:00.000Z"
 author: "Ugo Charles"
 tags: ["bible"]
 featuredImage: "/blog/jesus-wept-bible-verse-meaning.webp"
@@ -89,6 +89,10 @@ As Christians, we have hope because of Jesus. He conquered death through His own
 ### **What does John 11:35 say?**
 
 "Jesus wept." It is the shortest verse in the King James Version. It is in chapter 11 of the Gospel of John. Curious how chapters work? See [how many chapters in the Bible](/blog/how-many-chapters-in-the-bible).
+
+### **Is it "Jesus wept" or "And Jesus wept"?**
+
+Both are in print. The Douay-Rheims and Wycliffe Bibles say "And Jesus wept." The King James and American Standard versions say "Jesus wept." The verse and its meaning are the same: Jesus cries at the tomb of Lazarus. Compare them on [Bible Gateway](https://www.biblegateway.com/passage/?search=John+11%3A35&version=DRA;WYC;KJV;ASV), or [pull a random verse](/tools/random-bible-verse-generator) in another translation. Catholic Bibles like the Douay-Rheims also hold more books: see [how many books are in the Bible](/blog/how-many-books-are-in-the-bible).
 
 ### **What is the meaning behind "Jesus wept"?**
 

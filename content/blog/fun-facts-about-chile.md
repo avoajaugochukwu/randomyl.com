@@ -5,7 +5,7 @@ excerpt: "Fun facts about Chile, the longest country on Earth: the driest desert
 metaDescription: "35 verified fun facts about Chile: the Atacama Desert, the longest country shape, Easter Island moai, Nobel poets, the biggest pool, and more surprises."
 primaryKeyword: "fun facts about chile"
 date: "2026-06-09T12:00:00.000Z"
-lastModified: "2026-06-09T12:00:00.000Z"
+lastModified: "2026-12-27T00:00:00.000Z"
 author: "Ugo Charles"
 tags: ["countries","facts"]
 ---
@@ -16,13 +16,22 @@ Chile looks like someone took a country and stretched it. It runs down nearly th
 
 I checked each of these against reputable sources, with the load-bearing ones linked inline so you can dig deeper. Use them for trivia night, a school report, a travel daydream, or just to win an argument.
 
-## 5 facts about Chile
+## 10 interesting facts about Chile
+
+Need 5 facts about Chile? Take the first five. Need 10? Take them all.
 
 - It stretches about 4,300 km (2,670 mi) from north to south and averages only about 175 km (109 mi) wide.
 - Its Atacama Desert is the driest non-polar desert in the world.
 - The capital is Santiago.
 - Easter Island, with its moai statues, has been part of Chile since 1888.
 - Chile produced two Nobel Prize-winning poets, Gabriela Mistral and Pablo Neruda.
+- The [1960 Valdivia earthquake](https://en.wikipedia.org/wiki/1960_Valdivia_earthquake) is the strongest ever recorded, at about magnitude 9.5.
+- The [Chinchorro people](https://en.wikipedia.org/wiki/Chinchorro_mummies) were making mummies by about 5050 BC, the oldest known in the world.
+- NASA tests Mars instruments in the [Atacama](https://en.wikipedia.org/wiki/Atacama_Desert), because the soil near Yungay is so much like Mars.
+- Chile claims about 1,250,000 km² (480,000 sq mi) of [Antarctica](https://en.wikipedia.org/wiki/Chile).
+- It became an independent republic on 12 February 1818.
+
+Doing more than one country? See the [fun facts about Mexico](/blog/fun-facts-about-mexico) and [fun facts about Colombia](/blog/fun-facts-about-colombia), or let the [random country generator](/tools/random-country-generator) pick the next one.
 
 ## Chile at a glance
 
