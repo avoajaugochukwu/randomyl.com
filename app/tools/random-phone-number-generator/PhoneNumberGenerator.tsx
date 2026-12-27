@@ -17,7 +17,7 @@ const digitsOnly = (number: string) => number.replace(/[^+\d]/g, '');
 export default function PhoneNumberGenerator() {
   const [country, setCountry] = useState<Country>(COUNTRIES[0]);
   const [place, setPlace] = useState(ANY_PLACE);
-  const [count, setCount] = useState(5);
+  const [countText, setCountText] = useState('5');
   const [results, setResults] = useState<FakeNumber[]>([]);
   const [copied, setCopied] = useState<CopyStyle | null>(null);
 
@@ -52,12 +52,12 @@ export default function PhoneNumberGenerator() {
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="count">How many</Label>
-          <Input id="count" type="number" min={1} max={MAX_NUMBERS} value={count}
-            onChange={(e) => setCount(parseInt(e.target.value, 10) || 1)} />
+          <Input id="count" type="number" min={1} max={MAX_NUMBERS} value={countText}
+            onChange={(e) => setCountText(e.target.value)} />
         </div>
       </div>
 
-      <Button onClick={() => setResults(fakeNumbers(country, place, count))} className="w-full">
+      <Button onClick={() => setResults(fakeNumbers(country, place, parseInt(countText, 10) || 1))} className="w-full">
         <Phone className="mr-2 h-4 w-4" /> Generate Numbers
       </Button>
 
