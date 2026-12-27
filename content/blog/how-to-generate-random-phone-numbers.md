@@ -56,7 +56,7 @@ Sources: [NANPA](https://nanpa.com/numbering/555-line-numbers) for the US and Ca
 Before we dive into how to generate random phone numbers, let’s talk about why you might need one. Here are some common reasons:
 
 - **Testing applications and websites** – Developers often need phone numbers to test how their systems handle inputs from different countries.
-- **Demos and screenshots** – A made-up number in the right format can't ring a real person.
+- **Demos and screenshots** – A number from a safe block can't ring a real person.
 - **Creating sample data** – Researchers and analysts sometimes need fake but realistic numbers for simulations.
 - **Fiction and teaching** – Scripts, slides and classroom exercises need numbers that look real.
 
