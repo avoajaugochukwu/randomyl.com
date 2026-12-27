@@ -13,7 +13,7 @@ const BRANCH = process.env.BRANCH || "main";
 
 // Build-time vars the Next.js app needs (read from process env, set by caller).
 const VARS = {};
-for (const k of ["NOTION_API_KEY", "NOTION_DATABASE_ID", "OPENAI_API_KEY"]) {
+for (const k of ["NOTION_API_KEY", "NOTION_DATABASE_ID"]) {
   if (process.env[k]) VARS[k] = process.env[k];
 }
 

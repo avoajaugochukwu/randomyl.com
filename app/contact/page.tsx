@@ -73,9 +73,8 @@ export default function ContactPage() {
             <div>
               <h3 className="text-lg font-medium">How do your random generators work?</h3>
               <p className="text-muted-foreground">
-                We use a combination of algorithms and AI to generate random content. Our tools
-                are designed to produce high-quality, contextually relevant results while maintaining
-                true randomness.
+                They run in your browser. Each one picks at random from a list, or from a range you set,
+                so you get a new result every time you press the button.
               </p>
             </div>
             <div>

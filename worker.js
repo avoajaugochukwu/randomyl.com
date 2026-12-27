@@ -6,6 +6,8 @@ import handler from "./.open-next/worker.js";
 import { DOMAIN } from "./lib/site";
 import { redirectTarget } from "./lib/redirects";
 
+// Nothing calls this since the AI tools went. It stays so its timer can clear the last day's network addresses.
+// To delete it and its storage for good, remove it here with its binding and add a deleted-class migration in wrangler.jsonc.
 export { AiCounter } from "./lib/aiCounter";
 
 const LOCAL = new Set(["localhost", "127.0.0.1"]);

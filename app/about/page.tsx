@@ -7,7 +7,7 @@ import { EmailLink } from '@/components/email-link';
 
 export const metadata: Metadata = pageMetadata({
   title: 'About Randomyl',
-  description: 'Who makes Randomyl, who it is for, and how the generators work: most run in your browser, five use AI, all free with no sign-up.',
+  description: 'Who makes Randomyl, who it is for, and how the generators work: they all run in your browser, free, with no sign-up.',
   path: '/about',
   absoluteTitle: true,
 });
@@ -55,17 +55,16 @@ export default function AboutPage() {
 
           <h2 className="text-2xl font-semibold mt-8">How the generators work</h2>
           <p className="text-lg">
-            Most generators run in your browser. They pick from a fixed list (words,
-            countries, questions, colors) using your browser&apos;s random number
+            Every generator runs in your browser. Most pick from a fixed list (words,
+            countries, questions, Bible verses) using your browser&apos;s random number
             function, so nothing you type leaves your device. The word lists are
             checked against an English dictionary, and facts in the guides link to
             their sources, such as Britannica and Smithsonian.
           </p>
           <p className="text-lg">
-            Three tools use AI: the noun, Bible verse and QR
-            code generators (QR only when you ask for made-up sample content). They send your prompt to OpenAI&apos;s gpt-4o-mini
-            model and show what comes back. AI can get things wrong, so check Bible
-            references and anything else that matters.
+            Bible verses are copied from the public-domain King James Version and World English
+            Bible at eBible.org. Fake phone numbers come only from blocks that phone regulators
+            keep for fiction.
           </p>
 
           <h2 className="text-2xl font-semibold mt-8">Who runs it</h2>

@@ -8,7 +8,7 @@ import { LEGAL_ENTITY, LEGAL_PLACE } from '@/lib/site';
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'Privacy Policy',
-    description: "How Randomyl handles data: Google Analytics, Google ads, Cloudflare logs, AI tool prompts sent to OpenAI, where data is processed, and your choices.",
+    description: "How Randomyl handles data: Google Analytics, Google ads, Cloudflare logs, what happens to text you type into a tool, where data is processed, and your choices.",
     path: '/privacy-policy',
   }),
   robots: { index: false, follow: true },
@@ -37,10 +37,10 @@ export default function PrivacyPolicyPage() {
         <p>This site shows ads from Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. Google may receive your IP address, browser details and the page you view to serve and measure ads.</p>
         <p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads">Ads Settings</a>. Alternatively, you can opt out of a third-party vendor&apos;s use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info">www.aboutads.info</a>. See also <a href="https://business.safety.google/adscookies/">Google&apos;s advertising cookies</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
         <h2 className="text-2xl font-semibold mt-6 mb-3">What you type into a tool</h2>
-        <p>Most generators run in your browser and send nothing to us. The three AI-assisted ones are noun, Bible verse and QR code. They send your prompt to our server, which passes it to OpenAI to make the result. A QR code made from your own details is built in your browser and those details are never sent to us; only the &quot;sample content with AI&quot; choice sends the content type and your prompt. We don&apos;t store these prompts. OpenAI keeps API requests for up to 30 days for abuse monitoring and does not use them to train its models. Don&apos;t type personal details into a prompt. To stop abuse, we count AI requests by network (IP) address. The count is deleted shortly after the day ends (UTC).</p>
+        <p>Every generator runs in your browser. What you type into a tool, including QR code details such as a WiFi password, stays on your device. It is not sent to us or to anyone else.</p>
         <p><strong>Email.</strong> If you email us, we keep your message and address only to reply.</p>
         <h2 className="text-2xl font-semibold mt-6 mb-3">Where data is processed</h2>
-        <p>Data is processed in Canada and the United States by our vendors (Google, Cloudflare, OpenAI, and our ad vendors).</p>
+        <p>Data is processed in Canada and the United States by our vendors (Google, Cloudflare and our ad vendors).</p>
         <h2 className="text-2xl font-semibold mt-6 mb-3">What we don&apos;t do</h2>
         <p>We don&apos;t rent personal data, and we don&apos;t ask for your name to use any tool. We do not sell your personal information for money. Ads may involve &quot;sharing&quot; of identifiers for cross-context behavioral advertising. You can opt out through Ads Settings or www.aboutads.info (see Advertising above).</p>
         <h2 className="text-2xl font-semibold mt-6 mb-3">Cookies and Do Not Track</h2>
