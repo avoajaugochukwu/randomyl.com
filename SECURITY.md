@@ -27,6 +27,7 @@ The GitHub repo is public.
 - The AdSense id is public.
 
 ## Secrets
+- Worker: `OPENAI_API_KEY` is still stored in Cloudflare but no code reads it. The owner can delete it.
 - `site-infra/` scripts, run on the owner's machine: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `RAILWAY_API_TOKEN`, `HOSTINGER_API_TOKEN`, and the Google credential files.
 - The local `.env` holds other tool keys. It is not in git.
 

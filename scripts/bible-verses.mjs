@@ -55,7 +55,9 @@ const [dir, flag] = process.argv.slice(2);
 if (!dir) throw new Error("Usage: node scripts/bible-verses.mjs <folder with the two _vpl.txt files> [--check]");
 
 // Drops paragraph signs, and the brackets the KJV file puts around words its translators added. The words stay.
-const clean = (text) => text.replace(/¶/g, "").replace(/[[\]]/g, "").replace(/\s+/g, " ").trim();
+// The KJV file also splits two words that the printed text joins (Colossians 3:17, 1 Timothy 6:12).
+const clean = (text) =>
+  text.replace(/¶/g, "").replace(/[[\]]/g, "").replace(/\s+/g, " ").replace("what soever", "whatsoever").replace("where unto", "whereunto").trim();
 
 // The files put a Psalm's heading ("A Psalm of David.") in front of its first verse.
 const HEADING = /^(?:(?:For|To) the chief musician[^.]*\.|(?:A Psalm )?(?:by|of) (?:David|the sons of Korah)\.|According to \w+\.)\s*/i;
