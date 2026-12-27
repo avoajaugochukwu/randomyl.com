@@ -19,5 +19,5 @@ A friend who runs game night and also writes test scripts. Quick, dry, a bit pla
 
 ## House facts
 - Free, no sign-up, works on phones.
-- Most generators run in the browser. Five use AI (phone number, noun, object, Bible verse, QR code).
-- Fake phone numbers are for testing and mock data, never for signing up or calling people.
+- Most generators run in the browser. Three use AI (noun, Bible verse, QR code).
+- Fake phone numbers come only from blocks a regulator reserves for fiction (`app/tools/random-phone-number-generator/numbers.ts`). They are for testing and mock data, never for signing up or calling people.

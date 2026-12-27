@@ -1,176 +1,80 @@
 'use client';
 
 import { useState } from 'react';
-import { Copy, CopyCheck, HelpCircle } from 'lucide-react';
-
-import { useGenerator } from '@/app/hooks/useGenerator';
-import { PROMPT_MAX } from '@/lib/aiLimits';
+import { Copy, CopyCheck, Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ResultHeader } from '@/components/tools/ResultHeader';
-import { Textarea } from '@/components/ui/textarea';
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from '@/components/ui/tooltip';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
+import { ANY_PLACE, COUNTRIES, Country, FakeNumber, MAX_NUMBERS, fakeNumbers, placesIn } from './numbers';
 
-interface PhoneNumber {
-  fullNumber: string;
-  country: string;
-  region: string;
-}
+type CopyStyle = 'commas' | 'lines';
 
-interface GeneratorResponse {
-  numbers: PhoneNumber[];
-}
-
-const tooltipContent = (
-  <div>
-    <p className="text-sm">Example Prompts</p>
-    <p>-------</p>
-    <p>Generate 3 UK mobile numbers</p>
-    <p>Give me a New York phone number</p>
-    <p>2 phone numbers from Tokyo, Japan</p>
-    <p>Generate an Ontario, Canada number</p>
-    <p>5 mobile numbers from Maharashtra, India</p>
-    <p>US number with area code 212</p>
-  </div>
-);
+const SELECT = 'h-9 w-full rounded-md border border-input bg-transparent px-3 text-sm';
+const digitsOnly = (number: string) => number.replace(/[^+\d]/g, '');
 
 export default function PhoneNumberGenerator() {
-  const [prompt, setPrompt] = useState('');
-  const [{ response, loading, error }, handleSubmit] =
-    useGenerator<GeneratorResponse>(prompt, 'phone');
-  const [copiedComma, setCopiedComma] = useState(false);
-  const [copiedNumbers, setCopiedNumbers] = useState(false);
+  const [country, setCountry] = useState<Country>(COUNTRIES[0]);
+  const [place, setPlace] = useState(ANY_PLACE);
+  const [count, setCount] = useState(5);
+  const [results, setResults] = useState<FakeNumber[]>([]);
+  const [copied, setCopied] = useState<CopyStyle | null>(null);
 
-  const getAllNumbers = () => {
-    if (!response?.numbers) return '';
-    return response.numbers
-      .map(number => number.fullNumber.replace(/\s+/g, ''))
-      .join('\n');
+  const copy = (style: CopyStyle) => {
+    const text = results.map((r) => digitsOnly(r.number)).join(style === 'commas' ? ', ' : '\n');
+    navigator.clipboard.writeText(text).then(() => {
+      setCopied(style);
+      setTimeout(() => setCopied(null), 2000);
+      toast.success('Copied to clipboard!');
+    }).catch(() => toast.error('Failed to copy.'));
   };
 
-  const getNumbersWithComma = () => {
-    if (!response?.numbers) return '';
-    return response.numbers
-      .map(number => number.fullNumber.replace(/\s+/g, ''))
-      .join(', ');
-  };
-
-  const handleCopy = (text: string, type: 'comma' | 'numbers') => {
-    navigator.clipboard.writeText(text).then(
-      () => {
-        if (type === 'comma') {
-          setCopiedComma(true);
-          setTimeout(() => setCopiedComma(false), 2000);
-        } else {
-          setCopiedNumbers(true);
-          setTimeout(() => setCopiedNumbers(false), 2000);
-        }
-        toast.success('Copied to clipboard!');
-      },
-      (err) => {
-        console.error('Could not copy text: ', err);
-        toast.error('Failed to copy.');
-      }
-    );
-  };
+  const copyIcon = (style: CopyStyle) =>
+    copied === style ? <CopyCheck className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />;
 
   return (
-    <div className="panel flex flex-col gap-4 max-w-2xl mx-auto w-full p-6 md:p-8">
-      <form
-        onSubmit={(e) => {
-          e.preventDefault();
-          handleSubmit(e);
-        }}
-      >
-        <div className="flex items-center gap-2 mb-1">
-          <p className="text-sm font-medium">
-            What kind of phone numbers do you need?
-          </p>
-          <TooltipProvider>
-            <Tooltip>
-              <TooltipTrigger aria-label="Prompt tips">
-                <HelpCircle size={16} className="cursor-help text-gray-500" />
-              </TooltipTrigger>
-              <TooltipContent className="w-60">
-                {tooltipContent}
-              </TooltipContent>
-            </Tooltip>
-          </TooltipProvider>
+    <div className="panel flex flex-col gap-5 max-w-2xl mx-auto w-full p-6 md:p-8">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="country">Country</Label>
+          <select id="country" value={country} className={SELECT}
+            onChange={(e) => { setCountry(e.target.value as Country); setPlace(ANY_PLACE); }}>
+            {COUNTRIES.map((c) => <option key={c} value={c}>{c}</option>)}
+          </select>
         </div>
-        <Textarea
-          maxLength={PROMPT_MAX}
-          value={prompt}
-          onChange={(e) => setPrompt(e.currentTarget.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' && !e.shiftKey) {
-              e.preventDefault();
-              if (!loading && prompt.length > 0) {
-                const syntheticEvent = { preventDefault: () => {} } as React.FormEvent;
-                handleSubmit(syntheticEvent);
-              }
-            }
-          }}
-          disabled={loading}
-          placeholder="e.g., Generate 3 UK phone numbers"
-          rows={3}
-        />
-        <div className="flex justify-end mt-4">
-          <Button
-            type="submit"
-            disabled={loading || prompt.length === 0}
-          >
-            {loading ? 'Generating...' : 'Generate Numbers'}
-          </Button>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="place">Area or type</Label>
+          <select id="place" value={place} className={SELECT} onChange={(e) => setPlace(e.target.value)}>
+            <option value={ANY_PLACE}>Any</option>
+            {placesIn(country).map((p) => <option key={p} value={p}>{p}</option>)}
+          </select>
         </div>
-      </form>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="count">How many</Label>
+          <Input id="count" type="number" min={1} max={MAX_NUMBERS} value={count}
+            onChange={(e) => setCount(parseInt(e.target.value, 10) || 1)} />
+        </div>
+      </div>
 
-      {error && (
-        <p className="text-sm text-red-600">{error}</p>
-      )}
+      <Button onClick={() => setResults(fakeNumbers(country, place, count))} className="w-full">
+        <Phone className="mr-2 h-4 w-4" /> Generate Numbers
+      </Button>
 
-      {response && response.numbers.length > 0 && (
-        <div className="mt-4">
-          <ResultHeader label="Generated Numbers:">
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => handleCopy(getNumbersWithComma(), 'comma')}
-            >
-              {copiedComma ? (
-                <CopyCheck className="mr-2 h-4 w-4" />
-              ) : (
-                <Copy className="mr-2 h-4 w-4" />
-              )}
-              {copiedComma ? 'Copied!' : 'Copy with Commas'}
-            </Button>
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => handleCopy(getAllNumbers(), 'numbers')}
-            >
-              {copiedNumbers ? (
-                <CopyCheck className="mr-2 h-4 w-4" />
-              ) : (
-                <Copy className="mr-2 h-4 w-4" />
-              )}
-              {copiedNumbers ? 'Copied!' : 'Copy Only Numbers'}
-            </Button>
+      {results.length > 0 && (
+        <div className="mt-1">
+          <ResultHeader label={`${results.length} fake ${results.length === 1 ? 'number' : 'numbers'}`}>
+            <Button variant="outline" size="sm" onClick={() => copy('commas')}>{copyIcon('commas')} Copy with Commas</Button>
+            <Button variant="outline" size="sm" onClick={() => copy('lines')}>{copyIcon('lines')} Copy Only Numbers</Button>
           </ResultHeader>
-          {response.numbers.map((number, index) => (
-            <div key={index} className="p-3 border rounded mb-2 bg-card text-card-foreground">
-              <p className="font-semibold">{number.fullNumber}</p>
-              <p className="text-sm text-muted-foreground">
-                {number.country}, {number.region}
-              </p>
+          {results.map((r) => (
+            <div key={r.number} className="p-3 border rounded mb-2 bg-card text-card-foreground">
+              <p className="font-semibold">{r.number}</p>
+              <p className="text-sm text-muted-foreground">{r.place}</p>
             </div>
           ))}
         </div>
       )}
     </div>
   );
-} 
+}

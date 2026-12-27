@@ -132,7 +132,7 @@ A well-formatted number ensures people can easily contact you without confusion.
 
 ---
 
-**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers in the right format for any country.
+**Try it:** the free [random phone number generator](/tools/random-phone-number-generator) makes test numbers for six countries, and none of them ring a real person.
 
 **Related guides:** [generate random phone numbers](/blog/how-to-generate-random-phone-numbers) in any format · [what is a random phone number generator](/blog/what-is-a-random-phone-number-generator-and-how-does-it-work)
 

@@ -4,12 +4,12 @@ export const phoneFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "What is a random phone number generator?",
-    answer: "A random phone number generator is a tool that builds random phone numbers in the right format for a country or area code. The numbers are made up, not pulled from a phone book, which makes them useful for testing, data validation, and teaching."
+    answer: "A random phone number generator is a tool that builds phone numbers in the right format for a country or area code. This one uses only numbers reserved for fiction, so you can put them in tests, demos and scripts and nobody gets a stray call."
   },
   {
     id: 2,
-    question: "How does the random phone number generator work?",
-    answer: "Describe what you need in plain words, like \"5 UK mobile numbers\" or \"US number with area code 212\". The AI follows that country's format rules and returns the list. Click \"Generate Numbers\", then copy it."
+    question: "How do I generate a fake phone number?",
+    answer: "Pick a country, pick a city or \"Mobile\", say how many you want and click \"Generate Numbers\". Then copy the list."
   },
   {
     id: 3,
@@ -17,20 +17,20 @@ export const phoneFaqs: FAQItemType[] = [
     answer: [
       "A random phone number generator is useful for:",
       "Software testing and QA",
-      "Creating placeholder data for forms",
-      "Avoiding the use of real phone numbers in demos",
-      "Filling spreadsheets, screenshots and scripts with sample data"
+      "Placeholder data in forms and databases",
+      "Demos and screenshots that show no real number",
+      "Scripts, stories and classroom exercises",
     ]
   },
   {
     id: 4,
     question: "Are the generated phone numbers real?",
-    answer: "They look real but are made up. They are not looked up or assigned to you, and a random number can match a real line by chance. Never call or text them. For numbers that can never ring anyone, ask for a US number ending in 555-01XX."
+    answer: "They have a real format and no owner. Each one comes from a block that a phone regulator keeps for film, TV and fiction: NANPA in the US and Canada, Ofcom in the UK, ACMA in Australia, Arcep in France and the Bundesnetzagentur in Germany."
   },
   {
     id: 5,
-    question: "Can I generate phone numbers for specific countries?",
-    answer: "Yes. Name the country or city in your request, like \"2 phone numbers from Tokyo, Japan\", and the numbers follow that country's format."
+    question: "Which countries can I generate phone numbers for?",
+    answer: "The US, Canada, the UK, Australia, France and Germany. Their regulators publish number blocks for fiction, which is what keeps every result safe to show."
   },
   {
     id: 6,
@@ -40,27 +40,27 @@ export const phoneFaqs: FAQItemType[] = [
   {
     id: 7,
     question: "Can I generate bulk random phone numbers?",
-    answer: "Yes. Say how many you want, like \"10 US phone numbers\", and you get a list you can copy in one click."
+    answer: "Yes. Set \"How many\" to anything up to 50 and you get that many different numbers in one click. Click again for a new list."
   },
   {
     id: 8,
     question: "Can I generate phone numbers with a specific area code?",
-    answer: "Yes. Type the area code in your request, like \"US number with area code 212\", and the numbers use it."
+    answer: "Yes. For the US and Canada, choose the city and its area code, like New York City (212) or Toronto (416). Other countries list cities or regions."
   },
   {
     id: 9,
     question: "Can I copy the generated numbers?",
-    answer: "Yes. Use \"Copy with Commas\" for a single line or \"Copy Only Numbers\" for one number per line. Both paste straight into a spreadsheet or test file."
+    answer: "Yes. Use \"Copy with Commas\" for a single line or \"Copy Only Numbers\" for one number per line. Both paste straight into a spreadsheet or test file as a plus sign and digits, like +12125550147."
   },
   {
     id: 10,
     question: "Is using a random phone number generator legal?",
-    answer: "Making numbers for testing, demos and fiction is fine. Using them to deceive, spam or contact people is not. See our guide on whether a random phone number generator is legal for the details."
+    answer: "Making numbers for testing, demos and fiction is fine. Using them to deceive people is not. See our guide on whether a random phone number generator is legal for the details."
   },
   {
     id: 11,
     question: "Do you store the generated phone numbers?",
-    answer: "No. We do not store any generated phone numbers. Every time you refresh or use the generator, a new set of numbers is created."
+    answer: "No. The numbers are made in your browser and never reach us."
   },
   {
     id: 12,
@@ -69,41 +69,36 @@ export const phoneFaqs: FAQItemType[] = [
   },
   {
     id: 13,
-    question: "Can I integrate the random phone number generator into my app?",
-    answer: "We offer an API for developers who need to generate phone numbers programmatically. Contact us for integration details."
+    question: "Does this tool make mobile or landline numbers?",
+    answer: "Both. Choose \"Mobile\" for the UK, France or Germany, or a city or region for a landline. In the US and Canada, mobile and landline numbers look the same."
   },
   {
     id: 14,
-    question: "Does this tool support VoIP, landline, or mobile numbers?",
-    answer: "You can ask for mobile or landline style numbers, like \"5 mobile numbers from Maharashtra, India\". Mobile numbers follow that country's mobile prefixes, such as 07 in the UK."
+    question: "Which fake US phone numbers are safe to use?",
+    answer: "Numbers from 555-0100 to 555-0199, after any normal area code, like (212) 555-0123. They are reserved for entertainment and advertising and do not work. Every US and Canadian number from this tool is one of them."
   },
   {
     id: 15,
-    question: "Which fake US phone numbers are safe to use?",
-    answer: "In the US and Canada, numbers from 555-0100 to 555-0199 are set aside for fictional use, so (212) 555-0123 will never ring a real person. They are the safest choice for screenshots, demos and sample data. Other random numbers can match real lines, so never call or text them."
+    question: "Can I get a non-VoIP phone number?",
+    answer: "A non-VoIP number is a real line, so you get one from a phone carrier. This tool makes fake numbers for tests and demos."
   },
   {
     id: 16,
-    question: "Can I get a non-VoIP phone number?",
-    answer: "Not from this tool. A non-VoIP number is a real line from a carrier, and this tool makes made-up numbers. It cannot give you a number that works with a phone, and it should not be used to pass a sign-up check."
+    question: "How do I generate a fake US phone number?",
+    answer: "Choose United States, then a city such as San Francisco (415). You get a 10-digit number: a 3-digit area code, then 555, then 0100 to 0199."
   },
   {
     id: 17,
-    question: "How do I generate a fake US phone number?",
-    answer: "Ask for it, like \"5 US numbers with area code 415\". A US number has 10 digits: a 3-digit area code, a 3-digit exchange and a 4-digit line. Numbers ending in 555-0100 to 555-0199 are reserved for fiction."
+    question: "Can a fake phone number be traced?",
+    answer: "A number from this tool has no owner and no SIM, so there is nobody to trace it to."
   },
   {
     id: 18,
-    question: "Can a fake phone number be traced?",
-    answer: "A made-up number has no owner and no SIM, so there is nothing to trace. But a random number can match a real person, so never call or text it."
-  },
-  {
-    id: 19,
     question: "What is a 12 digit phone number called?",
     answer: "Usually an international number written with its country code, like +44 7700 900123. The standard for this is E.164, which allows up to 15 digits in total."
   },
   {
-    id: 20,
+    id: 19,
     question: "How do I pick a real cell phone number?",
     answer: "Ask a carrier or prepaid plan provider for one. This tool only makes fake numbers for testing."
   },

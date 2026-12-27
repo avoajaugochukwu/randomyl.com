@@ -55,14 +55,14 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   phone: {
     about: {
       title: "Phone Number Generator",
-      description: "Generate valid-format phone numbers for any country or region. Describe the country, area code or count you want, like \"5 UK mobile numbers\", and get a list in the right format. The numbers are made up: they cannot get texts or calls, so use them for testing and mock data only."
+      description: "Pick a country, an area and how many you want, and get a list in the right format. Every number comes from a block that phone regulators keep for film, TV and fiction, like 555-0100 to 555-0199 in the US. Nobody owns them, so they are safe in screenshots, demos and test data."
     },
     features: [
-      "Multiple country format support",
-      "Bulk generation available",
-      "Valid number patterns",
-      "Copy in various formats",
-      "Area code customization"
+      "Numbers reserved for fiction, so no real person gets the call",
+      "US, Canada, UK, Australia, France and Germany",
+      "US and Canadian area codes, such as New York (212) and Toronto (416)",
+      "Up to 50 different numbers at once",
+      "Copy as one line or one per row"
     ],
     useCases: [
       "Application testing",

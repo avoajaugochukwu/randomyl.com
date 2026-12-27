@@ -16,6 +16,8 @@ export interface Tool {
   description: string;
   route: string;
   comingSoon?: boolean;
+  /** Last real content change, when it is newer than the sitemap's PAGES_UPDATED. */
+  updated?: string;
 }
 
 export const tools: Tool[] = [
@@ -25,8 +27,9 @@ export const tools: Tool[] = [
     icon: Phone,
     iconColor: '#2563eb',
     route: 'random-phone-number-generator',
-    description: "Random Phone Number Generator for fake numbers in any country's format. Built for QA tickets and mock data, never for calling anyone.",
-    comingSoon: false
+    description: "Random Phone Number Generator for fake numbers that never ring a real person. US, Canada, UK, Australia, France and Germany.",
+    comingSoon: false,
+    updated: '2026-12-27'
   },
   {
     key: 'noun',

@@ -4,7 +4,7 @@ export type Guide = { slug: string; label: string };
 
 export const toolGuides: Partial<Record<ToolKey, Guide[]>> = {
   phone: [
-    { slug: 'how-to-generate-random-phone-numbers', label: 'How to generate random phone numbers for any country' },
+    { slug: 'how-to-generate-random-phone-numbers', label: 'How to generate a fake phone number' },
     { slug: 'understanding-phone-number-formats', label: 'Phone number formats, with examples' },
     { slug: 'is-it-legal-to-use-a-random-phone-number-generator', label: 'Is a random phone number generator legal?' },
   ],

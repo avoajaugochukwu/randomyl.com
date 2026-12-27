@@ -1,5 +1,5 @@
 # Security notes
-Randomyl (randomyl.com) is a set of random generators. Four use AI: phone number, noun, Bible verse and QR code.
+Randomyl (randomyl.com) is a set of random generators. Three use AI: noun, Bible verse and QR code.
 The GitHub repo is public.
 
 ## What we protect
@@ -11,7 +11,7 @@ The GitHub repo is public.
 - QR form details, such as WiFi passwords. They stay in the browser.
 
 ## Who can do what
-- Public visitor: read the site and use the generators, including the four routes in `app/api`, up to the daily limits. There is no login.
+- Public visitor: read the site and use the generators, including the three routes in `app/api`, up to the daily limits. There is no login.
 - Owner: Cloudflare, OpenAI and GitHub accounts. There is no admin page. A push to `main` deploys through Cloudflare Workers Builds.
 
 ## Rules that must hold
@@ -21,7 +21,7 @@ The GitHub repo is public.
 - Each AI route checks the type and size of every input it uses before it calls OpenAI. A prompt is at most 500 characters. (`admit`, `lib/aiGuard.ts`; `PROMPT_MAX`, `lib/aiLimits.ts`; `POST` in each route)
 - Every AI reply has a token cap. (`max_tokens`, `POST` in each route)
 - QR codes are drawn in the browser. The form fields are not sent; only the content type and prompt of the AI choice are. (`QRGenerator`, `app/tools/random-qr-code-generator/QRGenerator.tsx`; `qrContent`, `lib/qrContent.ts`)
-- The noun, Bible and phone routes return the model's list only when it has the expected shape. (`replyList`, `lib/aiGuard.ts`)
+- The noun and Bible routes return the model's list only when it has the expected shape. (`replyList`, `lib/aiGuard.ts`)
 - An AI request is one OpenAI call: no retries, 30 seconds at most. (`getOpenAI`, `lib/openai.ts`)
 - A request is counted before the AI call: 50 a day per network (IPv4 address or IPv6 /64), 1000 a day for the whole site, UTC days. (`overLimit`, `lib/aiGuard.ts`; `AiCounter`, `lib/aiCounter.ts`)
 - If the counter fails, OpenAI is not called. (`overLimit`, `lib/aiGuard.ts`) `next dev` skips the counter.
