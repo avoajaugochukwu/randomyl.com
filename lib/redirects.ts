@@ -2,12 +2,16 @@ import { START_LETTERS } from "./wordListIndex";
 
 const PHONE = "/tools/random-phone-number-generator";
 const QR = "/tools/random-qr-code-generator";
+const FAKE_PHONE_GUIDE = "/blog/how-to-generate-random-phone-numbers";
 const BIBLE = "/tools/random-bible-verse-generator";
 
 const REMOVED_POSTS: Record<string, string> = {
   "why-businesses-need-random-phone-number-generator": PHONE,
   "how-data-privacy-tools-protect-your-identity": PHONE,
   "when-to-use-random-phone-number-generator-guide": PHONE,
+  "what-is-a-random-phone-number-generator-and-how-does-it-work": FAKE_PHONE_GUIDE,
+  "free-fake-phone-number-generator-for-testing": FAKE_PHONE_GUIDE,
+  "how-to-create-a-fake-phone-number": FAKE_PHONE_GUIDE,
   "copy-paste-html-templates-embed-qr-codes": QR,
   "custom-qr-code-generator-guide": QR,
   "free-qr-code-maker-guide": QR,
