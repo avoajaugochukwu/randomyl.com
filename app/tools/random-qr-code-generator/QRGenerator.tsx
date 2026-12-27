@@ -4,9 +4,8 @@ import { useState } from 'react';
 import { Download, RefreshCw } from 'lucide-react';
 import QRCode from 'qrcode';
 
-import { useGenerator } from '@/app/hooks/useGenerator';
-import { PROMPT_MAX } from '@/lib/aiLimits';
 import { EMPTY_FIELDS, qrContent, type QrFields, type QrType } from '@/lib/qrContent';
+import { sampleFields } from '@/lib/qrSamples';
 import { Button } from '@/components/ui/button';
 import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
@@ -20,10 +19,6 @@ import {
 } from "@/components/ui/select";
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
-
-interface GeneratorResponse {
-  content: string;
-}
 
 interface QROptions {
   size: number;
@@ -51,7 +46,7 @@ const contentTypes: { value: QrType; label: string }[] = [
 
 const sources = [
   { value: 'own', label: 'Use my details' },
-  { value: 'ai', label: 'Make up sample content with AI' },
+  { value: 'sample', label: 'Use sample content' },
 ] as const;
 
 async function drawQr(content: string, { size, errorCorrection, foregroundColor, backgroundColor }: QROptions): Promise<QRImage> {
@@ -84,9 +79,8 @@ const wifiEncryptionTypes = [
 ];
 
 export default function QRGenerator() {
-  const [source, setSource] = useState<'own' | 'ai'>('own');
+  const [source, setSource] = useState<'own' | 'sample'>('own');
   const [type, setType] = useState<QrType>('url');
-  const [prompt, setPrompt] = useState('');
   const [contentValues, setContentValues] = useState<QrFields>(EMPTY_FIELDS);
   const [options, setOptions] = useState<QROptions>({
     size: 300,
@@ -95,9 +89,6 @@ export default function QRGenerator() {
     backgroundColor: '#FFFFFF',
   });
   const [image, setImage] = useState<QRImage | null>(null);
-
-  // Only the type and the prompt are sent. The form fields stay in the browser.
-  const [{ loading, error }, askAi] = useGenerator<GeneratorResponse>(prompt, 'qr', { type });
 
   const handleOptionChange = (key: keyof QROptions, value: string | number) => {
     setOptions(prev => ({
@@ -125,22 +116,14 @@ export default function QRGenerator() {
     e.preventDefault();
     setImage(null);
 
-    let content: string;
-    if (source === 'ai') {
-      const reply = await askAi(e);
-      if (!reply) return;
-      content = reply.content;
-    } else {
-      const built = qrContent(type, contentValues);
-      if ('error' in built) {
-        toast.error(built.error);
-        return;
-      }
-      content = built.content;
+    const built = qrContent(type, source === 'sample' ? sampleFields(type) : contentValues);
+    if ('error' in built) {
+      toast.error(built.error);
+      return;
     }
 
     try {
-      setImage(await drawQr(content, options));
+      setImage(await drawQr(built.content, options));
     } catch {
       toast.error('That is too much for one QR code. Make it shorter.');
     }
@@ -382,7 +365,6 @@ export default function QRGenerator() {
             <Button
               key={item.value}
               type="button"
-              disabled={loading}
               variant={source === item.value ? 'default' : 'outline'}
               size="sm"
               aria-pressed={source === item.value}
@@ -396,7 +378,6 @@ export default function QRGenerator() {
         <div>
           <p className="text-sm font-medium mb-1">Type of content</p>
           <Select
-            disabled={loading}
             value={type}
             onValueChange={(value: string) => {
               setType((value || 'url') as QrType);
@@ -419,18 +400,10 @@ export default function QRGenerator() {
         {source === 'own' ? (
           renderContentFields()
         ) : (
-          <div>
-            <p className="text-sm font-medium mb-1">Content prompt (optional)</p>
-            <Input
-              value={prompt}
-              maxLength={PROMPT_MAX}
-              onChange={(e: React.ChangeEvent<HTMLInputElement>) => setPrompt(e.target.value)}
-              placeholder="e.g., tech blog, restaurant menu, business card"
-            />
-            <p className="text-xs text-muted-foreground mt-1">
-              The AI invents the content. Do not print it as your own link or details.
-            </p>
-          </div>
+          <p className="text-sm text-muted-foreground">
+            You get a ready-made example for this type, such as example.com or a 555-01XX phone number.
+            Press the button again for another one.
+          </p>
         )}
 
         <div className="border-t pt-4">
@@ -498,32 +471,13 @@ export default function QRGenerator() {
         <div className="flex gap-4">
           <Button
             type="submit"
-            disabled={loading}
             className="flex-1"
             size="lg"
           >
-            {loading ? (
-              'Generating...'
-            ) : (
-              <>
-                <RefreshCw className="mr-2 h-4 w-4" /> Generate QR Code
-              </>
-            )}
+            <RefreshCw className="mr-2 h-4 w-4" /> Generate QR Code
           </Button>
         </div>
       </form>
-
-      {loading && (
-        <div className="flex justify-center p-8">
-          <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-primary"></div>
-        </div>
-      )}
-
-      {source === 'ai' && error && (
-        <div className="text-red-500 text-center p-4">
-          {error}
-        </div>
-      )}
 
       {image && (
         <div className="mt-4">

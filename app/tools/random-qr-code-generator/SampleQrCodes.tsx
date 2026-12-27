@@ -6,7 +6,7 @@ import QRCode from 'qrcode';
 const SAMPLES = [
   { label: 'Link', value: 'https://randomyl.com' },
   { label: 'Plain text', value: 'Hello from Randomyl. Your scanner works.' },
-  { label: 'Phone', value: 'tel:+15550104477' },
+  { label: 'Phone', value: 'tel:+12125550147' },
   { label: 'Email', value: 'mailto:test@example.com' },
 ];
 

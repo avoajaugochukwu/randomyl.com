@@ -13,14 +13,14 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   noun: {
     about: {
       title: "Noun Generator",
-      description: "Our AI-powered noun generator creates contextually relevant nouns based on your specific needs. Whether you need concrete nouns for descriptive writing, abstract nouns for conceptual work, or proper nouns for creative stories, our tool can help."
+      description: "This noun generator picks from a list of more than 200 nouns, sorted by type and theme. Take concrete nouns for a drawing game, abstract nouns for a grammar lesson, or a mix for a story."
     },
     features: [
       "Generate multiple nouns at once",
-      "Specify noun types (concrete, abstract, proper, collective)",
-      "Get definitions and explanations",
+      "Five types: concrete, abstract, collective, proper and compound",
+      "A short meaning with every noun",
       "Copy in different formats (comma-separated or line-by-line)",
-      "Natural language input for easy use"
+      "Themes such as nature, food, sports and school"
     ],
     useCases: [
       "Creative writing and storytelling",
@@ -75,12 +75,12 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   bible: {
     about: {
       title: "Bible Verse Generator",
-      description: "Our Bible verse generator helps you discover relevant scripture passages based on themes, topics, or random selection. Perfect for daily devotionals, study, or finding inspiration."
+      description: "This Bible verse generator picks from more than 200 verses sorted into 30 themes, from hope to patience. Read each one in the King James Version or the World English Bible, with its reference. Good for a daily devotional, a study group or a hard day."
     },
     features: [
-      "Theme-based verse selection",
-      "Multiple translations available",
-      "Context provided with verses",
+      "30 themes to choose from",
+      "King James Version and World English Bible",
+      "Pick from Psalms, Proverbs, the Gospels or Paul's letters",
       "Easy copy and share functionality",
       "Categorized verse browsing"
     ],
@@ -95,11 +95,11 @@ const toolDescriptions: Record<ToolKey, ToolDescription> = {
   qr: {
     about: {
       title: "QR Code Generator",
-      description: "Type a link, text or contact details and get a QR code that holds exactly that, made in your browser. Or let AI make up sample content for testing."
+      description: "Type a link, text or contact details and get a QR code that holds exactly that, made in your browser. Or take a ready-made sample for testing."
     },
     features: [
       "Multiple content type support",
-      "Optional AI sample content",
+      "Ready-made samples for testing",
       "Custom size and colors",
       "Error correction options",
       "Multiple download formats",

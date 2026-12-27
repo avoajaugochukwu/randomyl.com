@@ -9,7 +9,7 @@ import OtherTools from '@/components/tools/OtherTools';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random QR Code Generator: Free, No Sign-Up',
-  description: 'Make a random QR code in seconds, or describe what it should hold and let AI fill it in: a link, text or contact card. Free QR codes to download and print.',
+  description: 'Make a random QR code in seconds from your own link, text or contact card, or use a ready-made sample. Free QR codes to download and print.',
   path: '/tools/random-qr-code-generator',
 });
 

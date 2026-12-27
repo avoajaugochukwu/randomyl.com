@@ -33,8 +33,8 @@ export const qrFaqs: FAQItemType[] = [
   },
   {
     id: 4,
-    question: "Can I use prompts to guide the content generation?",
-    answer: "Yes. Pick 'Make up sample content with AI' and add a prompt such as 'tech blog' or 'restaurant'. The content is invented, so use it for testing only. To encode your own link or details, pick 'Use my details'."
+    question: "Can I get sample content to test with?",
+    answer: "Yes. Pick 'Use sample content', choose a type and press Generate QR Code. You get a ready-made example, like example.com or a 555-01XX phone number. To encode your own link or details, pick 'Use my details'."
   },
   {
     id: 5,

@@ -38,7 +38,8 @@ export const tools: Tool[] = [
     iconColor: '#16a34a',
     route: 'random-noun-generator',
     description: 'Random Noun Generator: concrete, abstract, proper or themed nouns, in lists. Handy for writing drills and word games.',
-    comingSoon: false
+    comingSoon: false,
+    updated: '2026-12-27'
   },
   {
     key: 'bible',
@@ -46,8 +47,9 @@ export const tools: Tool[] = [
     icon: Book,
     iconColor: '#ca8a04',
     route: 'random-bible-verse-generator',
-    description: 'Random Bible Verse Generator: pick a theme or book, get a verse. Good for a morning devotional or a study group warm-up.',
-    comingSoon: false
+    description: 'Random Bible Verse Generator: pick a theme or a part of the Bible, get a verse. Good for a morning devotional or a study group warm-up.',
+    comingSoon: false,
+    updated: '2026-12-27'
   },
   {
     key: 'object',
@@ -65,7 +67,8 @@ export const tools: Tool[] = [
     iconColor: '#f59e0b',
     route: 'random-qr-code-generator',
     description: 'Random QR Code Generator: type a link or some text, get a scannable code. Pick the content type and style, then download.',
-    comingSoon: false
+    comingSoon: false,
+    updated: '2026-12-27'
   },
   {
     key: 'number',

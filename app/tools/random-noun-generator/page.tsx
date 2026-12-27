@@ -9,7 +9,7 @@ import OtherTools from '@/components/tools/OtherTools';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Random Noun Generator',
-  description: 'Generate random nouns with our AI-powered noun generator. Create lists of concrete, abstract, proper, or collective nouns for your writing, learning, or testing needs.',
+  description: 'Generate random nouns by type and theme: concrete, abstract, collective, proper or compound. Each one comes with a short meaning. Free, no sign-up.',
   path: '/tools/random-noun-generator',
 });
 

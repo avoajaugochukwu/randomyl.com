@@ -4,72 +4,58 @@ export const bibleFaqs: FAQItemType[] = [
   {
     id: 1,
     question: "What translations are available?",
-    answer: [
-      "We support several major Bible translations:",
-      "• King James Version (KJV)",
-      "• New International Version (NIV)",
-      "• English Standard Version (ESV)",
-      "• New Living Translation (NLT)",
-      "The default translation is KJV if none is specified."
-    ]
+    answer: "The King James Version (KJV) and the World English Bible (WEB). The KJV has the classic wording. The WEB says the same verses in modern English. Switch between them and the verses on screen change with you."
   },
   {
     id: 2,
     question: "How can I specify what kind of verses I want?",
     answer: [
-      "You can request verses in several ways:",
-      "• By theme (e.g., 'verses about love')",
-      "• By book (e.g., 'from Psalms')",
-      "• By testament (e.g., 'New Testament verses')",
-      "• By author (e.g., 'Paul's writings')",
-      "• By topic (e.g., 'about faith and hope')",
-      "You can also combine these criteria in your prompt!"
+      "You can choose verses in two ways, or use both:",
+      "• By theme, such as love, hope, faith or patience",
+      "• By part of the Bible: Old Testament, New Testament, Psalms, Proverbs, the Gospels or Paul's letters"
     ]
   },
   {
     id: 3,
     question: "How many verses can I generate at once?",
-    answer: "You can generate up to 5 verses in a single request. For more verses, you can make multiple requests. This limit helps ensure quality and relevance in the generated results."
+    answer: "Up to 5. Press Generate Verses again for new ones."
   },
   {
     id: 4,
     question: "What information comes with each verse?",
     answer: [
-      "Each generated verse includes:",
+      "Each verse shows:",
       "• The verse text",
-      "• Biblical reference (book, chapter, verse)",
-      "• Translation used",
-      "• Context (when relevant)",
-      "• Theme or category",
-      "You can copy verses with or without these additional details."
+      "• The reference (book, chapter and verse)",
+      "• The translation",
+      "• Its themes",
+      "Copy Verse takes the text, the reference and the translation."
     ]
   },
   {
     id: 5,
     question: "Are the verses accurate?",
-    answer: "Yes! Our generator uses verified Bible translations and ensures accuracy in both the verse text and references. However, as with any tool, we recommend verifying verses in your personal Bible for study purposes."
+    answer: "Yes. The text is copied from the public-domain King James Version and World English Bible at eBible.org, and every verse was checked against that source."
   },
   {
     id: 6,
     question: "Can I use this for Bible study?",
-    answer: "While our generator is a great tool for inspiration and discovering relevant verses, we recommend using it as a supplement to, not a replacement for, traditional Bible study methods. It's perfect for finding relevant verses to study further."
+    answer: "Yes. Pull a verse to start a study or a devotional, then open its chapter to read what comes before and after it."
   },
   {
     id: 7,
-    question: "How do I get the best results?",
+    question: "How do I find a verse for how I feel?",
     answer: [
-      "Tips for best results:",
-      "• Be specific about themes or topics",
-      "• Mention preferred Bible books if any",
-      "• Specify your preferred translation",
-      "• Include context if needed",
-      "• Use clear, simple prompts",
-      "Example: 'Give me 3 verses about courage from the Old Testament in NIV'"
+      "Press More to see all 30 themes, then pick the one that fits:",
+      "• Worried: Overcoming Fear, Peace or Trust in God",
+      "• Tired: Strength, Perseverance or Hope",
+      "• Grateful: Thankfulness or Joy",
+      "• Hurt: Healing, Forgiveness or Encouragement"
     ]
   },
   {
     id: 8,
     question: "Can I share the generated verses?",
-    answer: "Yes! You can easily copy verses with or without references and share them. We encourage proper attribution of Bible verses when sharing, which is why we include the translation and reference information."
+    answer: "Yes. Press Copy Verse and paste it anywhere. The reference and translation go with it."
   }
 ]; 

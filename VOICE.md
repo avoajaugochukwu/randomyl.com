@@ -12,12 +12,13 @@ A friend who runs game night and also writes test scripts. Quick, dry, a bit pla
 
 ## Do / don't
 - Do lead with what the tool gives you, in one short line. Don't open with "Welcome to" or a mission statement.
-- Do use real examples ("+1 (555) 010-4477", "a 5-letter word starting with S"). Don't use vague claims like "powerful", "seamless", "streamline".
+- Do use real examples ("+1 (212) 555-0147", "a 5-letter word starting with S"). Don't use vague claims like "powerful", "seamless", "streamline".
 - Do say who a page helps: a class, a party, a QA ticket. Don't say "businesses, freelancers and professionals".
 - Do keep one joke per page at most, and keep it short. Don't stack puns or exclamation marks.
 - Do write short sentences in plain words. Don't use em dashes, "delve", "unlock", "leverage", "elevate" or "game-changer".
 
 ## House facts
 - Free, no sign-up, works on phones.
-- Most generators run in the browser. Three use AI (noun, Bible verse, QR code).
+- Every generator runs in the browser. None use AI.
+- Bible verses come from `verses.json`, made from the public-domain KJV and World English Bible by `scripts/bible-verses.mjs`. Never type one by hand.
 - Fake phone numbers come only from blocks a regulator reserves for fiction (`app/tools/random-phone-number-generator/numbers.ts`). They are for testing and mock data, never for signing up or calling people.

@@ -12,7 +12,7 @@ export default function NounGuide() {
         <h2 className="h2">Abstract noun vs concrete noun</h2>
         <p style={{ marginTop: 18, maxWidth: '70ch' }}>
           A concrete noun names something you can notice with your senses. An abstract noun names something you
-          cannot. Ask for either one in the box above, like &quot;10 abstract nouns&quot; or &quot;8 concrete nouns&quot;.
+          cannot. Choose either one under &quot;Type of noun&quot; in the tool above.
         </p>
         <table style={{ marginTop: 18, borderCollapse: 'collapse', maxWidth: '70ch', width: '100%' }}>
           <thead>
