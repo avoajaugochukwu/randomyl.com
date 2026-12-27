@@ -6,3 +6,4 @@
 - 2026-12-19 announce: 40 URL(s) submitted to IndexNow (200 (OK — URL submitted successfully)); GSC: submitted
 - 2026-12-24 announce: 1 URL(s) submitted to IndexNow (200 (OK — URL submitted successfully)); GSC: submitted
 - 2026-12-27 announce: 7 URL(s) submitted to IndexNow (200 (OK — URL submitted successfully)); GSC: submitted
+- 2026-12-27 announce: 3 URL(s) submitted to IndexNow (200 (OK — URL submitted successfully)); GSC: submitted
