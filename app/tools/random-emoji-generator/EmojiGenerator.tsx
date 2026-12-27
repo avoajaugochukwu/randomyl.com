@@ -7,17 +7,8 @@ import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
+import { sample } from '@/lib/sample';
 import { emojis, categoryLabels, type EmojiCategory } from './emojis';
-
-function sample<T>(arr: T[], n: number): T[] {
-  const pool = [...arr];
-  const out: T[] = [];
-  while (out.length < n && pool.length) {
-    const i = Math.floor(Math.random() * pool.length);
-    out.push(pool.splice(i, 1)[0]);
-  }
-  return out;
-}
 
 function pick<T>(arr: T[], n: number): T[] {
   const out: T[] = [];

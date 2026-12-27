@@ -1,3 +1,5 @@
+import { sample } from '@/lib/sample';
+
 export type Region = 'Africa' | 'Asia' | 'Europe' | 'North America' | 'South America' | 'Oceania';
 
 export interface Country {
@@ -204,16 +206,6 @@ export const countries: Country[] = [
   { name: 'Tuvalu', flag: '🇹🇻', capital: 'Funafuti', region: 'Oceania' },
   { name: 'Vanuatu', flag: '🇻🇺', capital: 'Port Vila', region: 'Oceania' },
 ];
-
-function sample<T>(arr: T[], n: number): T[] {
-  const pool = [...arr];
-  const out: T[] = [];
-  while (out.length < n && pool.length) {
-    const i = Math.floor(Math.random() * pool.length);
-    out.push(pool.splice(i, 1)[0]);
-  }
-  return out;
-}
 
 export const regions: Region[] = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'];
 

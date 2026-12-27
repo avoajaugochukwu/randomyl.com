@@ -5,17 +5,8 @@ import { Shuffle, Eye } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
+import { sample } from '@/lib/sample';
 import { trivia, categoryLabels, TriviaCategory, TriviaItem } from './trivia';
-
-function sample<T>(arr: T[], n: number): T[] {
-  const pool = [...arr];
-  const out: T[] = [];
-  while (out.length < n && pool.length) {
-    const i = Math.floor(Math.random() * pool.length);
-    out.push(pool.splice(i, 1)[0]);
-  }
-  return out;
-}
 
 const categoryKeys = Object.keys(categoryLabels) as TriviaCategory[];
 

@@ -6,17 +6,8 @@ import { Button } from '@/components/ui/button';
 import { ResultHeader } from '@/components/tools/ResultHeader';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
+import { sample } from '@/lib/sample';
 import { bank, type PictionaryMode, type Difficulty } from './words';
-
-function sample<T>(arr: T[], n: number): T[] {
-  const pool = [...arr];
-  const out: T[] = [];
-  while (out.length < n && pool.length) {
-    const i = Math.floor(Math.random() * pool.length);
-    out.push(pool.splice(i, 1)[0]);
-  }
-  return out;
-}
 
 export default function PictionaryGenerator() {
   const [mode, setMode] = useState<PictionaryMode>('pictionary');
