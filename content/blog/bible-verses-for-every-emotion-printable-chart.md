@@ -22,8 +22,6 @@ In this post, you’ll discover 10 hand-picked Bible verses that offer comfort f
 
 ## 1. Finding Peace in Anxiety
 
-**Target Keyword:** *Bible verses for anxiety*
-
 Anxiety can feel like carrying a heavy backpack that no one else can see. It drains your energy and fills your mind with "what ifs."
 
 > “Do not be anxious about anything... and the peace of God... will guard your hearts and your minds in Christ Jesus.”
@@ -48,8 +46,6 @@ You're standing before a big presentation, hands trembling. Whispering this vers
 
 ## 2. Overcoming Sadness with Joy
 
-**Target Keyword:** *Bible verses for sadness*
-
 Sadness hits everyone. It's okay to feel it. But the Bible promises that sadness doesn’t last forever.
 
 > “Weeping may endure for a night, but joy comes in the morning.”
@@ -71,8 +67,6 @@ Sadness is like a thunderstorm: loud, heavy, and dark. But joy? It’s the sunri
 ---
 
 ## 3. Managing Anger Through Understanding
-
-**Target Keyword:** *Bible verses for anger*
 
 Anger is a natural response. But it shouldn’t be in charge.
 
@@ -96,8 +90,6 @@ Think of anger as a spark. Controlled, it can light a candle. Unchecked, it can 
 
 ## 4. Conquering Fear with Faith
 
-**Target Keyword:** *Bible verses for fear*
-
 Fear has a way of showing up uninvited, before tests, during health scares, or when stepping into the unknown.
 
 > “So do not fear, for I am with you... I will strengthen you and help you.”
@@ -119,8 +111,6 @@ Imagine walking through a dark room. You’re nervous until someone switches on 
 ---
 
 ## 5. Embracing Love and Compassion
-
-**Target Keyword:** *Bible verses for love*
 
 When relationships feel strained or cold, this verse re-centers us on what love really looks like.
 
