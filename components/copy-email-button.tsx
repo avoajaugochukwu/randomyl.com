@@ -43,7 +43,7 @@ export function CopyEmailButton() {
 
   return (
     <span className="inline-flex flex-wrap items-center gap-2">
-      <Button type="button" variant="outline" className="min-h-6 min-w-6" onClick={copyEmail}>
+      <Button type="button" variant="outline" className="min-w-6" onClick={copyEmail}>
         {status === "Copied" ? "Copied" : "Copy email"}
       </Button>
       <span role="status" aria-live="polite" aria-atomic="true" className="text-sm text-muted-foreground">{status}</span>
